@@ -1,4 +1,4 @@
-Here are all knowen Bugs that have only todo with IC2 Classic. (There will be maybe also some specail cases)
+Here are all known Bugs that are only to do with IC2 Classic. (There will maybe also be some special cases)
 
 -Solar Helmets: 
           These Helmets produce Energy even at night. Why they do that no clue. I was not able to fix that.
