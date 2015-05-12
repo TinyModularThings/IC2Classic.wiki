@@ -8,3 +8,4 @@ Now there are some differences between IC2 Classic and IC2 1.4.7 (or some that d
 
 Ill explain that here and everything else that you can not find here is in the Original IC2 Wiki.
 
+At the right side you find a list with everything that is changed
