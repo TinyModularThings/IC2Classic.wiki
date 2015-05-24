@@ -8,18 +8,19 @@ As long these Items can provide power they can be drained and they can also be c
 
 So it can be a Battery Station or a Charging bench.
 
-The Battery Box has 2 Buttons.
-The first one has a Cable on it and changes how the BatteryBox work:
-It has 3 modes which you can choose.
-CharingBench Mode (Default): Accepting Energy only,
-BatteryStation Mode: Only provides energy.
-Batbox Mode: Provides and Accept energy at the same time.
+The Battery Box has 2 Buttons:
 
-Now the second Button is the Energy Mode which can be used only at sending modes (BatteryStation / Batbox mode)
-There are also 3 Modes:
-Low Energy Mode: (Default) Draws only energy from the First Battery that has charge and can be drained, when it sends energy.
-High Energy Mode: Draws from all batteries at once (that can be drained) energy and send a big energy packet.
-Packet Energy Mode: Draws from each battery that can be drained and send a invidual Energy Packet. (example 3x 32 Eu and 2x 512 Eu)
+    -The first one has a Cable on it and changes how the BatteryBox work:
+    -It has 3 modes which you can choose.
+      -CharingBench Mode (Default): Accepting Energy only,
+      -BatteryStation Mode: Only provides energy.
+      -Batbox Mode: Provides and Accept energy at the same time.
+
+ -Now the second Button has a Battery on it which means the Energy Mode, which only has a use when a sending mode is active.
+ -There are also 3 Modes:
+      -Low Energy Mode: (Default) Draws only energy from the First Battery that has charge and can be drained, when it sends energy.
+  -High Energy Mode: Draws from all batteries at once (that can be drained) energy and send a big energy packet.
+  -Packet Energy Mode: Draws from each battery that can be drained and send a invidual Energy Packet. (example 3x 32 Eu and 2x 512 Eu)
 
 Now the Explaining of how much Energy get drawen from the Battery:
 Basicly it depends on the BatteryTier, if the Tier is 1 (normal case for lowest) then it drained 32 EU, Tier 2 = 128, Tier 4 = 512 and so on. So Basicly you can combine custom Energy Packets like 64, 96,and more.
