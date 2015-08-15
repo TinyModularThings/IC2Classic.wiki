@@ -5,5 +5,6 @@ First and really important question:
 How do you like the 1.1.0.19 update?
 http://strawpoll.me/5223732
 
+More will follow soon. I promise that^^"
 
 
