@@ -20,3 +20,5 @@ Then after than you want to add this into your buid.gradle
     }
 
 You can view a list of all the versions of IC2Classic [here](http://maven.modmuss50.me/IC2Classic/IC2Classic/)
+
+Speigers Note: Thanks to Modmuss50 who helped me out.
