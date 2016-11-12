@@ -14,6 +14,6 @@
 
 ### Components
 
-### Crops
+### [Crops](https://github.com/TinyModularThings/IC2Classic/wiki/Crops)
 
 ### Other Blocks and Items
