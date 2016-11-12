@@ -1,5 +1,17 @@
-### Blocks
+### Base Concepts
 
-### Items
+### Generators
 
-### Misc
+### Transmission & Storage
+
+### Machines
+
+### Nuclear Reactors
+
+### Tools and Armor
+
+### Upgrades
+
+### Components
+
+### Other Blocks and Items
