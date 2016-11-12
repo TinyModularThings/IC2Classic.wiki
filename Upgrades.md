@@ -3,10 +3,10 @@ There are 4 Types of Upgrades. Each with their own individual use.
 
 ### [Machine Upgrades](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades)
 - [Overclocker Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#overclocker-upgrade)
-- Transformer Upgrade
-- EnergyStorage Upgrade
-- Redstone Sensitivity Upgrade
-- Redstone Inverter Upgrade
+- [Transformer Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#transformer-ugprade)
+- [EnergyStorage Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#energy-storage-upgrade)
+- [Redstone Sensitivity Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#redstone-sensitivity-upgrade)
+- [Redstone Inverter Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#redstone-inverter-upgrade)
 - Basic Import Upgrade
 - Import Upgrade
 - Basic Export Upgrade
