@@ -2,7 +2,7 @@ Upgrades are Components that allow you to modify and customize at your Wish.
 There are 4 Types of Upgrades. Each with their own individual use.
 
 ### Machine Upgrades
-- OverClocker Upgrade
+- Overclocker Upgrade
 - Transformer Upgrade
 - EnergyStorage Upgrade
 - Redstone Sensitivity Upgrade
