@@ -89,3 +89,24 @@ It dissables all noise of a Machine. And they can not be activated again by othe
 - Maximum Stack-Size: 1
 - Muffle Effect: 100%
 
+## Experience Collector Upgrade
+The Experience Collector Upgrade is a upgrade that allows you to collect Experience you would get when you pick up the items from a Machine manually. With a little loss. If the recipe has Experience Ouput.
+
+- Maximum Stack-Size: 1
+- Experience Storage: 250 (~13 Level)
+- Experience loss: 90%
+
+## Energy Multiplier Upgrade
+The Energy Multiplier Upgrade is a very advanced version of the Energy Storage Upgrade.
+It Increases the Internal Machine buffer Drasticly
+
+- Maximum Stack-Size: 3
+- Power Storage: 200% EU
+
+## Loudness Upgrade
+The Loudness Upgrade is the inverted form of a Muffler Upgrade. It makes Machines louder.
+
+- Maximum Stack-Size: 64
+- Loudness Effect: +35%
+
+## Round Robin Export Upgrade
