@@ -5,6 +5,8 @@
 ### Transmission & Storage
 
 ### Machines
+[[]]
+[[]]
 
 ### Nuclear Reactors
 [[Reactor Planner]]
