@@ -1,3 +1,5 @@
+UNDER CONSTRUCTION
+
 Welcome to the IC2Classic wiki!
 
 IC2 Classic is a Mod that is rebuilded by the Mod IC2 from Minecraft 1.4.7 and Updated to the version you playing. (1.6.4, 1.7.10)
