@@ -9,9 +9,8 @@ A list of LV Machines:
 - Crop Analyzer
 - Cropmatron
 - Electric Furnace
-- Electrolyzer (Not a EU using machine need to be merged)
+- Electrolyzer
 - Extractor
-- Iron Furnace (Not a EU using machine need to be merged)
 - Macerator
 - Magnetizer
 - Miner
