@@ -1,4 +1,4 @@
-### Base Concepts
+### [[Base Concepts]]
 
 ### Generators
 
