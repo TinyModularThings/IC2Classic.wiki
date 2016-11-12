@@ -11,7 +11,7 @@
 
 ### Tools and Armor
 
-### [Upgrades](https://github.com/TinyModularThings/IC2Classic/wiki/Upgrades)
+### [[Upgrades]]
 
 ### Components
 
