@@ -9,8 +9,8 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Redstone Inverter Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#redstone-inverter-upgrade)
 - [Basic Import Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#basic-import-upgrade)
 - [Import Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#import-upgrade)
-- Basic Export Upgrade
-- Export Upgrade
+- [Basic Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#basic-export-upgrade)
+- [Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#export-upgrade)
 - Muffler Upgrade
 - Mute Upgrade
 - Experience Collector Upgrade
