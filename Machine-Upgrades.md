@@ -35,3 +35,21 @@ If a machine needed no signal to be active it will need it after inserting that 
 
 - Maximum Stack-Size: 64
 - Inverts: Redstone Requirement
+
+## Basic Import Upgrade
+The Basic Import Upgrade allows you to Import from another Inventory into a Machine.     
+Right Click on a Blocks Side and it will copy the direction the Side is facing. Shift Right Click for the opposite side.      
+Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.
+A Basic Import Upgrade imports every Time a machine was finishing a Operation or when the machine was 20 Ticks idle.
+
+- Item Transferrate: 1 Item
+
+## Import Upgrade
+The Import Upgrade allows you to Import from another Inventory into a Machine.     
+Right Click on a Blocks Side and it will copy the direction the Side is facing. Shift Right Click for the opposite side.      
+Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.
+A Import Upgrade imports every time a Machine was finishing a Operation or when the Machine was 20 Ticks idle.
+Whenever it is Importing something it will use a bit of Energy of the Machines Internal Buffer. 
+
+- Item Transferrate: Up to 64 Items
+- Energy Usage: 1 EU for 3 Items (Minium 1 EU)
