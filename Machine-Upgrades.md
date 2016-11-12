@@ -1,6 +1,6 @@
 Machine Upgrades are upgrades that can be inserted directly into Machines.  
 
-Percentage effects are stacking. Example: two overclocker upgrades make machine run 169% faster (1.3*1.3), not 160% (1+2*0.3). As result, each next such upgrade gives both more effect and more cost.  
+Percentage effects are stacking. Example: two overclocker upgrades make machine run 169% faster (1.3\*1.3), not 160% (1+2\*0.3). As result, each next such upgrade gives both more effect and more cost.  
 Other effects are just summing.
 
 ## Overclocker Upgrade
