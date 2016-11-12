@@ -1,7 +1,7 @@
 Upgrades are Components that allow you to modify and customize at your Wish.     
 There are 4 Types of Upgrades. Each with their own individual use.
 
-### [Machine Upgrades](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades)
+### [[Machine Upgrades]]
 - [Overclocker Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#overclocker-upgrade)
 - [Transformer Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#transformer-ugprade)
 - [EnergyStorage Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#energy-storage-upgrade)
