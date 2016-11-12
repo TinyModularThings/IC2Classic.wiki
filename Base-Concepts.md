@@ -20,6 +20,6 @@ A new feature in IC2 Classic is a modification to the normal Minecraft Shaped Cr
 
 ### The [[Wrench]]
 
-As with many other tech mods, IC2C contains a Wrench. This one is made of Bronze. It has two uses: 1, rotating machine blocks, and 2, _safely harvesting machine blocks_. When broken with a Pickaxe, all IC2C machines drop as some form of Machine Block. When right-clicked with a Wrench on their front face, they have a very good chance (but not a perfect chance) to drop as themselves (and not a Machine Block). The [[Precision Wrench]] consumes EU to use, but will guarantee that a machine drops as itself.
+As with many other tech mods, IC2C contains a Wrench. This one is made of Bronze. It has two uses: 1, rotating machine blocks, and 2, _safely harvesting machine blocks_. When broken with a Pickaxe, all IC2C machines drop as some form of Machine Block. When right-clicked with a Wrench on their front face, they have a very good chance (but not a perfect chance) to drop as themselves (and not a Machine Block). The [[Electric Wrench]] improves that chance, and has an automatic 'lossless' mode that consumes a large amount of EU but forces a machine to not be lost if it otherwise would be. The [[Precision Wrench]] consumes more EU than the Electric Wrench, but is lossless for any machine with a 50% or better drop rate.
 
 <!-- add more -->
