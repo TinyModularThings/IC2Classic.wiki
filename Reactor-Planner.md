@@ -2,7 +2,7 @@ Nuclear Reactors are the most powerful means of generating EU in IndustrialCraft
 
 The Reactor Planner is a MV-tier machine, accepting 128 EU/t input and consuming 100 EU/t while actively simulating a Reactor.
 
-The Reactor Planner has a rather complicated GUI.
+The Reactor Planner has a rather complicated GUI. (The red boxes have been added for explanations.)
 ![Reactor Planner GUI](http://i.imgur.com/p76AGTW.png)
 
 The top two tabs switch the Planner between [[Nuclear Reactor]] mode and [[Steam Reactor]] mode. The + and - buttons to the sides of the heading bar change the number of columns in the Planner. The bottom row of inventory slots is the player's hotbar. It is not used by the Planner.
