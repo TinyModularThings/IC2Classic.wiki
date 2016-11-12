@@ -5,7 +5,6 @@ If that fails then they will drop a Advanced Machine Block
 
 Here a list of the MV Machines:    
 - Centrifugal
-- Charged Electrolyzer
 - Compacting Recycler
 - Crop Harvester
 - Induction Furnace
