@@ -11,5 +11,29 @@ There is a huge list of crops you can breed together:
 - Dandelion
 - Rose
 - Blackthorn
-- 
-- 
+- Tulip
+- Cyazint
+- Venomilia
+- Reed
+- Sticky Reed
+- Cocoa Beans
+- Ferru
+- Aurelia
+- Redwheat
+- Nether Wart
+- Terra Wart
+- Coffee
+- Hops
+- Carrots
+- Potato
+- Red Mushroom
+- Brown Mushroom
+- Cactus
+- Tea
+- Beet Roots
+- Oak Sapling
+- Birch Sapling
+- Spruce Sapling
+- Jungle Sapling
+- Acacia Sapling
+- Dark Oak Sapling
