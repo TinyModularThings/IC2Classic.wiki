@@ -1,5 +1,5 @@
 Upgrades are Components that allow you to modify and customize at your Wish.     
-There are 3 Types of Upgrades. Each with their own individual use.
+There are 4 Types of Upgrades. Each with their own individual use.
 
 ### Machine Upgrades
 - OverClocker Upgrade
@@ -26,4 +26,18 @@ There are 3 Types of Upgrades. Each with their own individual use.
 - Slot Access Upgrade
 - Slot Side Upgrade
 
-### ChargePad Upgrades
+### ChargePad Modules
+- Damage Conversion Module
+- Drain Conversion Module
+- Proximity Booster Module
+- Wide-Bad Booster Module
+- Armour Priority Module
+- Basic Field Expansion Module
+- Field Expansion Module
+- Advanced Field Expansion Module
+
+### Upgrade Kids
+- Crystalizer Upgrade Kit
+- Lapotronic Upgrade Kit
+- Fission Upgrade Kit
+- MFS Unit Upgrade Kit
