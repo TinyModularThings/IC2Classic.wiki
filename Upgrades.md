@@ -19,5 +19,11 @@ There are 3 Types of Upgrades. Each with their own individual use.
 - Round Robin Export Upgrade
 
 ### Inventory Upgrades
+- Automation Upgrade
+- Machine Access Upgrade
+- Rotation Dissable Upgrade
+- Slot Type Upgrade
+- Slot Access Upgrade
+- Slot Side Upgrade
 
 ### ChargePad Upgrades
