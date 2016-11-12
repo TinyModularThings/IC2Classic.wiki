@@ -5,9 +5,9 @@
 ### Transmission & Storage
 
 ### Machines
-#### LV Machines
-#### MV Machines
-#### HV Machines
+##### LV Machines
+##### MV Machines
+##### HV Machines
 
 ### Nuclear Reactors
 
