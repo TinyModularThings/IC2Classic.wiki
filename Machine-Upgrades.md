@@ -1,5 +1,7 @@
 Machine Upgrades are upgrades that can be inserted directly into Machines.  
-They can be stacked and their effect can stack too. (Math: Upgrade Effect ^ Stacksize) 
+
+Percentage effects are stacking. Example: two overclocker upgrades make machine run 169% faster (1.3*1.3), not 160% (1+2*0.3). As result, each next such upgrade gives both more effect and more cost.  
+Other effects are just summing.
 
 ## Overclocker Upgrade
 The Overclocker Upgrade increases speed of a machine.
@@ -8,7 +10,7 @@ The Overclocker Upgrade increases speed of a machine.
 - Power consumption: +60% EU
 - Processing speed: +30%
 
-## Transformer Ugprade
+## Transformer Upgrade
 The Transformer Upgrade increases energy tier of a machine, allowing it to accept higher voltage without explosion.
 
 - Maximum stack size: 64
@@ -22,7 +24,7 @@ Energy Storage Upgrade increases internal energy storage of a machine.
 
 ## Redstone Sensitivity Upgrade
 The Redstone Sensitivity Upgrade allows you to change redstone effect on a machine.    
-A machine that required redstone signal won't need it anymore.    
+A machine that required redstone signal will no longer need it.    
 
 - Maximum stack size: 64
 - Inverts: Redstone sensitivity 
@@ -40,8 +42,8 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.     
 A Basic Import Upgrade imports every Time a machine is finishing a Operation or when the machine was 20 Ticks idle.   
 
-- Maximum Stack-Size: 64, but no stack-boost in a Machine
-- Item Transferrate: 1 Item
+- Maximum stack size: 64, but no stack-boost in a Machine
+- Item transfer rate: 1 Item
 
 ## Import Upgrade
 The Import Upgrade allows you to Import from another Inventory into a Machine.     
@@ -50,9 +52,9 @@ Right Click with the Side Inventory Key Pressed will set you as the owner of the
 A Import Upgrade Imports every time a Machine is finishing a Operation or when the Machine was 20 Ticks idle.     
 Whenever it is Importing something it will use a bit of Energy of the Machines Internal Buffer.      
 
-- Maximum Stack-Size: 64, but no stack-boost in a Machine
-- Item Transferrate: Up to 64 Items
-- Energy Usage: 1 EU for 3 Items (Minium 1 EU)
+- Maximum stack size: 64, but no stack-boost in a Machine
+- Item transfer rate: Up to 64 Items
+- Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 
 ## Basic Export Upgrade
 The Basic Export Upgrade allows you to Export from the Machine to another Inventory.      
@@ -60,8 +62,8 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
 A Basic Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     
 
-- Maximum Stack-Size: 64, but no stack-boost in a Machine
-- Item Transferrate: 1 Item
+- Maximum stack size: 64, but no stack-boost in a Machine
+- Item transfer rate: 1 Item
 
 ## Export Upgrade
 The Export Upgrade allows you to Export from the Machine to another Inventory.      
@@ -69,42 +71,41 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
 A Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     Whenever it is Exporting something it will use a bit of Energy of the Machines Internal Buffer.   
 
-- Maximum Stack-Size: 64, but no stack-boost in a Machine
-- Item Transferrate: Up to 64 Items
-- Energy Usage: 1 EU for 3 Items (Minium 1 EU)
+- Maximum stack size: 64, but no stack-boost in a Machine
+- Item transfer rate: Up to 64 Items
+- Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 
 ## Muffler Upgrade
-The Muffler Upgrade is a Noice Modifier Upgrade. It simply reduces the loudness of your Machine.      
-Making it that you can almost mute a noise Machine that starts to annoy you.
+The Muffler Upgrade simply reduces the loudness of your Machine.      
+Making it that you can almost mute a noise Machine that starts annoying you.
 
-- Maximum Stack-Size: 64
-- Muffle Effect: 20%
+- Maximum stack size: 64
+- Machine volume: -20%
 
 ## Mute Upgrade
-The Mute Upgrade is basicly a Upgraded version of a Sound Muffler Upgrade.
-It dissables all noise of a Machine. And they can not be activated again by other Upgrades.
+The Mute Upgrade is an upgraded version of a Sound Muffler Upgrade.
+It disables all noise of a Machine including one from other upgrades.
 
-- Maximum Stack-Size: 1
-- Muffle Effect: 100%
+- Maximum stack size: 1
+- Machine volume: -100%
 
 ## Experience Collector Upgrade
-The Experience Collector Upgrade is a upgrade that allows you to collect Experience you would get when you pick up the items from a Machine manually. With a little loss. If the recipe has Experience Ouput.
+The Experience Collector Upgrade collects experience as if player extracted items from machine. Upgrade loses some fraction of experience and only works for machines that can give it.
 
-- Maximum Stack-Size: 1
-- Experience Storage: 250 (~13 Level)
+- Maximum stack size: 1
+- Experience storage: 250 (~13 Levels)
 - Experience loss: 90%
 
 ## Energy Multiplier Upgrade
-The Energy Multiplier Upgrade is a very advanced version of the Energy Storage Upgrade.
-It Increases the Internal Machine buffer Drasticly
+The Energy Multiplier Upgrade is a very advanced version of the Energy Storage Upgrade that can drastically increase internal energy buffer.
 
-- Maximum Stack-Size: 3
-- Power Storage: 200% EU
+- Maximum stack size: 3
+- Power storage: +100%
 
 ## Loudness Upgrade
 The Loudness Upgrade is the inverted form of a Muffler Upgrade. It makes Machines louder.
 
-- Maximum Stack-Size: 64
-- Loudness Effect: +35%
+- Maximum stack size: 64
+- Machine volume: +35%
 
 ## Round Robin Export Upgrade
