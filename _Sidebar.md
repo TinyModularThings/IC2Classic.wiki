@@ -7,6 +7,7 @@
 ### Machines
 
 ### Nuclear Reactors
+[[Reactor Planner]]
 
 ### Tools and Armor
 
