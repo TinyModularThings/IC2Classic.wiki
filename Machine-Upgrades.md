@@ -42,7 +42,7 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.     
 A Basic Import Upgrade imports every Time a machine is finishing a Operation or when the machine was 20 Ticks idle.   
 
-- Stack-size: 64, but no stack-boost in a Machine
+- Maximum Stack-Size: 64, but no stack-boost in a Machine
 - Item Transferrate: 1 Item
 
 ## Import Upgrade
@@ -52,7 +52,7 @@ Right Click with the Side Inventory Key Pressed will set you as the owner of the
 A Import Upgrade Imports every time a Machine is finishing a Operation or when the Machine was 20 Ticks idle.     
 Whenever it is Importing something it will use a bit of Energy of the Machines Internal Buffer.      
 
-- Stack-size: 64, but no stack-boost in a Machine
+- Maximum Stack-Size: 64, but no stack-boost in a Machine
 - Item Transferrate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minium 1 EU)
 
@@ -62,7 +62,7 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
 A Basic Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     
 
-- Stack-size: 64, but no stack-boost in a Machine
+- Maximum Stack-Size: 64, but no stack-boost in a Machine
 - Item Transferrate: 1 Item
 
 ## Export Upgrade
@@ -71,6 +71,21 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
 A Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     Whenever it is Exporting something it will use a bit of Energy of the Machines Internal Buffer.   
 
-- Stack-size: 64, but no stack-boost in a Machine
+- Maximum Stack-Size: 64, but no stack-boost in a Machine
 - Item Transferrate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minium 1 EU)
+
+## Muffler Upgrade
+The Muffler Upgrade is a Noice Modifier Upgrade. It simply reduces the loudness of your Machine.      
+Making it that you can almost mute a noise Machine that starts to annoy you.
+
+- Maximum Stack-Size: 64
+- Muffle Effect: 20%
+
+## Mute Upgrade
+The Mute Upgrade is basicly a Upgraded version of a Sound Muffler Upgrade.
+It dissables all noise of a Machine. And they can not be activated again by other Upgrades.
+
+- Maximum Stack-Size: 1
+- Muffle Effect: 100%
+
