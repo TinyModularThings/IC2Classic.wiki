@@ -1,40 +1,38 @@
-Machine Upgrades are Upgrade that can be inserted directly into Machines.
-They can be stackt and their effect can stack too. (Math: Upgrade Effect ^ Stacksize) 
+Machine Upgrades are upgrades that can be inserted directly into Machines.  
+They can be stacked and their effect can stack too. (Math: Upgrade Effect ^ Stacksize) 
 
 ## Overclocker Upgrade
-The Overclocker Upgrade is a Machine Upgrade which allow you to increase the Speed of a Machine.
+The Overclocker Upgrade increases speed of a machine.
 
-- Maximum Stack-Size: 64
-- Power Consumption: +60% EU
-- Processing Speed: +30%
+- Maximum stack size: 64
+- Power consumption: +60% EU
+- Processing speed: +30%
 
 ## Transformer Ugprade
-The Transformer Upgrade allows you to increase the Energy Tier of a Machine,     
-So that it does allow you to inject more EU without the worry of an Explosion
+The Transformer Upgrade increases energy tier of a machine, allowing it to accept higher voltage without explosion.
 
-- Maximum Stack-Size: 64
-- Machine Tier: +1 (Max 13)
+- Maximum stack size: 64
+- Machine tier: +1 (Max 13)
 
 ## Energy Storage Upgrade
-Energy Storage Upgrade increases the Internal Energy Storage of a Machine.
+Energy Storage Upgrade increases internal energy storage of a machine.
 
-- Maximum Stack-Size: 64
-- Power Storage: +10000 EU
+- Maximum stack size: 64
+- Power storage: +10000 EU
 
 ## Redstone Sensitivity Upgrade
-The Redstone Sensitivity Upgrade allows you to change the redstone effect on a Machine.    
-Machines that required a redstone signal does not need it anymore.    
+The Redstone Sensitivity Upgrade allows you to change redstone effect on a machine.    
+A machine that required redstone signal won't need it anymore.    
 
-- Maximum Stack-Size: 64
-- Inverts: Redstone Sensitivity 
+- Maximum stack size: 64
+- Inverts: Redstone sensitivity 
 
 ## Redstone Inverter Upgrade
-The Redstone Inverter Upgrade Invertes the Redstone requirement on a Machine.     
-If it is not ignoring a Redstone Signal.     
-If a machine needed no signal to be active it will need it after inserting that upgrade.     
+The Redstone Inverter Upgrade Invertes redstone requirement on a machine, which not ignores redstone signal.       
+A machine that haven't required redstone signal will need it after inserting the upgrade.     
 
-- Maximum Stack-Size: 64
-- Inverts: Redstone Requirement
+- Maximum stack size: 64
+- Inverts: Redstone requirement
 
 ## Basic Import Upgrade
 The Basic Import Upgrade allows you to Import from another Inventory into a Machine.     
