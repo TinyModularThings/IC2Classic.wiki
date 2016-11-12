@@ -3,6 +3,7 @@
 ### Generators
 
 ### Transmission & Storage
+[[Charge Pads]]
 
 ### Machines
 [[LV Machines]]     
