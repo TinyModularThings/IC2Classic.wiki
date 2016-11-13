@@ -5,6 +5,7 @@ The order can be important.
 There are Two Types of Inventory Upgrades.
 - Slot Modifiers (Which effect slots of a machine)
 - Machine Modifiers (Which effect the machine)
+
 Machine Modifiers can be installed into every Machine that accepts Inventory Upgrades,    
 while not every Machine can not Accept Slot Modifiers. (In This case Nuclear Reactors cant)
 
