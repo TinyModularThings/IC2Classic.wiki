@@ -27,7 +27,7 @@ There are several types of Reactor components.
 * [[Condensators]] also absorb heat, however rather than being cooled, they are in stead repaired by removing them from the reactor and crafting them with either Redstone or Lapis Lazuli.
 * [[Heat Pack]]s generate heat themselves but not energy. However, Heat Packs will not emit heat directly to the Reactor hull (only adjacent components), and will stop generating heat when the reactor hull reaches a temperature equal to 1000 times the number of Heat Packs stacked in one slot. Unlike other reactor components, Heat Packs are stackable, up to 64.
 * [[Heat Vents]] absorb Heat emitted by adjacent components (however they will not draw in heat themselves) and dissipate it. Some Vents also absorb heat directly from the reactor hull.
-* [[Spreading Vents]] do not absorb heat. In stead, they remove heat from all of their adjacent components.
+* Spreading Vents do not absorb heat. In stead, they remove heat from all of their adjacent components.
 * [[Heat Exchangers]] attempt to equalize the heat stored within themselves and adjacent components.
 * [[Reactor Platings]] increase the heat limit of the Reactor hull, increase the temperature levels at which a reactor's surroundings catch fire, and depending on their type either increase or decrease the force of a meltdown explosion.
 * [[Reflectors]] cause adjacent Uranium Cells to generate additional heat and EU. This allows for more fuel-efficient Reactor designs.
