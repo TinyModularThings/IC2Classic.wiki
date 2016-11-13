@@ -67,3 +67,5 @@ Also you have to save changes by clicking the Save button.
 The Slot Side Upgrade is advanced Version of the Slot Type Upgrade.     
 The only difference is instead of defining Access via Slot type you can define Slots themselves which side it can be accessed from.     
 Everything else is the same as the Slot Type Upgrade.
+
+- Upgrade Type: Slot Modifier
