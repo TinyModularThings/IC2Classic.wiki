@@ -46,11 +46,9 @@ A Basic Import Upgrade imports every Time a machine is finishing a Operation or 
 - Item transfer rate: 1 Item
 
 ## Import Upgrade
-The Import Upgrade allows you to Import from another Inventory into a Machine.     
-Right Click on a Blocks Side and it will copy the direction the Side is facing. Shift Right Click for the opposite side.      
-Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.      
-A Import Upgrade Imports every time a Machine is finishing a Operation or when the Machine was 20 Ticks idle.     
-Whenever it is Importing something it will use a bit of Energy of the Machines Internal Buffer.      
+The Import Upgrade is a more Advanced Version of a Basic Import Upgrade.     
+The only real difference is that it can import a lot more items and is using Energy to do that.    
+The energy will be consumed from the internal machine buffer.     
 
 - Maximum stack size: 64, but no stack-boost in a Machine
 - Item transfer rate: Up to 64 Items
@@ -66,10 +64,9 @@ A Basic Export Upgrade Exports every time a Machine is finishing a Operation or 
 - Item transfer rate: 1 Item
 
 ## Export Upgrade
-The Export Upgrade allows you to Export from the Machine to another Inventory.      
-Right Click on a Blocks Side and it will copy the direction the Side is facing. Shift Right Click for the opposite side.      
-Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
-A Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     Whenever it is Exporting something it will use a bit of Energy of the Machines Internal Buffer.   
+The Export Upgrade is a more Advanced Version of a Basic Export Upgrade.     
+The only real difference is that it can export a lot more items and using Energy to do that.     
+The energy will be consumed from the internal machine buffer.     
 
 - Maximum stack size: 64, but no stack-boost in a Machine
 - Item transfer rate: Up to 64 Items
