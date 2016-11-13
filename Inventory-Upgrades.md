@@ -52,7 +52,7 @@ if it is a differend Machine Type then the Upgrade knows then it will be not act
 - Upgrade Type: Slot Modifier
 
 ## Slot Access Upgrade
-The Slot Access Upgrade is basicly a combo of a Slot Type & Machine Access Upgrade.     
+The Slot Access Upgrade is basicly a combo of a Slot Side & Machine Access Upgrade.     
 What this allows you to do is that you can define with this Upgrade the Access rule to each slot for each side.     
 You can say: Slot 0 is you can only insert from the Top and all other sides can be only exported.     
 This can be usefull in the case if you want to make differend things happen on a differend side.
@@ -64,4 +64,6 @@ Also you have to save changes by clicking the Save button.
 - Upgrade Type: Slot Modifier
 
 ## Slot Side Upgrade
-
+The Slot Side Upgrade is advanced Version of the Slot Type Upgrade.     
+The only difference is instead of defining Access via Slot type you can define Slots themselves which side it can be accessed from.     
+Everything else is the same as the Slot Type Upgrade.
