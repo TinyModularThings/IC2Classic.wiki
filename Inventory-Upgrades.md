@@ -21,7 +21,12 @@ That means every slot can no longer be accessed.
 - Upgrade Type: Slot Modifier
 
 ## Machine Access Upgrade
-- Gets some changes before the documentation happens
+The Machine Access Upgrade allows you to Modify the Access Rule to a Machine.     
+(Example: You can say: North = Export Only, Bottom = Import Only, South = Closed, East = In/Out)     
+First thing you have to do is: Sneak Click on a Machine that will import the Machine Data from that Machine and load it into the Upgrade.     
+Then you can RightClick on a BlockSide and it will modify the Access Rule based on the Side is looking at.     
+If the Upgrade is not initialized it will not allow you to add any Modification to it.     
+Also it will remember which Machine Type you laded from (Macerator for example) and if you try to add it to a Electric Furnace it will prevent adding data to it to prevent any Issues.
 
 ## Rotation Dissable Upgrade
 The Rotation Dissable Upgrade is very Basic.      
