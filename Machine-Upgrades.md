@@ -65,7 +65,7 @@ A Basic Export Upgrade Exports every time a Machine is finishing a Operation or 
 
 ## Export Upgrade
 The Export Upgrade is a more Advanced Version of a Basic Export Upgrade.     
-The only real difference is that it can export a lot more items and using Energy to do that.     
+The only real difference is that it can export a lot more items and uses energy to do that.     
 The energy will be consumed from the internal machine buffer.     
 
 - Maximum stack size: 64, but no stack-boost in a Machine
@@ -100,21 +100,21 @@ The Energy Multiplier Upgrade is a very advanced version of the Energy Storage U
 - Power storage: +100%
 
 ## Loudness Upgrade
-The Loudness Upgrade is the inverted form of a Muffler Upgrade. It makes Machines louder.
+The Loudness Upgrade is the inverted form of a Muffler Upgrade. It makes machines louder.
 
 - Maximum stack size: 64
 - Machine volume: +35%
 
 ## Round Robin Export Upgrade
-The Round Robin Export Upgrade is the more Advanced Version of an Export Upgrade.    
-The real difference is that that you can setup multiple Directions in differend slots and it will go through them.    
+The Round Robin Export Upgrade is advanced version of Export upgrade.    
+The difference is that that you can set multiple directions in different slots and it will go through them.    
 Now until it has send a List of Items to 1 side it will not switch not to the next direction.     
-The List of Items will be defined by the Machine itself. It can be either the current Processing Results or just what it has in its inventory.      
-The amount that get sended does not matter in that case. Just that it did send something.      
+Exported slots will be defined by the machine itself. It can be either the current processing results or just whole inventory.      
+The amount that get sent does not matter in that case. Just that it did send something.      
 Using the Mode Switch Key while RightClicking the Upgrade allows you to switch between the slots.
 Sneaking while doing that will clear that slot.
 
 - Maximum stack size: 64
-- Item transfer rate: Up to 64 Items
-- Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
-- Direction Slots: 4
+- Item transfer rate: up to 64 items
+- Energy usage: 1 EU for 3 items (Minimum 1 EU)
+- Direction slots: 4
