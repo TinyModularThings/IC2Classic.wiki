@@ -17,6 +17,8 @@ There is also a special vent called the Component Heat Vent. The Component Heat 
 
 Electric Heat Vents absorb and dissipate twice as much heat as standard Vents, however they also consume 0.005EU/t for each point of Heat they can dissipate. This EU is subtracted from the Reactor's normal output. Electric Heat Vents can also store up to 10,000 heat each.
 
+Electric Heat Vents are only fully active when the Reactor itself is active (receiving a Redstone signal, ticking Fuel Cells). When the Reactor is not active, they will work at half power (like regular Heat Vents).
+
 * Electric Heat Vent: Dissipates 12 heat from itself per tick, at the cost of 0.06EU/t
 * Electric Reactor Heat Vent: Extracts 10 heat from the reactor hull, and dissipates 10 heat from itself per tick, at the cost of 0.05EU/t
 * Electric Overclocked Heat Vent: Extracts 72 heat from the reactor hull, and dissipates 40 heat from itself per tick, at the cost of 0.2 EU/t
@@ -32,3 +34,5 @@ Because Steam Vents convert Heat into Steam, they have much more complex mechani
 * Reactor Steam Vent: Extracts 5 heat from the reactor hull, and dissipates up to 5 heat from itself per tick, to generate up to 20 Steam per tick. Stores up to 5mB Water.
 * Overclocked Steam Vent: Extracts 36 heat from the reactor hull, and dissipates up to 20 heat from itself per tick, to generate up to 80 Steam per tick. Stores up to 20mB Water.
 * Advanced Steam Vent: Dissipates up to 12 heat from itself per tick to generate up to 48 Steam per tick. Stores up to 12mB Water.
+
+If a Steam Vent does not contain water, it will cool itself very slowly (-1 heat every 40 ticks).
