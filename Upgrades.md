@@ -18,10 +18,10 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Loudness Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#loudness-upgrade)
 - [Round Robin Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#round-robin-export-upgrade)
 
-### Inventory Upgrades
-- Automation Upgrade
-- Machine Access Upgrade
-- Rotation Dissable Upgrade
+### [[Inventory Upgrades]]
+- [Automation Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#automation-upgrade)
+- [Machine Access Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#machine-access-upgrade)
+- [Rotation Dissable Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#rotation-dissable-upgrade)
 - Slot Type Upgrade
 - Slot Access Upgrade
 - Slot Side Upgrade
