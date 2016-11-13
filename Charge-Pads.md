@@ -8,4 +8,4 @@ By default, the Charge Pad will only charge items in the player's armor slots, o
 
 The modifier slot modifies a few other properties of the charge pad field. The Armor Priority Module causes the Pad to charge the player's equipped armor, and only after all armor is charged, look at the hotbar. The other two current modifiers are offensive. The Drain Conversion Module causes the Charge Pad to drain energy from players standing on it, rather than give energy. The Damage Conversion Module causes the Charge Pad to deal rapid, lethal poison damage to any entity standing on it. Note that if a Pad has either a Drain or Damage Conversion Module placed in it, it will ignore all right-click interactions from all sides other than the bottom.
 
-Note: Landing on a Charge Pad hard enough to take falling damage will result in the player in stead receiving 5.5 hearts of Electrical damage.
+Note: Landing on a Charge Pad hard enough to take falling damage will result in the player in stead receiving a flat amount of Electrical damage, based on the level of Charge Pad fallen on. This can make otherwise fatal falls survivable... but still painful.
