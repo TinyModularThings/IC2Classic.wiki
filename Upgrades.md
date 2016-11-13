@@ -16,7 +16,7 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Experience Collector Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#experience-collector-upgrade)
 - [Energy Multiplier Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#energy-multiplier-upgrade)
 - [Loudness Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#loudness-upgrade)
-- Round Robin Export Upgrade
+- [Round Robin Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#round-robin-export-upgrade)
 
 ### Inventory Upgrades
 - Automation Upgrade
