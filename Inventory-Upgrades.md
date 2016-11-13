@@ -28,6 +28,25 @@ Then you can RightClick on a BlockSide and it will modify the Access Rule based 
 If the Upgrade is not initialized it will not allow you to add any Modification to it.     
 Also it will remember which Machine Type you laded from (Macerator for example) and if you try to add it to a Electric Furnace it will prevent adding data to it to prevent any Issues.
 
+- Upgrade Type: Machine Modifier
+
 ## Rotation Dissable Upgrade
 The Rotation Dissable Upgrade is very Basic.      
 You put it into a Machine that supports Rotation and it will no longer Rotate Side Access.
+
+- Upgrade Type: Machine Modifier
+
+## Slot Type Upgrade
+The Slot Type Upgrade is a bit more advanced then the other Inventory Upgrades.     
+It allows you to set a group of Slots Based of their Type to each direction only.    
+Like the Machine Access Upgrade do you need to Sneak Click to a Machine to initialize the Upgrade.     
+But instead of Rightclicking onto BlockSides you will just need to right Click the Upgrade and it will open a gui for you.      
+This gui contains a list of Names & 6 Buttons for each Name.       
+These buttons allow you to say which Slot Type is accessable to which side.       
+It can be any combination as you wish. But that will effect all slots of that type.     
+Pressing the + & - Button allow you to scrol through the list if there is to many Entries to show at once.   
+When you made Changes you have to Press the Save Button else the Changes will not be saved to the Upgrade.   
+And when you install the Upgrade to a machine it counts for the same rules as Machine Access Upgrade,     
+if it is a differend Machine Type then the Upgrade knows then it will be not activated in the Machine.
+
+- Upgrade Type: Slot Modifier
