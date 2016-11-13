@@ -11,8 +11,8 @@
 [[HV Machines]]      
 
 ### Nuclear Reactors
-[[Reactor Planner]]
-[[Nuclear Reactor]]
+[[Reactor Planner]]       
+[[Nuclear Reactor]]        
 [[Steam Reactor]]
 
 ### Tools and Armor
