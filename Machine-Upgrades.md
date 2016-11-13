@@ -106,3 +106,15 @@ The Loudness Upgrade is the inverted form of a Muffler Upgrade. It makes Machine
 - Machine volume: +35%
 
 ## Round Robin Export Upgrade
+The Round Robin Export Upgrade is the more Advanced Version of an Export Upgrade.    
+The real difference is that that you can setup multiple Directions in differend slots and it will go through them.    
+Now until it has send a List of Items to 1 side it will not switch not to the next direction.     
+The List of Items will be defined by the Machine itself. It can be either the current Processing Results or just what it has in its inventory.      
+The amount that get sended does not matter in that case. Just that it did send something.      
+Using the Mode Switch Key while RightClicking the Upgrade allows you to switch between the slots.
+Sneaking while doing that will clear that slot.
+
+- Maximum stack size: 64
+- Item transfer rate: Up to 64 Items
+- Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
+- Direction Slots: 4
