@@ -50,3 +50,18 @@ And when you install the Upgrade to a machine it counts for the same rules as Ma
 if it is a differend Machine Type then the Upgrade knows then it will be not activated in the Machine.
 
 - Upgrade Type: Slot Modifier
+
+## Slot Access Upgrade
+The Slot Access Upgrade is basicly a combo of a Slot Type & Machine Access Upgrade.     
+What this allows you to do is that you can define with this Upgrade the Access rule to each slot for each side.     
+You can say: Slot 0 is you can only insert from the Top and all other sides can be only exported.     
+This can be usefull in the case if you want to make differend things happen on a differend side.
+One thing you have to keep in mind: Slot Access Rules are hardcoded.      
+So you can not say to a slot that can be only inserted to extracting only.    
+And another difference is: The Gui has 6 buttons for each slot and when you click them its modifying the AccessRule with it.     
+Also you have to save changes by clicking the Save button.
+
+- Upgrade Type: Slot Modifier
+
+## Slot Side Upgrade
+
