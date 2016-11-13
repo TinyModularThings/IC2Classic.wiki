@@ -22,9 +22,9 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Automation Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#automation-upgrade)
 - [Machine Access Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#machine-access-upgrade)
 - [Rotation Dissable Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#rotation-dissable-upgrade)
-- Slot Type Upgrade
-- Slot Access Upgrade
-- Slot Side Upgrade
+- [Slot Type Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-type-upgrade)
+- [Slot Access Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-access-upgrade)
+- [Slot Side Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-side-upgrade)
 
 ### ChargePad Modules
 - Damage Conversion Module
