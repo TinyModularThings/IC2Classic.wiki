@@ -18,7 +18,8 @@
 ### Tools and Armor
 
 ### [[Upgrades]]
-[[Machine Upgrades]]
+[[Machine Upgrades]]      
+[[Inventory Upgrades]]
 
 ### Components
 
