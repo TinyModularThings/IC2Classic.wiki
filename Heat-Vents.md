@@ -30,5 +30,5 @@ Because Steam Vents convert Heat into Steam, they have much more complex mechani
 
 * Steam Vent: Dissipates up to 6 heat from itself to generate up to 24 Steam per tick. Stores up to 6mB Water.
 * Reactor Steam Vent: Extracts 5 heat from the reactor hull, and dissipates up to 5 heat from itself per tick, to generate up to 20 Steam per tick. Stores up to 5mB Water.
-* Overclocked Steam Vent: Extracts 36 heat from the reactor hull, and dissipates up to 20 heat from itself per tick, to generate up to 144 Steam per tick. Stores up to 36mB Water.
+* Overclocked Steam Vent: Extracts 36 heat from the reactor hull, and dissipates up to 20 heat from itself per tick, to generate up to 80 Steam per tick. Stores up to 36mB Water.
 * Advanced Steam Vent: Dissipates up to 12 heat from itself per tick to generate up to 48 Steam per tick. Stores up to 12mB Water.
