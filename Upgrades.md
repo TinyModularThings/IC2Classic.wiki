@@ -14,10 +14,11 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Muffler Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#muffler-upgrade)
 - [Mute Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#mute-upgrade)
 - [Experience Collector Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#experience-collector-upgrade)
-- [Efficency Upgrade]()
+- [Efficency Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#efficency-upgrade)
 - [Energy Multiplier Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#energy-multiplier-upgrade)
 - [Loudness Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#loudness-upgrade)
 - [Round Robin Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#round-robin-export-upgrade)
+- [Slowness Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#slowness-upgrade)
 
 ### [[Inventory Upgrades]]
 - [Automation Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#automation-upgrade)
