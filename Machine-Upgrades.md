@@ -93,6 +93,14 @@ The Experience Collector Upgrade collects experience as if player extracted item
 - Experience storage: 250 (~13 Levels)
 - Experience loss: 90%
 
+## Efficency Upgrade
+The Efficency Upgrade is basicly a Power Consumer decreaser.     
+You can put it into machines to let them use less power.
+Only downside you need to have either a crazy power consumption or a lot of them to actually show a effect.
+
+- Maximum stack size: 16
+- Power consumption: -5% EU
+
 ## Energy Multiplier Upgrade
 The Energy Multiplier Upgrade is a very advanced version of the Energy Storage Upgrade that can drastically increase internal energy buffer.
 
@@ -118,3 +126,12 @@ Sneaking while doing that will clear that slot.
 - Item transfer rate: up to 64 items
 - Energy usage: 1 EU for 3 items (Minimum 1 EU)
 - Direction slots: 4
+
+## Slowness Upgrade
+The Slowness Upgrade is the opposite of the Oveclocker upgrade just more drasticly.      
+What it basicly does is slowing down your machine and reducing power consumption to make it more efficent.
+But unlike the Efficency Upgrade this upgrade does decrease the power consumption a lot.
+
+- Maximum stack size: 5
+- Power consumption: -40% EU
+- Processing speed: -50%
