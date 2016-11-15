@@ -21,7 +21,8 @@
 
 ### [[Upgrades]]
 [[Machine Upgrades]]      
-[[Inventory Upgrades]]
+[[Inventory Upgrades]]      
+[[Chargepad Modules]]
 
 ### Components
 
