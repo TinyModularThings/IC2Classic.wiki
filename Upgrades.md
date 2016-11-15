@@ -29,14 +29,14 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Slot Side Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-side-upgrade)
 
 ### [[ChargePad Modules]]
-- Damage Conversion Module
-- Drain Conversion Module
-- Proximity Booster Module
-- Wide-Band Booster Module
-- Armour Priority Module
-- Basic Field Expansion Module
-- Field Expansion Module
-- Advanced Field Expansion Module
+- [Damage Conversion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#damage-conversion-module)
+- [Drain Conversion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#drain-conversion-module)
+- [Proximity Booster Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#proximity-booster-module)
+- [Wide-Band Booster Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#wide-band-booster-module)
+- [Armour Priority Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#armour-priority-module)
+- [Basic Field Expansion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#basic-field-expansion-module)
+- [Field Expansion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#field-expansion-module)
+- [Advanced Field Expansion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#advanced-field-expansion-module)
 
 ### [[Upgrade Kids]]
 - Crystalizer Upgrade Kit
