@@ -11,7 +11,9 @@ But you can change it via [[Config]].
 
 ### Drain Conversion Module
 The Drain Conversion Module causes your Chargepad to drain Energy instead of Charging energy from the nearby Entities.     
-The energy that will be drained is lost. It will not be stored in the chargepad, also its using the Chargepads energy to drain the Energy out of the items.      
+The energy that will be drained is lost.       
+It will not be stored in the chargepad,     
+also its using the Chargepads energy to drain the Energy out of the items.      
 Also like the Damage Conversion Module when the modul is installed you can only access the Chargepad from the bottom, but that can be changed via [[Config]]
 
 ### Proximity Booster Module
@@ -27,7 +29,7 @@ The Armour Priority Module changes the Chargepad to prioritize the Armor slots b
 
 ### Basic Field Expansion Module
 The Basic Field Expansion Module expands the Range where the chargepad can effect people.      
-This effect can be installed only once. Installing the same type more often will have no effect.
+This effect can be installed only once. Installing the same type more often will have no effect.     
 Also you still have to stay on the Chargepad to keep it activated.
 
 - Expansion Radius: 1 Block
