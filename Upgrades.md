@@ -28,7 +28,7 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Slot Access Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-access-upgrade)
 - [Slot Side Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-side-upgrade)
 
-### ChargePad Modules
+### [[ChargePad Modules]]
 - Damage Conversion Module
 - Drain Conversion Module
 - Proximity Booster Module
@@ -38,7 +38,7 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - Field Expansion Module
 - Advanced Field Expansion Module
 
-### Upgrade Kids
+### [[Upgrade Kids]]
 - Crystalizer Upgrade Kit
 - Lapotronic Upgrade Kit
 - Fission Upgrade Kit
