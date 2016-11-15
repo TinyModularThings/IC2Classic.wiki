@@ -5,10 +5,3 @@ If that fails then they will drop a Advanced Machine Block.
 
 HV Machines can not Accept any Machine Upgrades at all.     
 But if they do support Inventory Upgrades then you can insert any of them.     
-
-Here is a list of all HV Machines:
-- Electric Enchanter
-- Mass Fabricator
-- Teleporter
-- Terraformer
-- Uranium Enricher
