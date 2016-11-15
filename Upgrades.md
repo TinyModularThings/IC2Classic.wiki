@@ -32,7 +32,7 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - Damage Conversion Module
 - Drain Conversion Module
 - Proximity Booster Module
-- Wide-Bad Booster Module
+- Wide-Band Booster Module
 - Armour Priority Module
 - Basic Field Expansion Module
 - Field Expansion Module
