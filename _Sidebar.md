@@ -14,6 +14,7 @@
 [[Reactor Planner]]       
 [[Nuclear Reactor]]        
 [[Steam Reactor]]        
+[[Fuel Cells]]        
 [[Heat Vents]]        
 
 ### Tools and Armor
