@@ -5,7 +5,7 @@
 ### Transmission & Storage
 [[Charge Pads]]
 
-### Machines
+### [[Machines]]
 [[LV Machines]]     
 [[MV Machines]]      
 [[HV Machines]]      
