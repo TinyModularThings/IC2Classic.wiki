@@ -7,6 +7,8 @@ There is only 3 situations where keybindings will be used and how they beeing us
 
 Keybindings can be modified via Minecrafts Keybinding-config as you wish. So you are not forced to stay with the original keys.
 
+Also in the [[Config]] there is a Option where you can enable or dissable that keybindings can be still used when you are in any form of gui that allows you to input key information. By default this feature is enabled
+
 List of Keybindings:
 
 ### Alt Key
