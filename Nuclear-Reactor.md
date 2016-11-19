@@ -6,7 +6,7 @@ The energy production of a Nuclear Reactor is dependent upon the pattern of comp
 
 **Note:** It is highly recommended that any intended Reactor design be first tested using the [[Reactor Planner]].
 
-The critical safety concern when designing Nuclear Reactors is heat. Nuclear fission gets *hot*. And that heat has to go somewhere. Heat is produced by [[Fuel Rods]], and either dumped into adjacent [[Heat Vents]], [[Coolant Cells]], [[Heat Exchangers]], or [[Condensators]]; or if none are available, into the reactor hull itself. Every heat-absorbing component has a maximum heat limit, displayed by its durability bar. If a component reaches its heat limit, it will be destroyed. (When this happens, it usually leads to more components failing, and very quickly the entire reactor exploding.)
+The critical safety concern when designing Nuclear Reactors is heat. Nuclear fission gets *hot*. And that heat has to go somewhere. Heat is produced by [[Fuel Cells]], and either dumped into adjacent [[Heat Vents]], [[Coolant Cells]], [[Heat Exchangers]], or [[Condensators]]; or if none are available, into the reactor hull itself. Every heat-absorbing component has a maximum heat limit, displayed by its durability bar. If a component reaches its heat limit, it will be destroyed. (When this happens, it usually leads to more components failing, and very quickly the entire reactor exploding.)
 
 The reactor hull itself can by default hold 10,000 heat units. This limit can be increased by placing [[Reactor Platings]] in the design. As the reactor hull heats, various negative effects start to occur on its surroundings.
 
