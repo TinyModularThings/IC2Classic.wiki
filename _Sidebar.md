@@ -16,6 +16,8 @@
 [[Steam Reactor]]        
 [[Fuel Cells]]        
 [[Heat Vents]]        
+[[Heat Exchangers]]        
+[[Coolant Cells]]        
 
 ### Tools and Armor
 
