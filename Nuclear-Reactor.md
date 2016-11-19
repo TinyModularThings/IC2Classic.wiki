@@ -1,6 +1,6 @@
 The **Nuclear Reactor** is the ultimate advancement in IndustrialCraft energy generation technology. Customizable, extendable, extremely powerful, only needing re-fueling once every few hours, and capable of obliterating an entire base if used carelessly. As Alblaka would have it, the ultimate in "HAYO!"
 
-The energy production of a Nuclear Reactor is dependent upon the pattern of components placed in it. Each component in a Reactor will interact with either its four adjacent components, the reactor "hull" itself, or both.
+The energy production, and safety, of a Nuclear Reactor is dependent upon the pattern of components placed in it. Each component in a Reactor will interact with either its four adjacent components, the reactor "hull" itself, or both.
 
 ### Safety
 
