@@ -1,3 +1,5 @@
+Needs a rewrite!
+
 The **Nuclear Jetpack** is an upgraded version of the Electric Jetpack. It has a maximum storage of 30,000 EU.
 
 The Nuclear Jetpack is very similar to a normal Electric Jetpack, however, it cannot be charged. Instead, it has an internal [[Nuclear Reactor]] with a 5x5 grid that can be accessed by shift-right clicking. It starts that reactor once the charge drops lower than 30% and disengages it once the jetpack is full automatically.
