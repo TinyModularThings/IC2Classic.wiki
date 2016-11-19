@@ -36,3 +36,4 @@
 ### Other Blocks and Items
 
 ### Config
+[[Keybindings]]
