@@ -21,6 +21,8 @@
 
 ### Tools and Armor
 
+[[Nuclear Jetpack]]
+
 ### [[Upgrades]]
 [[Machine Upgrades]]      
 [[Inventory Upgrades]]      
