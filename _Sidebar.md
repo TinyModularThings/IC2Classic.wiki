@@ -16,6 +16,7 @@
 [[Steam Reactor]]        
 [[Uranium Enricher]]        
 [[Fuel Cells]]        
+[[Neutron Reflectors]]        
 [[Heat Vents]]        
 [[Heat Exchangers]]        
 [[Coolant Cells]]        
