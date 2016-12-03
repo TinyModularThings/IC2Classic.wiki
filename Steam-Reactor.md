@@ -8,7 +8,7 @@ As with the Nuclear Reactor, testing designs in the [[Reactor Planner]] is highl
 
 The Steam Reactor uses the same design ideas as the Nuclear Reactor. Its multiblock structure uses Steam Reactor Chambers rather than regular Reactor Chambers, but is otherwise the same.
 
-There are two differences to the list of components the reactors can use.
+There are a few differences to the list of components the reactors can use.
 * Steam Reactors cannot use Heat Packs
 * Steam Reactors cannot use Electric [[Heat Vents]]. In stead, they can use Steam Heat Vents.
 * Steam Reactors cannot use [[Depleted Isotope Cells]] and thus cannot be used as Breeders
