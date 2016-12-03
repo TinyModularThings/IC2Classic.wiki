@@ -30,7 +30,7 @@ There are several types of Reactor components.
 * Spreading Vents do not absorb heat. In stead, they remove heat from all of their adjacent components.
 * [[Heat Exchangers]] attempt to equalize the heat stored within themselves and adjacent components.
 * [[Reactor Platings]] increase the heat limit of the Reactor hull, increase the temperature levels at which a reactor's surroundings catch fire, and depending on their type either increase or decrease the force of a meltdown explosion.
-* [[Reflectors]] cause adjacent Uranium Cells to generate additional heat and EU. This allows for more fuel-efficient Reactor designs.
+* [[Neutron Reflectors]] cause adjacent Uranium Cells to generate additional heat and EU. This allows for more fuel-efficient Reactor designs.
 * [[Depleted Isotope Cells]] generate the same heat as regular Fuel Cells, but no EU. If they are placed adjacent to other Fuel Cells, they will re-charge themselves, and when fully charged can be crafted into Fuel Cells. A reactor that re-charges Depleted Cells is known as a **Breeder Reactor**.
 
 ### Reactor Ticks and Fuel Cell Pulses
