@@ -22,7 +22,7 @@ The Nuclear Reactor itself can be either a single block, or an up-to-7-block mul
 
 There are several types of Reactor components.
 
-* [[Fuel Cells]] are made of either Uranium or Uranium and additives. Fuel Cells emit heat and generate EU.
+* [[Fuel Cells]] are made of either Uranium or Uranium and additives. (The five types of Enriched Uranium are made in the [[Uranium Enricher]].) Fuel Cells emit heat and generate EU.
 * [[Coolant Cells]] absorb heat emitted by adjacent components and store it.
 * [[Condensators]] also absorb heat, however rather than being cooled, they are in stead repaired by removing them from the reactor and crafting them with either Redstone or Lapis Lazuli.
 * [[Heat Pack]]s generate heat themselves but not energy. However, Heat Packs will not emit heat directly to the Reactor hull (only adjacent components), and will stop generating heat when the reactor hull reaches a temperature equal to 1000 times the number of Heat Packs stacked in one slot. Unlike other reactor components, Heat Packs are stackable, up to 64.
