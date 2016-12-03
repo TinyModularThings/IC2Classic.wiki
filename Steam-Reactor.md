@@ -11,6 +11,7 @@ The Steam Reactor uses the same design ideas as the Nuclear Reactor. Its multibl
 There are two differences to the list of components the reactors can use.
 * Steam Reactors cannot use Heat Packs
 * Steam Reactors cannot use Electric [[Heat Vents]]. In stead, they can use Steam Heat Vents.
+* Steam Reactors cannot use [[Depleted Isotope Cells]] and thus cannot be used as Breeders
 
 Steam Reactors do not output EU. In stead, Steam Heat Vents take in Water and heat, and convert them into Steam, which can then be extracted from the Reactor to generate energy. Therefore, while regular Heat Vents can be installed in a Steam Reactor, their use is effectively a waste of energy.
 
