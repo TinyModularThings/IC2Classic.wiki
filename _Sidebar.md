@@ -14,10 +14,12 @@
 [[Reactor Planner]]       
 [[Nuclear Reactor]]        
 [[Steam Reactor]]        
+[[Uranium Enricher]]        
 [[Fuel Cells]]        
 [[Heat Vents]]        
 [[Heat Exchangers]]        
 [[Coolant Cells]]        
+[[Depleted Isotope Cells]]        
 
 ### Tools and Armor
 
