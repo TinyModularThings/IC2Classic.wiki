@@ -4,7 +4,7 @@ It maybe not the fastest way of growing your crops in the beginning but when you
 then you will have some real benefits out of them.       
 
 #Benefits of Crops
-First of all IC2Crops do not rely on Random ticks like vanilla Crops or other type of crops.
+First of all IC2Crops do not rely on Random ticks like vanilla Crops or other type of crops.     
 They have a growing tick that happens every 12,8 seconds and that applies growth-points to the crop.      
 That gives you a constant growth you can rely on by them itself.      
 Second thing is: You can breed 2 things together and have a lot of differend results out.     
