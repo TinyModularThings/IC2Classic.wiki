@@ -4,6 +4,6 @@ Whenever a Fuel Cell in a Nuclear Reactor reaches 0 durability, it has a 1 in 3 
 
 Depleted Isotope Cells start at 1 durability. When placed in a Nuclear Reactor Depleted Isotope Cells will not pulse on their own. However, when placed adjacent to other Fuel Cells, every time they are struck by a neutron from an adjacent Fuel Cell, they will respond with their own neutron pulse (which causes the affected cells to release more heat, but not more EU), and gain 2 points of durability. This durability gain is further increased based on the Reactor hull temperature: for every 3,000 heat in the Reactor hull, Depleted Cells gain an additional 1 durability per neutron that hits them.
 
-Once a Depleted Isotope Cell reaches full durability, it will stop pulsing and transform into a Re-Enriched Fuel Cell, which can be crafted with Coal Dust to make a working Fuel Cell.
+Once a Depleted Isotope Cell reaches full durability, it will stop pulsing and transform into a Re-Enriched Fuel Cell, which can be crafted with Coal Dust to make a working Fuel Cell. The maximum durability of a Depleted Isotope Cell is equal to the durability of its corresponding Fuel Cell.
 
 Note: Depleted Isotope Cells cannot be placed in [[Steam Reactor]]s, and thus Steam Reactors cannot be used as Breeder Reactors.
