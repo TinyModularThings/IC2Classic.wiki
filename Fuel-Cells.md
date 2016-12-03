@@ -7,7 +7,7 @@ In the past, there were only three types of Fuel Cells: Single, Dual, and Quad U
 ### Single Fuel Cells
 
 * Uranium Cell - The basic cell that started it all. Produces 5 EU and 4 heat per tick. Lasts 10,000 seconds (2 hours, 46 minutes).
-* Redstone Enriched Uranium Cell - More powerful, more efficient, but shorter lived. Produced 10 EU and 6 heat per tick. Lasts 8,000 seconds (2 hours, 13 minutes). Releases 2 neutrons per tick.
+* Redstone Enriched Uranium Cell - More powerful, more efficient, but shorter lived. Produces 10 EU and 6 heat per tick. Lasts 8,000 seconds (2 hours, 13 minutes). Releases 2 neutrons per tick.
 * Blaze Enriched Uranium Cell - Hot. Very hot. Throw this one in a Steam Reactor. Produces 5 EU and 16 heat per tick. Lasts 10,000 seconds (2 hours, 46 minutes).
 * EnderPearl Enriched Uranium Cell - Rather special among Cells. Most Cells only interact with the 4 other items directly adjacent to them. EnderPearl Enriched Uranium Cells interact with all 8 items around them. However, this comes at the cost of the Cells' lifespans. Produces 5 EU and 4 heat per tick. Lasts 5,000 seconds (1 hour, 23 minutes).
 * NetherStar Enriched Uranium Cell - Best stats all-around, if you can handle the heat. Produces 50 EU and 14 heat per tick. Lasts 20,000 seconds (5 hours, 33 minutes). Releases 2 neutrons per tick.
