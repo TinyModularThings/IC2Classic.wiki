@@ -1,22 +1,19 @@
-Agriculture is a big part of Industrial Craft Classic.     
-Crops can be used to support your farming abilities and have a relyable way of farming.     
-It maybe not the fastest way of growing your crops in the beginning but when you put effort into IC2 Crops,     
-then you will have some real benefits out of them.       
+Most of the focus of IndustrialCraft 2 is on the machinery and the industry. Why not apply industry to other things too, like agriculture? **Crops** are IC2's answer to that question. Crops are grown by planting ordinary growable plants onto "Cropsticks" (made from sticks, look like sticks when placed on a farm plot, the item is actually just called "Crop" though). Once fully grown, Crops can spread to adjacent Cropsticks, and if an empty Cropstick has two or more grown Crops around it, those other Crops can "crossbreed", creating potentially a completely different plant. Most Crops require crossbreeding to access.
 
-#Benefits of Crops
-First of all IC2Crops do not rely on Random ticks like vanilla Crops or other type of crops.     
-They have a growing tick that happens every 12,8 seconds and that applies growth-points to the crop.      
-That gives you a constant growth you can rely on by them itself.      
-Second thing is: You can breed 2 things together and have a lot of differend results out.     
-What you get is random, based of a point system. What you "can" get out of your combination is 100% defined.     
-So you need to have some endurance in waiting.     
+Additionally, all Crops have three statistics: Growth, Yield, and Resistance. 
+* Growth decreases the amount of time required for a Crop to grow to full size. It also increases the rate at which the Crop spreads and crossbreeds... and at very high levels, can cause adjacent Cropsticks to be overrun by Weeds.
+* Yield increases the number of items dropped when a Crop is harvested.
+* Resistance slightly reduces the rate at which a Crop spreads, but makes it less likely to be destroyed by Weeds.
+As Crops spread, they copy their previous stats, however whenever Crops crossbreed, the resulting plant will have randomly better (or worse) stats than the average of the parents.
 
+Cropsticks themselves are TileEntities, with a set of properties in themselves.
+* Nutrients are added by using Fertilizer items on Cropsticks
+* Hydration is added by using Hydration Cells on Cropsticks
+* Weed-Ex, when applied to a Cropstick, reduces the stats of any Crops grown on those sticks, but also significantly reduces the rate at which Weeds try to spread to that set of sticks.
 
-#Crop Growth
+The total stats of a Crop, as well as its 'tier', determine the amount of Nutrients and Hydration consumed per crop growth tick. One crop growth tick occurrs every 256 server ticks (12.8 seconds), which also means that as long as Crops are hydrated and fertilized, they have a constant growth rate. If, however, the total stats on a Crop are too high, it may become extremely difficult to sustain its hydration and fertilization, and Crops with very high resource demands will likely die if they hit a growth tick with no Nutrients or Hydration.
 
-
-
-There is a huge list of crops you can breed together:
+A full list of possible growable Crops in IC2 Classic:
 - Wheat
 - Pumpkin
 - Melon
