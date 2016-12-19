@@ -2,6 +2,8 @@ The [[Electric Furnace]], [[Compressor]], [[Macerator]], [[Extractor]], [[Canner
 
 Advanced Machines are designed for high-speed continuous operation. However, this means that they must be continuously powered to operate efficiently. Advanced Machines all have an internal 'Speed' value, which starts at 0 and scales up to 10,000, and affects the rate at which the machines work. Machines gain speed when given a Redstone Signal (or items to process) at a rate of 1 speed/tick and at a cost of 1EU/t. When unpowered, speed is lost at a rate of 4 speed/tick.
 
+All Advanced Machine jobs consume some amount of Progress. Normal machines would produce 1 Progress/tick. However, Advanced Machines produce Progress every tick equal to their current Speed divided by 30. At max Speed, this equals 333 Progress/tick.
+
 Several Advanced Machines have multiple input and/or output slots, to accommodate their higher work volume.
 - Induction Furnace: 2 input, 2 output
 - Rotary Macerator: 1 input, 2 output
@@ -21,12 +23,12 @@ Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
 Energy Consumption: 1EU/t not working, 11EU/t Working (Recycler), 16 EU/t Working (all others)<br/>
 Max Speed: 10,000<br/>
-Work Rate: Speed/3 Work/tick<br/>
+Progress Rate: Speed/30 Work/tick<br/>
 Job Size:<br/>
-- 4000 Work (Furnace, Macerator, Compressor, Extractor)
-- 800 * Food Value Work (Canner, Canning), 12,000 Work (Canner, Fuel Canning), Work (Canner, Construction Foam)
-- 300 Work (Recycler)
-Minimum Work Time:
+- 4000 Progress (Furnace, Macerator, Compressor, Extractor)
+- 800 * Food Value Progress (Canner, Canning), 12,000 Progress (Canner, Fuel Canning), Progress (Canner, Construction Foam)
+- 300 Progress (Recycler)
+Minimum Job Time:
 - 12-13 ticks (Furnace, Macerator, Compressor, Extractor)
 - 2-3 ticks * Food Value (Canner, Canning), 36-37 ticks (Canner, Fuel Canning), 3-4 ticks (Canner, Construction Foam)
 - 1 tick, 2 operations every 9-10 ticks (Recycler)
