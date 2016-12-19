@@ -18,18 +18,11 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - Sound Beacon
 
 ### [[MV Machines]]
-[[Advanced Machines]]:
-- Induction Furnace
-- Centrifugal Extractor
-- Compacting Recycler
-- Rotary Macerator
-- Singluarity Compressor
-- Vacuum Canner
-
-- Crop Harvester
+- [[Advanced Machines]] (Induction Furnace, Centrifugal Extractor, Compacting Recycler, Singluarity Compressor, Rotary Macerator, Vacuum Canner)
 - Ore Scanner
+- Crop Harvester
 - [[Reactor Planner]]
-- TeslaCoil
+- Tesla Coil
 
 ### [[HV Machines]]
 - Electric Enchanter
