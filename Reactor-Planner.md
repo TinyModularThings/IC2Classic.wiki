@@ -16,3 +16,8 @@ Section 6 allows the user to configure a few more aspects of the planner. The In
 Sections 4 and 5 allow the user to read additional data about the planned reactor. The buttons in Section 4 change the contents of the Section 5 box. The Furnace button (Active Info) monitors the Reactor during an active simulation. The Reactor button (Setup Info) displays statistics on Reactor heating and cooling. The Ender Eye button (Setup Prediction) displays calculated (not simulated) energy output data on the Reactor design. The Book button (Component Stats) displays the current status of the component the user's mouse is hovering over, during an active simulation. The Paper button (Setup Naming) allows the user to assign a name to a given Reactor plan, and store that name in the Export code.
 
 The top Steam Reactor tab switches the entire planner to simulate a Steam Reactor rather than a regular reactor. The Simulator itself works mostly the same, however it allows Steam Reactor components to be placed, and all statistical references to EU production are replaced with Steam Production or Water Consumption.
+
+Tier: [[MV|MV Machines]]<br/>
+Max Input: 128 EU/t<br/>
+Energy Storage: 100,000 EU<br/>
+Energy Consumption: 100 EU/t<br/>
