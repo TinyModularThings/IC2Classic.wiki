@@ -19,10 +19,14 @@ Certain Advanced Machines have other special abilities.
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
-Energy Consumption: 1EU/t continuously, +10EU/t Working (Recycler), +15 EU/t Working (all others)<br/>
+Energy Consumption: 1EU/t not working, 11EU/t Working (Recycler), 16 EU/t Working (all others)<br/>
 Max Speed: 10,000<br/>
 Work Time: (Job Size) / (Speed/3) ticks<br/>
 Job Size:<br/>
 - 4000 (Furnace, Macerator, Compressor, Extractor)
 - 800 * Food Value (Canner, Canning), 12,000 (Canner, Fuel Canning), 1200 (Canner, Construction Foam)
 - 300 (Recycler)
+Minimum Work Time:
+- 12-13 ticks (Furnace, Macerator, Compressor, Extractor)
+- 2-3 ticks * Food Value (Canner, Canning), 36-37 ticks (Canner, Fuel Canning), 3-4 ticks (Canner, Construction Foam)
+- 1 tick, 2 operations every 9-10 ticks (Recycler)
