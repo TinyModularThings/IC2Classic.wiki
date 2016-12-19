@@ -1,13 +1,16 @@
+IC2 is a mod about industrialization. That means machinery. Many of the blocks in IC2 are machines.
+
+Machines are divided into three tiers based on the amount of EU/t they consume and, more importantly, can safely accept.
 
 ### [[LV Machines]]
 - Canner
 - Compressor
 - Crop Analyzer
 - Cropmatron
-- Electric Furnace
+- [[Electric Furnace]]
 - Electrolyzer
 - Extractor
-- Macerator
+- [[Macerator]]
 - Magnetizer
 - Miner
 - Pump
@@ -15,20 +18,22 @@
 - Sound Beacon
 
 ### [[MV Machines]]
-- Centrifugal
-- Compacting Recycler
-- Crop Harvester
+[[Advanced Machines]]:
 - Induction Furnace
-- Ore Scanner
-- Reactor Planner
+- Centrifugal Extractor
+- Compacting Recycler
 - Rotary Macerator
 - Singluarity Compressor
-- TeslaCoil
 - Vacuum Canner
+
+- Crop Harvester
+- Ore Scanner
+- [[Reactor Planner]]
+- TeslaCoil
 
 ### [[HV Machines]]
 - Electric Enchanter
 - Mass Fabricator
 - Teleporter
 - Terraformer
-- Uranium Enricher
+- [[Uranium Enricher]]
