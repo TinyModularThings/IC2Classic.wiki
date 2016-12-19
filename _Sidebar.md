@@ -30,7 +30,7 @@
 [[Machine Upgrades]]      
 [[Inventory Upgrades]]      
 [[Chargepad Modules]]      
-[[Upgrade Kids]]
+[[Upgrade Kits]]
 
 ### Components
 
