@@ -4,7 +4,7 @@ The Uranium Enricher GUI contains 3 slots, a fill bar, and 2 progress bars. The 
 
 There are five types of Enriched Uranium. Redstone, Blaze, Ender Pearl, Nether Star, and Charcoal. Enriching Uranium with Redstone Dust or Charcoal requires 4 items per Uranium. Enriching with Ender Pearls requires 1 Pearl per Uranium. Enriching with Nether Stars and Blaze Rods requires 1 Star or Rod per 2 Uranium. Their special properties are explained on the [[Fuel Cells]] page.
 
-Power Data:
+### Power Data:
 
 Tier: [[HV|HV Machines]]<br/>
 Max Input: 512 EU/t<br/>
