@@ -17,6 +17,8 @@ Sections 4 and 5 allow the user to read additional data about the planned reacto
 
 The top Steam Reactor tab switches the entire planner to simulate a Steam Reactor rather than a regular reactor. The Simulator itself works mostly the same, however it allows Steam Reactor components to be placed, and all statistical references to EU production are replaced with Steam Production or Water Consumption.
 
+### Power Data
+
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 100,000 EU<br/>
