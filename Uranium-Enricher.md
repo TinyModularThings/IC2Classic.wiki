@@ -6,7 +6,7 @@ There are five types of Enriched Uranium. Redstone, Blaze, Ender Pearl, Nether S
 
 Power Data:
 
-Tier: [[HV Machines|HV]]<br/>
+Tier: [[HV|HV Machines]]<br/>
 Max Input: 512 EU/t<br/>
 Energy Storage: 100,000 EU<br/>
 Energy Consumption: 100 EU/t Absorbing Additive, 5EU/t Enriching Uranium<br/>
