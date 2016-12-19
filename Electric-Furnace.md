@@ -4,7 +4,7 @@ The Electric Furnace GUI contains 7 slots and 2 indicators. The upper-left and c
 
 The Electric Furnace has a more [[Advanced|Advanced Machines]] MV version, the Induction Furnace.
 
-Power Data
+### Power Data
 
 Tier: [[LV|LV Machines]]<br/>
 Max Input: 32 EU/t<br/>
