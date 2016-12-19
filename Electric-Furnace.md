@@ -6,7 +6,7 @@ The Electric Furnace has a more advanced MV version, the [[Induction Furnace]].
 
 Power Data
 
-Tier: [[LV Machines|LV]]<br/>
+Tier: [[LV|LV Machines]]<br/>
 Max Input: 32 EU/t<br/>
 Energy Storage: 390 EU<br/>
 Energy Consumption: 3 EU/t<br/>
