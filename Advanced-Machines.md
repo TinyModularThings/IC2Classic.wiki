@@ -20,9 +20,9 @@ Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
 Energy Consumption: 1EU/t continuously, +10EU/t Working (Recycler), +15 EU/t Working (all others)<br/>
-Max Speed: 10,000
-Work Time: (Job Size) / (Speed/3) ticks
-Job Size:
+Max Speed: 10,000<br/>
+Work Time: (Job Size) / (Speed/3) ticks<br/>
+Job Size:<br/>
 - 4000 (Furnace, Macerator, Compressor, Extractor)
 - 800 * Food Value (Canner, Canning), 12,000 (Canner, Fuel Canning), 1200 (Canner, Construction Foam)
 - 300 (Recycler)
