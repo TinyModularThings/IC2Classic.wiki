@@ -27,7 +27,7 @@ Progress Rate: Speed/30 Work/tick<br/>
 Job Size:<br/>
 - 4000 Progress (Furnace, Macerator, Compressor, Extractor)
 - 800 * Food Value Progress (Canner, Canning), 12,000 Progress (Canner, Fuel Canning), Progress (Canner, Construction Foam)
-- 300 Progress (Recycler)
+- 300 Progress (Recycler)<br/>
 Minimum Job Time:
 - 12-13 ticks (Furnace, Macerator, Compressor, Extractor)
 - 2-3 ticks * Food Value (Canner, Canning), 36-37 ticks (Canner, Fuel Canning), 3-4 ticks (Canner, Construction Foam)
