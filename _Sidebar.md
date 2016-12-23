@@ -15,12 +15,7 @@
 [[Nuclear Reactor]]        
 [[Steam Reactor]]        
 [[Uranium Enricher]]        
-[[Fuel Cells]]        
-[[Neutron Reflectors]]        
-[[Heat Vents]]        
-[[Heat Exchangers]]        
-[[Coolant Cells]]        
-[[Depleted Isotope Cells]]        
+[[Reactor Components]]     
 
 ### Tools and Armor
 
