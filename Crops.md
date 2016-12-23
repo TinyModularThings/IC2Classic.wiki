@@ -4,6 +4,7 @@ Additionally, all Crops have three statistics: Growth, Yield, and Resistance.
 * Growth decreases the amount of time required for a Crop to grow to full size. It also increases the rate at which the Crop spreads and crossbreeds... and at very high levels, can cause adjacent Cropsticks to be overrun by Weeds.
 * Yield increases the number of items dropped when a Crop is harvested.
 * Resistance slightly reduces the rate at which a Crop spreads, but makes it less likely to be destroyed by Weeds. It also increases a Crop's ability to survive without Fertilizer or Hydration.
+
 As Crops spread, they copy their previous stats, however whenever Crops crossbreed, the resulting plant will have randomly better (or worse) stats than the average of the parents.
 
 Cropsticks themselves are TileEntities, with a set of properties in themselves.
