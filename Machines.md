@@ -3,13 +3,13 @@ IC2 is a mod about industrialization. That means machinery. Many of the blocks i
 Machines are divided into three tiers based on the amount of EU/t they consume and, more importantly, can safely accept.
 
 ### [[LV Machines]]
-- Canner
-- Compressor
+- [[Canning Machine]]
+- [[Compressor]]
 - Crop Analyzer
 - Cropmatron
 - [[Electric Furnace]]
 - Electrolyzer
-- Extractor
+- [[Extractor]]
 - [[Macerator]]
 - Magnetizer
 - Miner
