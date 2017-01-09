@@ -1,10 +1,9 @@
 Machine Upgrades are upgrades that can be inserted directly into Machines.  
 
-Percentage effects are stacking. Example: two overclocker upgrades make machine run 169% faster (1.3\*1.3), not 160% (1+2\*0.3). As result, each next such upgrade gives both more effect and more cost.  
-Other effects are just summing.
+Percentage effects stack multiplicatively. For example, two Overclocker upgrades make machine run 169% faster (1.3\*1.3), at the cost of 256% power (1.6\*1.6). Non-percentage effects stack additively. Non-numeric effects stack independently.
 
 ## Overclocker Upgrade
-The Overclocker Upgrade increases speed of a machine.
+The Overclocker Upgrade increases the speed and energy consumption of a machine. Note: Excessive overclocking can result in a machine's energy consumption being greater than its energy storage, in which case some form of Energy Storage Upgrade will be required to allow the machine to run at all. Additionally, machines cannot operate faster than one operation per tick. Any additional Overclockers after this point will still increase energy cost, but will not increase speed.
 
 - Maximum stack size: 64
 - Power consumption: +60% EU
@@ -30,8 +29,7 @@ A machine that required redstone signal will no longer need it.
 - Inverts: Redstone sensitivity 
 
 ## Redstone Inverter Upgrade
-The Redstone Inverter Upgrade Invertes redstone requirement on a machine, which not ignores redstone signal.       
-A machine that haven't required redstone signal will need it after inserting the upgrade.     
+The Redstone Inverter Upgrade inverts the redstone signal requirement on a machine for a machine to operate. Machines that require a signal will not; machines that do not require a signal will need one.
 
 - Maximum stack size: 64
 - Inverts: Redstone requirement
@@ -42,15 +40,13 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.     
 A Basic Import Upgrade imports every Time a machine is finishing a Operation or when the machine was 20 Ticks idle.   
 
-- Maximum stack size: 64, but no stack-boost in a Machine
+- Maximum stack size: 64 (but effects to not stack)
 - Item transfer rate: 1 Item
 
 ## Import Upgrade
-The Import Upgrade is a more Advanced Version of a Basic Import Upgrade.     
-The only real difference is that it can import a lot more items and is using Energy to do that.    
-The energy will be consumed from the internal machine buffer.     
+The Import Upgrade is a more advanced version of the Basic Import Upgrade. It automatically takes in full stacks of items from the selected machine side, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.
 
-- Maximum stack size: 64, but no stack-boost in a Machine
+- Maximum stack size: 64 (but effects to not stack)
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 
@@ -60,15 +56,14 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
 A Basic Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     
 
-- Maximum stack size: 64, but no stack-boost in a Machine
+- Maximum stack size: 64 (but effects to not stack)
 - Item transfer rate: 1 Item
 
 ## Export Upgrade
-The Export Upgrade is a more Advanced Version of a Basic Export Upgrade.     
-The only real difference is that it can export a lot more items and uses energy to do that.     
-The energy will be consumed from the internal machine buffer.     
+The Export Upgrade is a more Advanced Version of a Basic Export Upgrade.
+The Export Upgrade is a more advanced version of the Basic Export Upgrade. It attempts to export up to full stacks of produced items, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.
 
-- Maximum stack size: 64, but no stack-boost in a Machine
+- Maximum stack size: 64, (but effects to not stack)
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 
@@ -93,16 +88,15 @@ The Experience Collector Upgrade collects experience as if player extracted item
 - Experience storage: 250 (~13 Levels)
 - Experience loss: 90%
 
-## Efficency Upgrade
-The Efficency Upgrade is basicly a Power Consumer decreaser.     
-You can put it into machines to let them use less power.
-Only downside you need to have either a crazy power consumption or a lot of them to actually show a effect.
+## Efficiency Upgrade
+The Efficiency Upgrade reduces the power consumption of machines. Unlike other Upgrades, a single Efficiency Upgrade has minimal effect, so they must be stacked to have meaningful effects.
 
 - Maximum stack size: 16
 - Power consumption: -5% EU
+- Maximum reduction: -56%
 
 ## Energy Multiplier Upgrade
-The Energy Multiplier Upgrade is a very advanced version of the Energy Storage Upgrade that can drastically increase internal energy buffer.
+The Energy Multiplier Upgrade is a very advanced version of the Energy Storage Upgrade that can drastically increase internal energy buffer. It multiplies the base energy storage of a machine, and stacks independently from Energy Storage Upgrades.
 
 - Maximum stack size: 3
 - Power storage: +100%
@@ -128,9 +122,7 @@ Sneaking while doing that will clear that slot.
 - Direction slots: 4
 
 ## Slowness Upgrade
-The Slowness Upgrade is the opposite of the Oveclocker upgrade just more drasticly.      
-What it basicly does is slowing down your machine and reducing power consumption to make it more efficent.
-But unlike the Efficency Upgrade this upgrade does decrease the power consumption a lot.
+The Slowness Upgrade is the extreme opposite of the Overclocker Upgrade. The Slowness Upgrade significantly reduces the speed and energy cost of a machine. While these will stack with Overclocker Upgrades, their relative reduction in speed is greater than their relative reduction in energy cost; combining them is not efficient.
 
 - Maximum stack size: 5
 - Power consumption: -40% EU
