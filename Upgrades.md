@@ -39,7 +39,7 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Field Expansion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#field-expansion-module)
 - [Advanced Field Expansion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#advanced-field-expansion-module)
 
-### [[Upgrade Kids]]
+### [[Upgrade Kits]]
 - [Crystalizer Upgrade Kit](https://github.com/TinyModularThings/IC2Classic/wiki/Upgrade-Kids#crystalizer-upgrade-kit)
 - [Lapotronic Upgrade Kit](https://github.com/TinyModularThings/IC2Classic/wiki/Upgrade-Kids#lapotronic-upgrade-kit)
 - [Fission Upgrade Kit](https://github.com/TinyModularThings/IC2Classic/wiki/Upgrade-Kids#lapotronic-upgrade-kit-1)
