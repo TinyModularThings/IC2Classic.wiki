@@ -2,7 +2,7 @@ In this day and age, no mod exists in a vacuum. All mods look at each other and 
 
 #  Baubles
 
-When Baubles is installed, Batteries, Energy Crystals, and Lapotron Crystals can be placed in the Baubles Belt Slot, and while there will be used to recharge equipped armor and tools. BatPacks, LapPacks, CFFoam Packs, and Jetpacks can be equipped to the Baubles Body slot, and will operate as if they were equipped to the normal Chestplate armor slot. [[Charge Pads]], the Solar Helmet, and Static Boots will charge all items in Baubles slots, as they are also considered "armor" slots.
+When Baubles is installed, Batteries, Energy Crystals, Lapotron Crystals and other Batteries can be placed in the Baubles Belt Slot, and while there will be used to recharge equipped armor and tools. BatPacks, LapPacks, CFFoam Packs, and Jetpacks can be equipped to the Baubles Body slot, and will operate as if they were equipped to the normal Chestplate armor slot. [[Charge Pads]], the Solar Helmet, and Static Boots will charge all items in Baubles slots, as they are also considered "armor" slots.
 
 # Forestry
 
