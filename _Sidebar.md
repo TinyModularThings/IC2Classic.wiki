@@ -18,8 +18,7 @@
 [[Reactor Components]]     
 
 ### Tools and Armor
-
-[[Nano Suit]]
+[[Nano Suit]]     
 [[Nuclear Jetpack]]
 
 ### [[Upgrades]]
