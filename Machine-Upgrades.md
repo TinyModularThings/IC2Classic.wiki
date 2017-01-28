@@ -165,3 +165,12 @@ On top of that there is a Invert Button which allows you to make it a blacklist.
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 - Filtered Slots: 9
+
+##Creative Upgrade
+The Creative Upgrade is basicly the upgrade that sets the machine to a godlike mode.     
+Where the Machine processes Items instantly, using almost no Energy and also beeing auto charged.
+
+- Maximum stack size: 64
+- Power consumption: 0% EU
+- Processing speed: 10000% (Basicly instant)
+- Auto Charging
