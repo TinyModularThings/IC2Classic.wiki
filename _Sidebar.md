@@ -37,4 +37,6 @@
 ### Config
 [[Keybindings]]
 
+###[[Enchantment Info]]
+
 ### [[Interactions with Other Mods]]
