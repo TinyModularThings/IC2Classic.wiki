@@ -16,6 +16,9 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - Pump
 - Recycler
 - Sound Beacon
+- Electric Wood Gasser
+- Rare Earth Extractor
+- Crop Library
 
 ### [[MV Machines]]
 - [[Advanced Machines]] (Induction Furnace, Centrifugal Extractor, Compacting Recycler, Singluarity Compressor, Rotary Macerator, Vacuum Canner)
@@ -23,6 +26,8 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - Crop Harvester
 - [[Reactor Planner]]
 - Tesla Coil
+- Overclocked Pump
+- Ranged Pump
 
 ### [[HV Machines]]
 - Electric Enchanter
@@ -30,3 +35,5 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - Teleporter
 - Terraformer
 - [[Uranium Enricher]]
+- Plasmafier
+- Teleporter Hub
