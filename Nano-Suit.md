@@ -10,6 +10,6 @@ On top of that The Nano Suit can be enchanted with the [[Electric Enchanter]] to
 Basicly a Nice little Upgrade to get a Armor that will never break and with a good protection on the start.  
 
 ###Energy Data
-* Max EnergyStorage: 100.000 EU
+* Max Energy Storage: 100.000 EU
 * Transferlimit: 160 EU/t
 * EnergyTier: MV (128 EU)
