@@ -5,7 +5,7 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 ### [[LV Machines]]
 - [[Canning Machine]]
 - [[Compressor]]
-- Crop Analyzer
+- [[Crop Analyzer]]
 - Cropmatron
 - [[Electric Furnace]]
 - Electrolyzer
