@@ -127,3 +127,41 @@ The Slowness Upgrade is the extreme opposite of the Overclocker Upgrade. The Slo
 - Maximum stack size: 5
 - Power consumption: -40% EU
 - Processing speed: -50%
+
+##Filtered Basic Import Upgrade
+The Filtered Basic Import Upgrade is a upgraded version of a Basic Import Upgrade.     
+The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
+On top of that there is a Invert Button which allows you to make it a blacklist.
+
+- Maximum stack size: 64 (but effects to not stack)
+- Item transfer rate: 1 Item
+- Filtered Slots: 9
+
+##Filtered Import Upgrade
+The Filtered Import Upgrade is a upgraded version of a Import Upgrade.     
+The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
+On top of that there is a Invert Button which allows you to make it a blacklist.
+
+- Maximum stack size: 64, (but effects to not stack)
+- Item transfer rate: Up to 64 Items
+- Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
+- Filtered Slots: 9
+
+##Filtered Basic Export Upgrade
+The Filtered Basic Export Upgrade is a upgraded version of a Basic Export Upgrade.     
+The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
+On top of that there is a Invert Button which allows you to make it a blacklist.
+
+- Maximum stack size: 64 (but effects to not stack)
+- Item transfer rate: 1 Item
+- Filtered Slots: 9
+
+##Filtered Export Upgrade
+The Filtered Export Upgrade is a upgraded version of a Export Upgrade.     
+The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
+On top of that there is a Invert Button which allows you to make it a blacklist.
+
+- Maximum stack size: 64, (but effects to not stack)
+- Item transfer rate: Up to 64 Items
+- Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
+- Filtered Slots: 9
