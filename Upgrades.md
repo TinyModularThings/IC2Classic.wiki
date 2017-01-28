@@ -23,7 +23,7 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Filtered Import Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#filtered-import-upgrade)
 - [Filtered Basic Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#filtered-basic-export-upgrade)
 - [Filtered Export Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#filtered-export-upgrade)
-
+- [Creative Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#creative-upgrade)
 
 ### [[Inventory Upgrades]]
 - [Automation Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#automation-upgrade)
