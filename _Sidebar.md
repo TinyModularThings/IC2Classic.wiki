@@ -19,6 +19,7 @@
 
 ### Tools and Armor
 
+[[Nano Suit]]
 [[Nuclear Jetpack]]
 
 ### [[Upgrades]]
