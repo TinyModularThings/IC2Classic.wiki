@@ -9,15 +9,18 @@ Enables the Bucket Recipe which requires Tin instead of Iron.
 - Requires Game-Restart
 - Valid Inputs: true / false
 
+
 ####EnableCraftingGlowstoneDust
 Enables the Hidden Recipe to create a Glowstone Dust out of other Resources
 - Requires Game-Restart
 - Valid Inputs: true / false
 
+
 ####EnableCraftingGunpowder
 Enables the Hidden Recipe to create a Gunpowder out of other Resources
 - Requires Game-Restart
 - Valid Inputs: true / false
+
 
 ####EnableCraftingITnt
 Enables the Recipe for Industrial TNT which allows you to get new Type of TNT
@@ -25,15 +28,18 @@ which doesnt kill Items.
 - Requires Game-Restart
 - Valid Inputs: true / false
 
+
 ####EnableCraftingNuke
 Enables the Recipe for the Nuke which allows to get a Mega Explosion.
 - Requires Game-Restart
 - Valid Inputs: true / false
 
+
 ####EnableCraftingRail
 Enables the Optional Recipe for Rails beeing made out of Bronze.
 - Requires Game-Restart
 - Valid Inputs: true / false
+
 
 ####EnableCraftingPiston
 Enables the Optional Recipes for Pistons using differend Metals instead of pure iron    
@@ -41,9 +47,11 @@ allowing to reduce the Iron consumtion a bit.
 - Requires Game-Restart
 - Valid Inputs: true / false
 
+
 ####EnableSecretRecipeHiding
 Enables that Secret Recipes will be hidden from you. This includes some Optional Recipes and UUMatter recipes.
 - Valid Inputs: true / false
+
 
 ####EnableKeepSameMachineRecipes
 This Enables that Recipes for Machines can be the same input with differend Input Requirement amount    
@@ -52,6 +60,7 @@ without ignoring the newly added Recipes.
 - Valid Inputs: true / false
 - Note: For Modpackdesigners made
 
+
 ####EnableFurnaceRecipeVanillaShare
 Enables that the Electric Furnace shares Recipes with the Vanilla Furnace.    
 This includes only Recipes that were added via the IC2Furnace RecipeList.    
@@ -59,6 +68,7 @@ It basicly allows you to make Electric Furnaces Special.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Note: For Modpackdesigners made
+
 
 ####RecyclerBlacklist
 This Config allows you to add a Blacklist to the Recycler things that you dont want to have recycled.    
@@ -69,37 +79,106 @@ There is a basic format to apply something to the Recycler Blacklist.
 - Requires Game-Restart
 - Note: For Modpackdesigners made
 
+
 ####DissableBronzeTools
 This config removes the Bronze Tools Recipes and their Visiblity in minecraft completly.    
 It was a requested feature because of to many types of the same kind.     
 - Requires Game-Restart
 - Valid Inputs: true / false
 
+
 ###WorldGen
 The WorldGen Category is all about things that spawn in the World.
 Is it ores, Trees or how much of each spawns.
 
+####EnableWorldGenTreeRubber
+This config enables if IC2 RubberTrees should spawn. Note: You need rubber to get into the mod.    
+So make sure you have another way of spawning rubber
+- Valid Inputs: true / false
+
+
+####EnableWorldGenOreCopper
+Enables that Copper Ore spawns in the Overworld. Another Note: Make sure you have another mod    
+that spawns copper if you want to play this mod.
+- Valid Inputs: true / false
+
+
+####EnableWorldGenOreSilver
+Enables that Silver Ore spawns in the Overworld. Another Note: Make sure you have another mod    
+that spawns Silver if you want to play this mod.
+- Valid Inputs: true / false
+
+
+####EnableWorldGenOreTin
+Enables that Tin Ore spawns in the Overworld. Another Note: Make sure you have another mod    
+that spawns Tin if you want to play this mod.
+- Valid Inputs: true / false
+
+
+####EnableWorldGenOreUranium
+Enables that Uranium Ore spawns in the Overworld. Another Note: Make sure you have another mod    
+that spawns Uranium if you want to play this mod.
+- Valid Inputs: true / false
+
+
+####OreDensityFactor
+This config decides how much Ore Spawns in the world and also how deep it spawn.    
+If your think that your IC2 Ores spawn to much or to less then you can modify this number.    
+Note: This effects all active oreSpawns Except Rubbertrees.
+- Valid Inputs: Anything bigger or Equal to 0
+
+
+###Features
+The Feature category are special options to things that are in the game they allow you to decide
+what you actually want and what not. These can be most of the time be changed all the time on the fly.
+
+####EnableQuantumSpeedOnSprint
+This Enables if you get a Quantum boost while running or if you have to press the [Boost Key](https://github.com/TinyModularThings/IC2Classic/wiki/Keybindings#boost-key),      
+It effects only the Quantum Armor in IC2Classic.    
+- Valid Inputs: true / false
+
+
+####EnableChargePadUpgradeAnySide
+This config effects [[Charge Pads]] if they have Special Upgrades installed,
+by default when PVP Upgrades are installed into the ChargePads these lock the access on all sides,
+but the bottom. This config can override it.
+- Valid Inputs: true / false
+
+
+####EnableTeleporterInventory
+This Enables that the Teleporter / TeleporterHub are teleporting a Player with its inventory or not,     
+When this is dissabled and the Teleporter teleports you then it will drop your inventory beforehand     
+so keep that in mind.
+- Valid Inputs: true / false
+
+####EnableIC2EasyMode
+This config is for all those People who hate Explosions and Cable Melting in IC2,     
+what it basicly does it prevents MachineExplosions and Cable Melting,     
+But when a Machine/Cable would break it cuts the EnergyFlow.     
+that means you cant trick the system. You have to still take care of stuff while not risking things.
+- Valid Inputs: true / false
+
+
+####EnableSpecialElectricArmor
+This Config Enables that Electric Armor gets Charged from EUDamage.     
+So Cable ShockDamage or TeslaCoil Damage charge the armor.
+But this feature has a catch,     
+If your armor is full anything that can not be aborbed will be applied as damage.
+This can be prevented by standing on the ground while having on Electric Boots.
+Lightning also Charges you but anything that could not be absorbed or put into the ground    
+will be applied as Damage. So if you absorb 1 EU the rest get applied as damage.     
+It provides 10 Million EU.
+- Valid Inputs: true / false
+
+####EnableMinerLapotron
+
+
 ####
-
-
+####
 ```
 		
-		//WorldGen
-		add(new ConfigEntry(flag, "worldgen", "enableWorldGenTreeRubber", "Enable generation of rubber trees in the world", "WorldGenTreeRubber", true));
-		add(new ConfigEntry(flag, "worldgen", "enableWorldGenOreCopper", "Enable generation of copper in the world", "WorldGenOreCopper", true));
-		add(new ConfigEntry(flag, "worldgen", "enableWorldGenOreSilver", "Enable generation of silver in the world", "WorldGenOreSilver", true));
-		add(new ConfigEntry(flag, "worldgen", "enableWorldGenOreTin", "Enable generation of tin in the world", "WorldGenOreTin", true));
-		add(new ConfigEntry(flag, "worldgen", "enableWorldGenOreUranium", "Enable generation of uranium in the world", "WorldGenOreUranium", true));
-		add(new ConfigEntry(ronr, "worldgen", "oreDensityFactor", "Factor to adjust the ore generation rate", "oreDensityFactor", 1F));
-		
 		//Features
-		add(new ConfigEntry(flag, "features", "enableQuantumSpeedOnSprint", "Enable activation of the quantum leggings' speed boost when sprinting instead of holding the boost key", "QuantumSpeedOnSprint", true));
-//		add(new ConfigEntry(flag, "features", "enableLossLessWrench", "Enable that that the IC2 Wrench is lossless", "LossLessWrench", false));
-		add(new ConfigEntry(flag, "features", "enableChargePadUpgradeAnySide", "Enable that you can upgrade Chargepads from any side", "ChargePadUpgradeAnySide", false));
-		add(new ConfigEntry(flag, "features", "enableTeleporterInventory", "Enable calculation of inventory weight when going through a teleporter", "TeleporterInventory", true));
-		add(new ConfigEntry(flag, "features", "enableIC2EasyMode", "Enable IC2 easy mode dissables explosions of Machines and melting of cables", "IC2EasyMode", false));
-		add(new ConfigEntry(flag, "features", "enableSpecialElectricArmor", "Enables the feature that electric armor absorbs Electric Damage", "SpecialElectricArmor", true));
-		add(new ConfigEntry(flag, "features", "enableMinerLapotron", "Enable usage of lapotron crystals on miners", "MinerLapotron", true));
+		add(new ConfigEntry(flag, "features", "c", "Enable usage of lapotron crystals on miners", "MinerLapotron", true));
 		add(new ConfigEntry(flag, "features", "enableBurningScrap", "Enable burning of scrap in a generator", "BurningScrap", true));
 		add(new ConfigEntry(flag, "features", "enableHardEnrichedUran", "Enable Harder Enriched Uranium Processing. Making it not so easy to create", "HardEnrichedUran", false).setGameRestart());
 		add(new ConfigEntry(flag, "features", "enableSteelRecipes", "Enable that Refined Iron gets replaced with Steel in Recipes", "SteelRecipes", false).addCallback(new SteelCallback()).setGameRestart());
