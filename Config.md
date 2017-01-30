@@ -87,6 +87,14 @@ It was a requested feature because of to many types of the same kind.
 - Valid Inputs: true / false
 
 
+####EnableSteelRecipes
+This Config Replaces all Recipes that Require Refined Iron to require Steel.     
+That will increase the difficulty a lot.    
+This config will auto Dissable if the OreDictionary doesnt contain a Steel Ingot Entry.    
+- Requires Game-Restart
+- Valid Inputs: true / false
+
+
 ###WorldGen
 The WorldGen Category is all about things that spawn in the World.
 Is it ores, Trees or how much of each spawns.
@@ -171,25 +179,66 @@ It provides 10 Million EU.
 - Valid Inputs: true / false
 
 ####EnableMinerLapotron
+This Config changes the Tier of the Miner and the Ranged Pump to be increased by 2 Tiers    
+It basicly allows you to use a Lapotron Crystal in these machines while it wouldn't been possible before     
+- Valid Inputs: true / false
+
+
+####EnableBurningScrap
+This Config enables that you can burn scrap in any fuel user.    
+- Valid Inputs: true / false
+
+
+####EnableHardEnrichedUran
+This Enables that easy Enriched Uranium Ingot into Enriched Uranium Cell are removed.     
+To get the differend type of Uranium Cells you have to use Reactor Breeding.    
+- Valid Inputs: true / false
+- Requires Game-Restart
+
+
+####EnableElytraWindEffect
+This Config Enables that the IC2 Wind Simulation supports or works against the Elytra Flight,     
+based of the wind and the player Direction.     
+- Valid Inputs: true / false
+- Requires Game-Restart
+
+
+####EnableElytraPlayerEffect
+This Config Enables that you get actually Effected by the IC2Wind.     
+Every Player can decide if he wants that kind of effect.     
+But also it makes flying overall harder.    
+- Valid Inputs: true / false
+- Requires World-Reload/Server-Relog
+
+
+####ReactorPlannerMaxTicks
+This Config Sets the Maximum Ticks a Reactor Planner can do at maximum,    
+because the Simulation itself can be really Lagging if you have it set high and have a big setup.     
+- Valid Inputs: anything bigger or equal to 10 Ticks
+
+
+####EnableEnergyBurn
+This Config Enables and Sets the Chance of the features when cables burn that they leave a fire Behind.
+What it basicly adds is a new level of actual base management since Fires can start in wooden bases if you make a mistake.    
+- Valid Inputs: Anything in range of 0-1
+
+
+####EnetRenderLimit
+The EnergyNet Renderer is a extra Level of showing you what the EnergyNet has decided on path building.    
+Now there is a way where people can actually share views of that kind of renderer.      
+The problem is weak computers can be overloaded if something gets spammed.    
+This Config basicly sends a limit of how many renderers you can have active at once.   
+- Valid Inputs: anything bigger or equal to 5
 
 
 ####
+
+
 ####
-####
+
+
 ####
 ```
-		
-		//Features
-		add(new ConfigEntry(flag, "features", "c", "Enable usage of lapotron crystals on miners", "MinerLapotron", true));
-		add(new ConfigEntry(flag, "features", "enableBurningScrap", "Enable burning of scrap in a generator", "BurningScrap", true));
-		add(new ConfigEntry(flag, "features", "enableHardEnrichedUran", "Enable Harder Enriched Uranium Processing. Making it not so easy to create", "HardEnrichedUran", false).setGameRestart());
-		add(new ConfigEntry(flag, "features", "enableSteelRecipes", "Enable that Refined Iron gets replaced with Steel in Recipes", "SteelRecipes", false).addCallback(new SteelCallback()).setGameRestart());
-		add(new ConfigEntry(flag, "features", "enableElytraWindEffect", "Enables on the ServerSide that Wind Can Effect EytraFlight", "ElytraServer", false).setGameRestart());
-		add(new ConfigEntry(flag, "features", "enableElytraPlayerEffect", "Enables for the Player to be Effected by the WindEffect", "ElytraClient", false).setWorldRestart());
-		add(new ConfigEntry(innr, "features", "reactorPlannerMaxTicks", "Sets the max tick per tick config in the ReactorPlanner", "reactorPlannerMaxTicks", 1000).addLimiter(new ReactorPlannerChecker()));
-		add(new ConfigEntry(ronr, "features", "enableEnergyBurn", "Enables that whenever a cable burns or a machine explodes a fire can spawn. Range: 0-1. 0 = Dissabled (0%) 1 = 100%", "energyBurn", 0F).addLimiter(new EnergyBurnChecker()));
-		add(new ConfigEntry(innr, "features", "enetRenderLimit", "Sets the Render Limit for the Enet Renderer. Increasing can cause more lag when activly used default: 5", "renderLimit", 5).addLimiter(new EnetRendererLimiter()));
-		
 		//Balance
 		add(new ConfigEntry(innr, "balance", "energyGeneratorBase", "Base energy generation values - increase those for higher energy yield", "energyGeneratorBase", 10).setWorldRestart());
 		add(new ConfigEntry(ronr, "balance", "energyGeneratorScrap", "", "ScrapGenerator", 12.5F).setWorldRestart());
