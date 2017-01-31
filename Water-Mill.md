@@ -15,7 +15,20 @@ Water Source Value: 0.01 EU/t <br/>
 Max Energy Storage: 2 EU
 
 * LV          
-
+Active Production: 4 EU/t <br/>
+Max Passive Production: 0.25 EU/t <br/>
+Water Search Area: 3x3x3 <br/>
+Water Source Value: 0.01 EU/t <br/>
+Max Energy Storage: 2 EU
 * MV          
-
+Active Production: 32 EU/t <br/>
+Max Passive Production: 0.25 EU/t <br/>
+Water Search Area: 3x3x3 <br/>
+Water Source Value: 0.01 EU/t <br/>
+Max Energy Storage: 2 EU
 * HV         
+Active Production: 250 EU/t <br/>
+Max Passive Production: 0.25 EU/t <br/>
+Water Search Area: 3x3x3 <br/>
+Water Source Value: 0.01 EU/t <br/>
+Max Energy Storage: 2 EU
