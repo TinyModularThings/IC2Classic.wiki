@@ -1,10 +1,6 @@
 ### [[Base Concepts]]
 
 ### [[EU Generation]]
-[[Generator]]        
-[[Water Mill]]          
-[[Wind Mill]]      
-[[Solar Panel]]
 
 ### Transmission & Storage
 [[Charge Pads]]
