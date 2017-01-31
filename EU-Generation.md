@@ -4,7 +4,7 @@ You need power? We have power! The following lists IC2C's power generation solut
 * [[Generator]]
 * Geothermal Generator
 * [[Water Mill]]
-* Solar Panel
+* [[Solar Panel]]
 * [[Wind Mill]]
 * Nuclear Reactor
 * Steam Reactor
