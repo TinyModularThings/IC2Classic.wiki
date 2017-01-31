@@ -242,14 +242,16 @@ created. They do default to most of the time to 100% but can be set between 0-10
 If you say 50EU then it produces 50EU if you say 5 it produces 5.    
  
 I think i made my point clear.
+All of these require a World Reload/Server Restart.
 
 ####% Modifiers
 - EnergyGeneratorLiquid: Modifies the production of the Liquid Fuel generator. Its a overall modifier.
 - EnergyGeneratorThermalPassive: Modifies the Power Production through the Heat Collection.
 - EnergyGeneratorWater: Modifies the Passive Powere Production of the Watermill.
-- EnergyGeneratorWaterLV:
-- EnergyGeneratorWaterLV:
-- EnergyGeneratorWaterLV:
+- EnergyGeneratorWaterLV: Modifies the Passive Powere Production of the LV-Watermill.
+- EnergyGeneratorWaterMV: Modifies the Passive Powere Production of the MV-Watermill.
+- EnergyGeneratorWaterHV: Modifies the Passive Powere Production of the HV-Watermill.
+
 
 ####
 
@@ -261,9 +263,6 @@ I think i made my point clear.
 		add(new ConfigEntry(ronr, "balance", "energyGeneratorScrap", "", "ScrapGenerator", 12.5F).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorGeo", "", "energyGeneratorGeo", 20).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorThermal", "", "thermalEnergy", 25).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorWaterLV", "", "energyGeneratorWaterLV", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorWaterMV", "", "energyGeneratorWaterMV", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorWaterHV", "", "energyGeneratorWaterHV", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorSolar", "", "energyGeneratorSolar", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorSolarLV", "", "energyGeneratorSolarLV", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorSolarMV", "", "energyGeneratorSolarMV", 100).setWorldRestart());
