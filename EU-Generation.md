@@ -2,7 +2,7 @@ You need power? We have power! The following lists IC2C's power generation solut
 ###Generators
 
 * [[Generator]]
-* Geothermal Generator
+* [[Geothermal Generator]]
 * [[Water Mill]]
 * [[Solar Panel]]
 * [[Wind Mill]]
