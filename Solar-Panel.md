@@ -5,3 +5,24 @@ The Solar Panel is a method for generating **FREE POWER**! It is actually classi
 It will take a bit of infrastructure to begin manufacturing these beauties using Coal Dust. Once you get the ball rolling, you may decide you want to upgrade your panels to something more... productive. Sure, these ULV models output 1 EU/t during daylight, but there's also stronger models.
 
 Be careful picking them back up though. They're fragile so don't use your pickaxe. Dismantle them with your wrench!
+
+###Power Data
+* ULV            
+Passive Production: 1 EU/t
+Sky Search Area: Directly Above, Unobstructed
+Max Energy Storage: 2 EU
+
+* LV          
+Passive Production: 8 EU/t
+Sky Search Area: Directly Above, Unobstructed
+Max Energy Storage: 16 EU
+
+* MV          
+Passive Production: 64 EU/t
+Sky Search Area: Directly Above, Unobstructed
+Max Energy Storage: 128 EU
+
+* HV         
+Passive Production: 512 EU/t
+Sky Search Area: Directly Above, Unobstructed
+Max Energy Storage: 1024 EU
