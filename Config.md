@@ -273,9 +273,41 @@ So you can decide how much damage the Electric Armor should absorb. It can be 10
 - Valid Inputs: Anything above or equal to 0.1
 
 
-####
+####ElectricSuitEnergyCostModifier
+This config modifies the EnergyCost that Electric Armor has per damage it tries to absorb.     
+That can be by itself sometimes really unbalanced based of the type of modpack you have,    
+so you have here the option.     
+And again its a % config. You can not set a special case number you set a % of the base value.
+- Valid Inputs: Anything bigger or equal to 0
 
-####
+
+####CropDifficulty
+Crops are hard and Random. Thats what people always say.     
+Now with this config these problems are solved.     
+This Config allows you to set the Difficulty Crops have.     
+Now this does not act like you think. Creating a variating Difficulty is not that easy.     
+So here are the things that crops modifiy:
+- Growth Speed:     
+Growth Speed means basicly how many growth points the Crop gets on a CropTick.     
+   - Very Easy: 200%
+   - Easy: 130%
+   - Normal: 100%
+   - Hard: 75% but ensures 1 Growth Point.
+- Breeding Default Chance:     
+Breeding Chance means the chance of how likely it is that neighbor Crops want to breed if they are able to.    
+This gets modified by some other stats but its mostly going higher.    
+   - Very Easy: 50%
+   - Easy: 30%
+   - Normal: 20%
+   - Hard: 10%
+- Stat Growth:
+Stat Growth means how the Crop Stats are changing. If they are going up or down when you breed them together.    
+   - Very Easy: 100% Chance of Increase.
+   - Easy: 75% Chance of Increase, 25% Chance of Decrease
+   - Normal: 50% Chance of Increase/Decrease
+   - Hard: 25% Chance of Increase, 75% Chance of Decrease.
+- Valid Inputs: Number between 0-3 (0 = Very Easy, 1 = Easy, 2 = Normal, 3 = Hard)
+- Requires World Reload/Server Restart
 
 ####
 
@@ -283,8 +315,6 @@ So you can decide how much damage the Electric Armor should absorb. It can be 10
 
 ```
 		//Balance
-		add(new ConfigEntry(ronr, "balance", "electricSuitEnergyCostModifier", "Modifies the Energy Cost per damage", "electricSuitEnergyCostModifier", 1F).addLimiter(new ElectricArmorChecker(true)));
-		add(new ConfigEntry(innr, "balance", "cropDifficulty", "Defines the Difficulty Level of Crops. 0 = Very Easy, 1 = Easy, 2 = Normal, 3 = Hard. This effects CropGrowth, Breeding, And StatBreeding", "CropDifficulty", 2).addLimiter(new CropDifficultyLimiter()).setWorldRestart());
 		
 		//World
 		add(new ConfigEntry(ronr, "world", "explosionPowerNuke", "Explosion power of a nuke, where TNT is 4", "explosionPowerNuke", 35F));
