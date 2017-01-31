@@ -231,8 +231,25 @@ This Config basicly sends a limit of how many renderers you can have active at o
 - Valid Inputs: anything bigger or equal to 5
 
 
-####
+###Balance
+This Category is about PowerGen balance in terms of how much Energy Each generator produces.    
+There are two types of Configs in this area and we go a bit differend from what you already saw,    
+Because it would be a lot repeating Text and it makes it way easier.    
+There are 2 differend types of PowerGen Config.
+- % Modifier Production, which is basicly you decide on how much % of the default production is 
+created. They do default to most of the time to 100% but can be set between 0-100.000 to give a limit.     
+- Actual Production config these configs apply the production you have typed in directly.     
+If you say 50EU then it produces 50EU if you say 5 it produces 5.    
+ 
+I think i made my point clear.
 
+####% Modifiers
+- EnergyGeneratorLiquid: Modifies the production of the Liquid Fuel generator. Its a overall modifier.
+- EnergyGeneratorThermalPassive: Modifies the Power Production through the Heat Collection.
+- EnergyGeneratorWater: Modifies the Passive Powere Production of the Watermill.
+- EnergyGeneratorWaterLV:
+- EnergyGeneratorWaterLV:
+- EnergyGeneratorWaterLV:
 
 ####
 
@@ -242,11 +259,8 @@ This Config basicly sends a limit of how many renderers you can have active at o
 		//Balance
 		add(new ConfigEntry(innr, "balance", "energyGeneratorBase", "Base energy generation values - increase those for higher energy yield", "energyGeneratorBase", 10).setWorldRestart());
 		add(new ConfigEntry(ronr, "balance", "energyGeneratorScrap", "", "ScrapGenerator", 12.5F).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorLiquid", "", "liquidGenerator", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorGeo", "", "energyGeneratorGeo", 20).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorThermal", "", "thermalEnergy", 25).setWorldRestart());
-		add(new ConfigEntry(ronr, "balance", "energyGeneratorThermalPassive", "", "thermalEnergyPassive", 1F).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorWater", "", "energyGeneratorWater", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorWaterLV", "", "energyGeneratorWaterLV", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorWaterMV", "", "energyGeneratorWaterMV", 100).setWorldRestart());
 		add(new ConfigEntry(innr, "balance", "energyGeneratorWaterHV", "", "energyGeneratorWaterHV", 100).setWorldRestart());
