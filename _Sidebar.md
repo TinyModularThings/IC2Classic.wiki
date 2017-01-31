@@ -2,7 +2,8 @@
 
 ### [[EU Generation]]
 [[Generator]]        
-[[Water Mill]]
+[[Water Mill]]          
+[[Wind Mill]]
 
 ### Transmission & Storage
 [[Charge Pads]]
