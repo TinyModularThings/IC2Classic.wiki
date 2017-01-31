@@ -2,4 +2,4 @@ So you have a [[Nuclear Reactor]] and you want more power, but you don't want al
 
 The important point of Neutron Reflectors is that, as they are crafted from Copper, Tin, and Coal, and not Uranium, they are effectively cheaper and more expendable. And because they are not themselves Fuel Cells, they can increase the effective efficiency of other Fuel Cells beyond the regular increase that comes from placing additional adjacent cells. (A Quad Uranium Cell has an efficiency of 3. When surrounded by Neutron Reflectors, its efficiency increases to 7.)
 
-There are two types of Neutron Reflector. (Regular) Neutron Reflectors have 10,000 durability. Thick Neutron Reflectors have 40,000 durability.
+There are Three types of Neutron Reflector. (Regular) Neutron Reflectors have 10,000 durability. Thick Neutron Reflectors have 40,000 durability. Iridium Neutron Reflectors have 320,000 durability, can be repaired with Coal Dust and cannot be destroyed in the reactor, losing effect once depleted instead.
