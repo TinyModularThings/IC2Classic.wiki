@@ -1,6 +1,6 @@
 ### [[Base Concepts]]
 
-### Generators
+### [[Generators]]
 
 ### Transmission & Storage
 [[Charge Pads]]
