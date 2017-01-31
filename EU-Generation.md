@@ -20,6 +20,9 @@ You need power? We have power! The following lists IC2C's power generation solut
 * Low Voltage Solar Panel
 * Medium Voltage Solar Panel
 * High Voltage Solar Panel
+* [[Low Voltage Wind Mill | Wind Mill]]
+* [[Medium Voltage Wind Mill | Wind Mill]]
+* [[High Voltage Wind Mill | Wind Mill]]
 * [[Low Voltage Water Mill | Water Mill]]
 * [[Medium Voltage Water Mill | Water Mill]]
 * [[High Voltage Water Mill | Water Mill]]
