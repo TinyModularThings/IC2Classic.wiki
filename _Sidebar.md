@@ -1,6 +1,7 @@
 ### [[Base Concepts]]
 
-### [[Generators]]
+### [[EU Generation]]
+[[Generator]]
 
 ### Transmission & Storage
 [[Charge Pads]]
