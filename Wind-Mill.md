@@ -4,14 +4,4 @@ Installation is easy. The higher the elevation, the better the output! Make sure
 
 There are tiered variants, ranging from this Ultra-Low Voltage to High Voltage. Consult your JEI manual.
 
-###Power Data
-* ULV            
-
-
-* LV          
-
-
-* MV          
-
-
-* HV         
+###Power Data 
