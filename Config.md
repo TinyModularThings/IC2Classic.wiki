@@ -247,30 +247,42 @@ All of these require a World Reload/Server Restart.
 ####% Modifiers
 - EnergyGeneratorLiquid: Modifies the production of the Liquid Fuel generator. Its a overall modifier.
 - EnergyGeneratorThermalPassive: Modifies the Power Production through the Heat Collection.
-- EnergyGeneratorWater: Modifies the Passive Powere Production of the Watermill.
-- EnergyGeneratorWaterLV: Modifies the Passive Powere Production of the LV-Watermill.
-- EnergyGeneratorWaterMV: Modifies the Passive Powere Production of the MV-Watermill.
-- EnergyGeneratorWaterHV: Modifies the Passive Powere Production of the HV-Watermill.
+- EnergyGeneratorWater: Modifies the Passive Power Production of the Watermill.
+- EnergyGeneratorWaterLV: Modifies the Passive Power Production of the LV-Watermill.
+- EnergyGeneratorWaterMV: Modifies the Passive Power Production of the MV-Watermill.
+- EnergyGeneratorWaterHV: Modifies the Passive Power Production of the HV-Watermill.
+- EnergyGeneratorSolar: Modifies the Power Production of the Solar Panel
+- EnergyGeneratorSolarLV: Modifies the Power Production of the LV Solar Panel
+- EnergyGeneratorSolarMV: Modifies the Power Production of the MV Solar Panel
+- EnergyGeneratorSolarHV: Modifies the Power Production of the HV Solar Panel
+- EnergyGeneratorSolarTurbine: Modifies the Power Production of the Solar Turbine
+- EnergyGeneratorWind: Modifies the Production of the WindTurbine. In this case it does not effect the breaking logic.
+- EnergyGeneratorNuclear: Effects the EU Production of the nuclear Reactor. It does not effect the stats from Uran types!
+
+
+####Actual Production
+- EnergyGeneratorBase: Modifies the EU/t you get from a Generator.
+- EnergyGeneratorScrap: Modifies the EU/t you get from a Slag Generator
+- EnergyGeneratorGeo: Modifies the EU/t you get from a Geothermal Generator
+- EnergyGeneratorThermal: Modifies the EU/t you get from a Thermal Generator
+
+
+####ElectricSuitAbsorbtionScale
+This Config modifies the Effectivity Electric Armors and how much they protect against.     
+So you can decide how much damage the Electric Armor should absorb. It can be 10% or 200% or 5000%.     
+- Valid Inputs: Anything above or equal to 0.1
 
 
 ####
 
+####
 
 ####
+
+####
+
 ```
 		//Balance
-		add(new ConfigEntry(innr, "balance", "energyGeneratorBase", "Base energy generation values - increase those for higher energy yield", "energyGeneratorBase", 10).setWorldRestart());
-		add(new ConfigEntry(ronr, "balance", "energyGeneratorScrap", "", "ScrapGenerator", 12.5F).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorGeo", "", "energyGeneratorGeo", 20).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorThermal", "", "thermalEnergy", 25).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorSolar", "", "energyGeneratorSolar", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorSolarLV", "", "energyGeneratorSolarLV", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorSolarMV", "", "energyGeneratorSolarMV", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorSolarHV", "", "energyGeneratorSolarHV", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorSolarTurbine", "", "energyGeneratorSolarTurbine", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorWind", "", "energyGeneratorWind", 100).setWorldRestart());
-		add(new ConfigEntry(innr, "balance", "energyGeneratorNuclear", "", "energyGeneratorNuclear", 5).setWorldRestart());
-		add(new ConfigEntry(ronr, "balance", "electricSuitAbsorbtionScale", "Sets the Absorbtion Ratio of Electric Armor", "electricSuitAbsorbtionScale", 1F).addLimiter(new ElectricArmorChecker(false)));
 		add(new ConfigEntry(ronr, "balance", "electricSuitEnergyCostModifier", "Modifies the Energy Cost per damage", "electricSuitEnergyCostModifier", 1F).addLimiter(new ElectricArmorChecker(true)));
 		add(new ConfigEntry(innr, "balance", "cropDifficulty", "Defines the Difficulty Level of Crops. 0 = Very Easy, 1 = Easy, 2 = Normal, 3 = Hard. This effects CropGrowth, Breeding, And StatBreeding", "CropDifficulty", 2).addLimiter(new CropDifficultyLimiter()).setWorldRestart());
 		
