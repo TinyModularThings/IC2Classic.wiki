@@ -2,7 +2,7 @@ That big square thing in the daytime sky is a brightly burning nuclear furnace. 
 
 The Solar Panel is a method for generating **FREE POWER**! It is actually classified as an Ultra-Low Voltage generator so now you have a use for all of that Tin Cable you have sitting in your back pocket. If you'd rather make funny shapes with the cable, you can set that Solar Panel against a machine or a Batbox. This is one hot block, just like the Generator you used to build this crafty device!
 
-It will take a bit of infrastructure to begin manufacturing these beauties using Coal Dust. Once you get the ball rolling, you may decide you want to upgrade your panels to something more... productive. Sure, these ULV models output 1 EU/t during daylight, but there's also stronger models.
+It will take a bit of infrastructure to begin manufacturing these beauties using Coal Dust. Once you get the ball rolling, you may decide you want to upgrade your panels to something more... productive. Sure, these ULV models output 1 EU/t during daylight, but there's also stronger models. Consult your JEI User Manual for more information about these beasts!
 
 Be careful picking them back up though. They're fragile so don't use your pickaxe. Dismantle them with your wrench!
 
