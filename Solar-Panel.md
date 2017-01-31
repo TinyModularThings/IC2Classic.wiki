@@ -4,7 +4,7 @@ The Solar Panel is a method for generating **FREE POWER**! It is actually classi
 
 It will take a bit of infrastructure to begin manufacturing these beauties using Coal/Charcoal Dust. Once you get the ball rolling, you may decide you want to upgrade your panels to something more... productive. Sure, these ULV models output 1 EU/t during daylight, but there's also stronger models. Consult your JEI User Manual for more information about these beasts!
 
-Be careful picking them back up though. The ULV Solar Panels are fragile so don't use your pickaxe. Dismantle them with your wrench! Advanced tiers, however, are more resilient and can be mined with a Pickaxe. You savage.
+Be careful picking them back up though. The ULV Solar Panels are fragile so don't use your Pickaxe. Dismantle them with your wrench! Advanced tiers, however, are more resilient and can be mined with a Pickaxe. You savage.
 
 ###Power Data
 * ULV            
