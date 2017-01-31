@@ -309,30 +309,89 @@ Stat Growth means how the Crop Stats are changing. If they are going up or down 
 - Valid Inputs: Number between 0-3 (0 = Very Easy, 1 = Easy, 2 = Normal, 3 = Hard)
 - Requires World Reload/Server Restart
 
-####
 
-####
+####ExplosionPowerNuke
+This Config defines how much Power a Nuke Explosion will have. To compare it a TNT Block has a Explosion Power of 4.
+- Valid Inputs: Any number above or equal to 0
 
-```
-		//Balance
-		
-		//World
-		add(new ConfigEntry(ronr, "world", "explosionPowerNuke", "Explosion power of a nuke, where TNT is 4", "explosionPowerNuke", 35F));
-		add(new ConfigEntry(ronr, "world", "explosionPowerReactorMax", "Maximum explosion power of a nuclear reactor, where TNT is 4", "explosionPowerReactorMax", 45F));
-		add(new ConfigEntry(innr, "world", "maxWindChangeDelay", "Sets the Maxium Time for the WindSimulator to Update.", "maxWindChangeDelay", 6000));
-		add(new ConfigEntry(innr, "world", "maxWindStreams", "change how many wind streams exist, nr between 1-20", "maxWindStreams", 5).addLimiter(new WindStreamChecker()).setWorldRestart());
-		add(new ConfigEntry(flag, "world", "useRealisticWind", "enables the Realistic Wind Simulator. Makes the Classic Windmills anywhere efficent but less worth", "useRealisticWind", false).setWorldRestart());
-		
-		//Sound
-		add(new ConfigEntry(flag, "sounds", "enableSounds", "", "enableSounds", true));
-		add(new ConfigEntry(innr, "sounds", "soundSourceLimit", "Maximum number of audio sources, only change if you know what you're doing", "soundSourceLimit", 32));
-		add(new ConfigEntry(ronr, "sounds", "Master Sound Volume", "Master Volume that you can change ingame. Please do not change it. If you really want to then do a number between 0-1", "masterVolume", 0.5F).addLimiter(SoundCheck.instance));
-		add(new ConfigEntry(ronr, "sounds", "Tile Sound Volume", "Master Volume for all Machines from IC2. Please do not change it. If you really want to then do a number between 0-1", "blockMasterVolume", 1F).addLimiter(SoundCheck.instance));
-		add(new ConfigEntry(ronr, "sounds", "Equippet Item Sound Volume", "Master Volume for all Items that play Sounds in your Hand from IC2. Please do not change it. If you really want to then do a number between 0-1", "currentItemMasterVolume", 1F).addLimiter(SoundCheck.instance));
-		add(new ConfigEntry(ronr, "sounds", "Backpack Sound Volume", "Master Volume for all Backpack Items that play Sounds from IC2. Please do not change it. If you really want to then do a number between 0-1", "currentBackpackMasterVolume", 1F).addLimiter(SoundCheck.instance));
-		
-		//Client
-		add(new ConfigEntry(flag, "client", "enableKeysInGuis", "Enable IC2 Keybinding Detection is active even if a gui is Open", "KeysInGuis", true));
-		add(new ConfigEntry(innr, "client", "cropRenderMode", "Custom Config to ensure a CropRendering mode, 0 = Facing, 1 = MCRenderSettings, 2 = Fast. IC2Classic does not change anything there at the moment. But if a addon changes crop Renderring that is here to control it", "cropRenderMode", 1).addLimiter(new CropLimiter()));
-		
-```
+
+####ExplosionPowerReactorMax
+This Config defines how much Power a Nuclear Reactor Explosion will have. To compare it a TNT Block has a Explosion Power of 4.
+- Valid Inputs: Any number above or equal to 0
+
+
+####UseRealisticWind
+IC2 has a wind simulation to power the Wind Mill or Wave generator.    
+There are 2 Ways to make that happen. Either a basic one that counts for the whole world,
+or a differend one which is more realistic but eats a bit more memory.   
+These basicly introduce wind streams which are moving in height randomly up and down.     
+That means you have a bit more still wind.
+- Valid Inputs: true / false
+- Requires World Reload.
+- This effects only Overworld Like Worlds.
+
+
+####MaxWindStreams
+The Realistic Wind Simulation has a Wind Stream logic. With that you can decide how many of them you want.    
+Small note: The more streams you add the more work your CPU gets. So dont go overbord with the amount.
+- Requires World Reload.
+- Valid Inputs: Anything between 1 - 20
+
+
+####MaxWindChangeDelay
+Wind Streams need to move and also Change direction and actual Speed every now and again.    
+This config decide what is the maximum time is when the Stream will change. It will be calculated randomly
+but the maximum can decide how long you need to wait.
+- Anything Above or equal to 250 Ticks
+
+
+###Sound
+IC2 Machines/Items have sounds, the problem that IC2 has it needs a custom Sound Engine to make features    
+actually work since Minecrafts sound Engine has some missing features.    
+This Config is accessable from Ingame and you can modify sound strenghts in there too or clear all active sounds.
+
+####EnableSounds
+What basicly this allows is  to dissable IC2s Sound Engine.
+- Valid Inputs: true / false
+
+
+####SoundSourceLimit
+This Config allows you to Limit how many sounds can be played at once in the IC2 Sound Engine.    
+So that you can limit the spam that you are hearing in some cases.     
+-Valid Inputs: Anything bigger then or equal 6. If you set it below it turns of the sound Engine.
+
+
+####Master Sound Volume
+This Config allows you to modify all Sounds beeing played. You can make them loud or quiet.
+- Valid Inputs: Anything between 0-1. 0 turns of the Sounds.
+
+
+####Tile Sound Volume
+This Config allows you to change the volume of the Block Sounds.
+- Valid Inputs: Anything between 0-1
+
+
+####Equippet Item Sound Volume
+This Config allows you to change the volume of Hend Held Item Sounds.
+- Valid Inputs: Anything between 0-1
+
+
+####Backpack Sound Volume
+This Config allows you to change the volume of Armor Item Sounds.
+- Valid Inputs: Anything between 0-1
+
+
+###Client
+Client Configs are basicly stuff that happens only on the ClientSide on the game. This is not effected by the server.
+
+####EnableKeysInGuis
+This config allows you to Decide if keybinding still work even so you have guis open.     
+This has maybe a effect that for example Jetpacks still work like normal if you open your Inventory.    
+- Valid Inputs: true/false
+
+
+####CropRenderMode
+This Config allows you to choose what type of renderring IC2 Classic has for Crops.    
+This is basicly at the moment a useless config but if a mod adds renderring override to IC2Classic Crops    
+with that you can at least control it.
+- Valid Inputs: 0 = Fancy, 1 = MC Settings, 2 = Fast
