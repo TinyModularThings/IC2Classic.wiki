@@ -8,21 +8,21 @@ Be careful picking them back up though. They're fragile so don't use your pickax
 
 ###Power Data
 * ULV            
-Passive Production: 1 EU/t
-Sky Search Area: Directly Above, Unobstructed
-Max Energy Storage: 2 EU
+Passive Production: 1 EU/t     
+Sky Search Area: Directly Above, Unobstructed         
+Max Energy Storage: 2 EU        
 
 * LV          
-Passive Production: 8 EU/t
-Sky Search Area: Directly Above, Unobstructed
-Max Energy Storage: 16 EU
+Passive Production: 8 EU/t        
+Sky Search Area: Directly Above, Unobstructed         
+Max Energy Storage: 16 EU        
 
 * MV          
-Passive Production: 64 EU/t
-Sky Search Area: Directly Above, Unobstructed
-Max Energy Storage: 128 EU
+Passive Production: 64 EU/t       
+Sky Search Area: Directly Above, Unobstructed          
+Max Energy Storage: 128 EU          
 
 * HV         
-Passive Production: 512 EU/t
-Sky Search Area: Directly Above, Unobstructed
-Max Energy Storage: 1024 EU
+Passive Production: 512 EU/t      
+Sky Search Area: Directly Above, Unobstructed         
+Max Energy Storage: 1024 EU          
