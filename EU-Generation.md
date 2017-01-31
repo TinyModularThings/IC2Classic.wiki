@@ -17,9 +17,9 @@ You need power? We have power! The following lists IC2C's power generation solut
 * Fuel Boiler
 
 ###Compacted Generators
-* Low Voltage Solar Panel
-* Medium Voltage Solar Panel
-* High Voltage Solar Panel
+* [[Low Voltage Solar Panel | Solar Panel]]
+* [[Medium Voltage Solar Panel | Solar Panel]]
+* [[High Voltage Solar Panel | Solar Panel]]
 * [[Low Voltage Wind Mill | Wind Mill]]
 * [[Medium Voltage Wind Mill | Wind Mill]]
 * [[High Voltage Wind Mill | Wind Mill]]
