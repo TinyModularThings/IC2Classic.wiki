@@ -37,7 +37,7 @@
 
 ### Other Blocks and Items
 
-### Config
+### [[Config]]
 [[Keybindings]]
 
 ###[[Enchantment Info]]
