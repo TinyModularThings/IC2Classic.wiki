@@ -2,4 +2,4 @@ The Water Mill is a power generation solution that, once crafted and properly in
 
 Submerge your Water Mill in water. Make sure all sides in a three cubic meter area are flooded around the mill for maximum output. Hook up your cables to machines or a Batbox, and now you're generating power. Free and easy!
 
-If you're looking for more power, use eight of these ULV Water Mills around a LV Transformer for a Low Voltage Water Mill. Need more? Eight of those around a MV Transformer for a Medium Voltage Water Mill. And, for those who need heavy duty power output, use eight of those around a HV Transformer for your High Voltage Water Mill! Each tier gets exponentially expensive, but you get what you pay for... all for **FREE POWER**!
+If you're looking for more power, check your JEI (Just Enough Items) interface for directions on manufacture. Each tier gets exponentially expensive, but you get what you pay for... all for **FREE POWER**!
