@@ -1,4 +1,4 @@
-You need power? We have power! The following lists IC2C's power generation solutions for all your needs, ranging from Low Voltage (LV) to Extreme Voltage (EV).
+You need power? We have power! The following lists IC2C's power generation solutions for all your needs, ranging from Low Voltage (LV) to High Voltage (HV).
 
 ###Low Voltage Power
 
@@ -7,5 +7,3 @@ You need power? We have power! The following lists IC2C's power generation solut
 ###Middle Voltage Power
 
 ###High Voltage Power
-
-###Extreme Voltage Power
