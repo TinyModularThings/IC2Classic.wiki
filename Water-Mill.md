@@ -1,5 +1,17 @@
-The Water Mill is a power generation solution that, once crafted and properly installed, produces **FREE POWER**! And even better, you get two of these units for the price of one! Granted, though listed as a "Low Voltage" generator, your first iteration is actually classified as 'ULV' or 'Ultra-Low Voltage'. You now have a reason to use those Tin Cables you may or may not have accidentally manufactured.
+The Water Mill is a power generation solution that, once crafted and properly installed, produces a tiny amount **FREE POWER**!     
+And even better, you get two of these units for the price of one! Granted, though listed as a "Low Voltage" generator,    but the first iteration is actually classified as 'ULV' or 'Ultra-Low Voltage'.     
+You now have a reason to use those Tin Cables you may or may not have accidentally manufactured.
 
 Submerge your Water Mill in water. Make sure all sides in a three cubic meter area are flooded around the mill for maximum output. Hook up your cables to machines or a Batbox, and now you're generating power. Free and easy!
 
+Also when you put in a Water Container into the Water Mill it produces a lot more Energy but using up the fluid inside of it.     
+That requires a constant feed to maintain the Boost.
+
 If you're looking for more power, check your JEI (Just Enough Items) interface for directions on manufacture. Each tier gets exponentially expensive, but you get what you pay for... all for **FREE POWER**!
+
+###Power Data
+Active Production: 1 EU/t <br/>
+Max Passive Production: 0.25 EU/t <br/>
+Water Search Area: 3x3x3 <br/>
+Water Source Value: 0.01 EU/t <br/>
+Max Energy Storage: 2 EU
