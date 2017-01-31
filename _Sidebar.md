@@ -1,7 +1,7 @@
 ### [[Base Concepts]]
 
 ### [[EU Generation]]
-[[Generator]]
+[[Generator]]        
 [[Water Mill]]
 
 ### Transmission & Storage
