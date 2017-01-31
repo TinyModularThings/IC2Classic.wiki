@@ -8,6 +8,22 @@ Installation is easy. The higher the elevation, the better the output! Make sure
 There are tiered variants, ranging from this Ultra-Low Voltage to High Voltage. Consult your JEI manual.
 
 ###Power Data 
-Max Passive Production: 4 EU/t <br/>
-Water Search Area: 9x7x9, Down only 2 Blocks all others are 4 <br/>
+* ULV         
+Max Passive Production: 4 EU/t       
+Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
 Max Energy Storage: 4 EU
+
+* LV       
+Max Passive Production:        
+Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
+Max Energy Storage:  EU
+
+* MV        
+Max Passive Production:        
+Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
+Max Energy Storage:  EU
+
+* HV        
+Max Passive Production:        
+Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
+Max Energy Storage:  EU
