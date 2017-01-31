@@ -3,6 +3,7 @@ You need power? We have power! The following lists IC2C's power generation solut
 ###Low Voltage Power
 
 [[Generator]]
+[[Water Mill]]
 
 ###Middle Voltage Power
 
