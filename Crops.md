@@ -29,21 +29,21 @@ A full list of possible growable Crops in IC2 Classic:
 - [Cocoa Beans](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#cocoa-beans)
 - [Ferru](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#ferru)
 - [Aurelia](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#aurelia)
-- Redwheat
-- Nether Wart
-- Terra Wart
-- Coffee
-- Hops
-- Carrots
-- Potato
-- Red Mushroom
-- Brown Mushroom
-- Cactus
-- Tea
-- Beet Roots
-- Oak Sapling
-- Birch Sapling
-- Spruce Sapling
-- Jungle Sapling
-- Acacia Sapling
-- Dark Oak Sapling
+- [Redwheat](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#redwheat)
+- [Nether Wart](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#nether-wart)
+- [Terra Wart](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#terra-wart)
+- [Coffee](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#coffee)
+- [Hops](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#hops)
+- [Carrots](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#carrots)
+- [Potato](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#potato)
+- [Red Mushroom](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#red-mushroom)
+- [Brown Mushroom](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#brown-mushroom)
+- [Cactus](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#cactus)
+- [Tea](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#tea)
+- [Beet Roots](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#beet-roots)
+- [Oak Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#oak-sapling)
+- [Birch Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#birch-sapling)
+- [Spruce Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#spruce-sapling)
+- [Jungle Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#jungle-sapling)
+- [Acacia Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#acacia-sapling)
+- [Dark Oak Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#dark-oak-sapling)
