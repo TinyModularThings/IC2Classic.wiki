@@ -252,3 +252,41 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Special Requirements:
   - Requires at lvl 3 a Gold Ore or Gold Block under the soil
 
+
+###Redwheat
+- Crop Tier: 6
+- Growth Steps: 7
+- Points per Step: 600 Points
+- Optimal Harvest Step: 7
+- Step after Harvest: 2
+- Attributes: Red, Redstone, Wheat
+- Crop Drop: 50% Chance 1x Redstone, 50% Chance 1x Wheat
+- Special Drop Case: 50% Drop Chance
+- Special Abilities: Emits a Light and Redstone Signal when fully grown
+- Properies:
+  - Chemistry: 3
+  - Consumable: 0
+  - Defensive: 0
+  - Colorful: 2
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel between 5-10.
+
+
+###Nether Wart
+- Crop Tier: 5
+- Growth Steps: 3
+- Points per Step: 1000 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 2
+- Attributes: Red, Nether, Ingredient, Soulsand
+- Crop Drop: 1x Netherwart
+- Special Drop Case: 200% Drop Chance
+- Special Abilities: Turns into Terrawart when snow Block under the Soil. 
+  Double Growth Speed when Soul Sand under Soil
+- Properies:
+  - Chemistry: 4
+  - Consumable: 2
+  - Defensive: 0
+  - Colorful: 2
+  - Weed: 1
