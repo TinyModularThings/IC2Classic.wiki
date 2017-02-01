@@ -6,7 +6,7 @@ For extra options, try out other mods' solid fuels. Railcraft's Coal Coke or For
 
 ###PowerData
 
-Tier: Low Voltage (32EU)
+Tier: Low Voltage (32EU)    
 Max Production: 10 EU/t<br/>
 Energy Storage: 4000 EU<br/>
 Fuel Efficiency: 25%
