@@ -48,7 +48,7 @@ A full list of possible growable Crops in IC2 Classic:
 - [Acacia Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#acacia-sapling)
 - [Dark Oak Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#dark-oak-sapling)
 
-#### Crop Breeding Logic
+##Crop Breeding Logic
 The IC2 Crop breeding Logic was always never fully Explained.     
 That should be changed now.    
 
