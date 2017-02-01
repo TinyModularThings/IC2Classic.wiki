@@ -6,23 +6,21 @@ It will take a bit of infrastructure to begin manufacturing these beauties using
 
 Be careful picking them back up though. The ULV Solar Panels are fragile so don't use your Pickaxe. Dismantle them with your wrench! Advanced tiers, however, are more resilient and can be mined with a Pickaxe. You savage.
 
-###Power Data
+###Power Data    
+All devices operate only when there is a direct line of sight to the sky and during the day cycle.    
+
 * ULV            
 Passive Production: 1 EU/t     
-Sky Search Area: Directly Above, Unobstructed         
 Max Energy Storage: 2 EU        
 
 * LV          
 Passive Production: 8 EU/t        
-Sky Search Area: Directly Above, Unobstructed         
 Max Energy Storage: 16 EU        
 
 * MV          
 Passive Production: 64 EU/t       
-Sky Search Area: Directly Above, Unobstructed          
 Max Energy Storage: 128 EU          
 
 * HV         
 Passive Production: 512 EU/t      
-Sky Search Area: Directly Above, Unobstructed         
 Max Energy Storage: 1024 EU          
