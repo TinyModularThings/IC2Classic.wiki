@@ -47,3 +47,25 @@ A full list of possible growable Crops in IC2 Classic:
 - [Jungle Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#jungle-sapling)
 - [Acacia Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#acacia-sapling)
 - [Dark Oak Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#dark-oak-sapling)
+
+#### Crop Breeding Logic
+The IC2 Crop breeding Logic was always never fully Explained.     
+That should be changed now.    
+
+Ok how does the Crop Breeding logic work.
+- First Step: 
+If the crop is set to breed then you have every Crop Tick a 33% Chance that crops try to actually breed.
+If that is given it ask all Horizontal Coliding Blocks if they want to join in with the breeding process.    
+That means basicly when you have 4 crops around it it could end that only 2 join in.    
+This can be modified by the [Crop Dificulty](https://github.com/TinyModularThings/IC2Classic/wiki/Config#cropdifficulty).     
+If we think of the default setting you have 20% Chance per crop that it joins in. Provided that the crop is ready to breed.    
+If more then 2 Crops did decide to join in on Breeding then the Second Step kicks in.      
+- Second Step:     
+In this step the most important logic Kicks in. The Decider Logic.     
+This Logic Decides which crops are actually possible to come out, which will be decided in these steps:
+   - 1: It combines all Breeding Crops that are joined in into 1 list.
+   - 2: Then it compares all Possible Crops (Weed Exluded) with the Breeding Crops and adds Points to them
+The points are caluclated like this:
+
+
+NOT FINISHED YET
