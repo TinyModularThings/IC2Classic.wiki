@@ -290,3 +290,293 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Defensive: 0
   - Colorful: 2
   - Weed: 1
+
+
+###Terra Wart
+- Crop Tier: 5
+- Growth Steps: 3
+- Points per Step: 1000 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 2
+- Attributes: Blue, Aether, Consumable, Snow
+- Crop Drop: 1x Terrawart
+- Special Drop Case: 80% Drop Chance
+- Special Abilities: Turns into Terrawart when Soul Sand Block under the Soil. 
+  Double Growth Speed when Snow Block under Soil
+- Properies:
+  - Chemistry: 2
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 3
+  - Weed: 0
+
+
+###Coffee
+- Crop Tier: 7
+- Growth Steps: 5
+- Points per Step: lvl1-2 1400 Points, lvl3: 700 Points, lvl4: 2100 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 3
+- Attributes: Leaves, Ingrident, Beans
+- Crop Drop: 1x Coffee Bean
+- Properies:
+  - Chemistry: 1
+  - Consumable: 4
+  - Defensive: 1
+  - Colorful: 2
+  - Weed: 0
+
+
+###Hops
+- Crop Tier: 5
+- Growth Steps: 7
+- Points per Step: 600 Points
+- Optimal Harvest Step: 7
+- Step after Harvest: 3
+- Attributes: Green, Ingredient, Wheat
+- Crop Drop: 1x Hops
+- Properies:
+  - Chemistry: 2
+  - Consumable: 2
+  - Defensive: 0
+  - Colorful: 1
+  - Weed: 1
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
+
+###Carrots
+- Crop Tier: 2
+- Growth Steps: 3
+- Points per Step: 400 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 1
+- Attributes: Carrots, Food, Orange
+- Crop Drop: 1x Carrot
+- Base Seed: 1x Carrot
+- Properies:
+  - Chemistry: 0
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 0
+  - Weed: 2
+
+
+###Potato
+- Crop Tier: 2
+- Growth Steps: 3
+- Points per Step: 400 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 1
+- Attributes: Potato, Food, Yellow
+- Crop Drop: 98% Chance 1x Potato or 2% Chance 1x Poisonous Potato
+- Base Seed: 1x Potato
+- Properies:
+  - Chemistry: 0
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 0
+  - Weed: 2
+
+
+###Red Mushroom
+- Crop Tier: 2
+- Growth Steps: 3
+- Points per Step: 400 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 1
+- Attributes: Red, Food, Mushroom
+- Crop Drop: 1x Red Mushroom
+- Base Seed: 4x Red Mushroom
+- Properies:
+  - Chemistry: 0
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 0
+  - Weed: 4
+- Special Requirements:
+  - Requires at least 1 Humidity
+
+
+###Brown Mushroom
+- Crop Tier: 2
+- Growth Steps: 3
+- Points per Step: 400 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 1
+- Attributes: Brown, Food, Mushroom
+- Crop Drop: 1x Brown Mushroom
+- Base Seed: 4x Brown Mushroom
+- Properies:
+  - Chemistry: 0
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 0
+  - Weed: 4
+- Special Requirements:
+  - Requires at least 1 Humidity
+
+
+###Cactus
+- Crop Tier: 2
+- Growth Steps: 4
+- Points per Step: 300 Points
+- Optimal Harvest Step: 4
+- Step after Harvest: 1
+- Attributes: Green, Cacti, Thorns
+- Crop Drop: 33% Chance 3x Cactus, 66% Chance 1x Cactus
+- Base Seed: 1x Cactus
+- Special Abilities: Hurts Entities when colide with it.
+- Properies:
+  - Chemistry: 0
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+
+
+###Tea
+- Crop Tier: 5
+- Growth Steps: 5
+- Points per Step: 300 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 2
+- Attributes: Leaves, Ingrident, Green, Tea
+- Crop Drop: 1x Tea Leaf
+- Properies:
+  - Chemistry: 1
+  - Consumable: 3
+  - Defensive: 1
+  - Colorful: 2
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 7 or higher to grow
+
+
+###Beet Roots
+- Crop Tier: 2
+- Growth Steps: 3
+- Points per Step: 400 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 1
+- Attributes: BeetRoots, Food, Purple
+- Crop Drop: 1x BeetRoot
+- Base Seed: 1x BeetRoot Seed
+- Properies:
+  - Chemistry: 0
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 0
+  - Weed: 2
+
+###Oak Sapling
+- Crop Tier: 3
+- Growth Steps: 5
+- Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 4
+- Attributes: Leaves, Sapling, Green
+- Crop Drop: 1x Oak Log
+- Base Seed: 1x Oak Sapling
+- Properies:
+  - Chemistry: 1
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
+
+
+###Birch Sapling
+- Crop Tier: 3
+- Growth Steps: 5
+- Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 4
+- Attributes: Leaves, Sapling, Green
+- Crop Drop: 1x Birch Log
+- Base Seed: 1x Birch Sapling
+- Properies:
+  - Chemistry: 1
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
+
+
+###Spruce Sapling
+- Crop Tier: 3
+- Growth Steps: 5
+- Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 4
+- Attributes: Leaves, Sapling, Green
+- Crop Drop: 1x Spruce Log
+- Base Seed: 1x Spruce Sapling
+- Properies:
+  - Chemistry: 1
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
+
+
+###Jungle Sapling
+- Crop Tier: 3
+- Growth Steps: 5
+- Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 4
+- Attributes: Leaves, Sapling, Green
+- Crop Drop: 1x Jungle Log
+- Base Seed: 1x Jungle Sapling
+- Properies:
+  - Chemistry: 1
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
+
+
+###Acacia Sapling
+- Crop Tier: 3
+- Growth Steps: 5
+- Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 4
+- Attributes: Leaves, Sapling, Green
+- Crop Drop: 1x Acacia Log
+- Base Seed: 1x Acacia Sapling
+- Properies:
+  - Chemistry: 1
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
+
+
+###Dark Oak Sapling
+- Crop Tier: 3
+- Growth Steps: 5
+- Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
+- Optimal Harvest Step: 5
+- Step after Harvest: 4
+- Attributes: Leaves, Sapling, Green
+- Crop Drop: 1x Dark Oak Log
+- Base Seed: 1x Dark Oak Sapling
+- Properies:
+  - Chemistry: 1
+  - Consumable: 0
+  - Defensive: 4
+  - Colorful: 4
+  - Weed: 0
+- Special Requirements:
+  -Requires a LightLevel of 9 or higher to grow
