@@ -16,7 +16,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 0
   - Weed: 2
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 
 ###Pumpkin
@@ -69,7 +69,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 5
   - Weed: 1
 - Special Requirements:
-  -Requires a LightLevel of 12 or higher to grow
+  - Requires a LightLevel of 12 or higher to grow
 
 
 ###Rose
@@ -88,7 +88,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 5
   - Weed: 1
 - Special Requirements:
-  -Requires a LightLevel of 12 or higher to grow
+  - Requires a LightLevel of 12 or higher to grow
 
 
 
@@ -107,7 +107,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 5
   - Weed: 1
 - Special Requirements:
-  -Requires a LightLevel of 12 or higher to grow
+  - Requires a LightLevel of 12 or higher to grow
 
 
 ###Tulip
@@ -125,7 +125,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 5
   - Weed: 1
 - Special Requirements:
-  -Requires a LightLevel of 12 or higher to grow
+  - Requires a LightLevel of 12 or higher to grow
 
 
 ###Cyazint
@@ -143,7 +143,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 5
   - Weed: 1
 - Special Requirements:
-  -Requires a LightLevel of 12 or higher to grow
+  - Requires a LightLevel of 12 or higher to grow
 
 
 ###Venomilia
@@ -161,7 +161,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 3
   - Weed: 3
 - Special Requirements:
-  -Requires a LightLevel of 12 or higher to grow if growth level is below 5.
+  - Requires a LightLevel of 12 or higher to grow if growth level is below 5.
 
 
 ###Reed
@@ -213,7 +213,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires 3 Nutrient Points
+  - Requires 3 Nutrient Points
 
 
 ###Ferru
@@ -270,7 +270,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 2
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel between 5-10.
+  - Requires a LightLevel between 5-10.
 
 
 ###Nether Wart
@@ -342,7 +342,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 1
   - Weed: 1
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 ###Carrots
 - Crop Tier: 2
@@ -468,6 +468,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 0
   - Weed: 2
 
+
 ###Oak Sapling
 - Crop Tier: 3
 - Growth Steps: 5
@@ -484,7 +485,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 
 ###Birch Sapling
@@ -503,7 +504,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 
 ###Spruce Sapling
@@ -522,7 +523,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 
 ###Jungle Sapling
@@ -541,7 +542,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 
 ###Acacia Sapling
@@ -560,7 +561,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
 
 
 ###Dark Oak Sapling
@@ -579,4 +580,4 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 4
   - Weed: 0
 - Special Requirements:
-  -Requires a LightLevel of 9 or higher to grow
+  - Requires a LightLevel of 9 or higher to grow
