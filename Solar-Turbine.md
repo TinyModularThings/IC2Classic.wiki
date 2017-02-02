@@ -12,4 +12,4 @@ Effective EU over a day Night Cycle: 7.5 EU/t <br/>
 Energy Storage: 100 EU <br/>
 Heat Gain at daytime: 1% every 6 Seconds <br/>
 Heat Drain at nighttime: 1% every 12 Seconds <br/>
-Water Buffer: 12 Buckets <br/>
+Water Storage: 12 Buckets <br/>
