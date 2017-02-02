@@ -7,6 +7,7 @@
 [[Solar Panel]]    
 [[Wind Mill]]    
 [[Thermal Generator]]    
+[[Solar Turbine]]
 
 ### Transmission & Storage
 [[Charge Pads]]
