@@ -8,7 +8,7 @@ You need power? We have power! The following lists IC2C's power generation solut
 * [[Wind Mill]]
 * [[Nuclear Reactor]]
 * [[Steam Reactor]]
-* Thermal Generator
+* [[Thermal Generator]]
 * Basic Steam Turbine
 * Solar Turbine
 * Liquid Fuel Generator
