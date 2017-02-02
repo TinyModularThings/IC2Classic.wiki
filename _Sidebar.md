@@ -40,6 +40,7 @@
 [[Overgrowth Fertilizer]]      
 
 ### Other Blocks and Items
+[[Construction Foam (CF)]]
 
 ### [[Config]]
 [[Keybindings]]
