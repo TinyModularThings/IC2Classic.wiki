@@ -1,4 +1,4 @@
-The Solar Turbine is the Cheaper Upgrade from the [[Solar Panel]] compared to the [[LV Solar Panel]].    
+The Solar Turbine is the Cheaper Upgrade from the [[Solar Panel]] compared to the [[LV Solar Panel | Solar Panel]].    
 Instead of Compacting your Solar Panels and getting effectivly Increasing Production on a Single Block,    
 the Turbine Upgrade is basicly adding a new Type of system into the [[Solar Panel]].     
 Basicly the Solar Turbine combines Sun Heat + Water into steam which will be then turned into the power.     
