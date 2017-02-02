@@ -5,5 +5,5 @@ When CF dried up it counts as actual solid block.
 While CF is wet it is passable and easily breakable. After CF hardens up it is colorable with Paint Brushes & also it's texture can be changed into other blocks using Obsucrutor. 
 
 CF also covers up any IC2 cables and turns them into a full block.     
-You can also use Wooden Scaffolding to easly allow you what you want to spray,     
+It can be also used with Wooden Scaffolding to easly allow you what you want to spray,     
 or use Reinforced Scaffolds to create cheaper Reinforced stone.
