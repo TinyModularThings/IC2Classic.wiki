@@ -25,7 +25,7 @@
 [[Reactor Components]]     
 
 ### Tools and Armor
-[[ToolBox]]
+[[Tool Box]]    
 [[Nano Suit]]     
 [[Nuclear Jetpack]]
 
