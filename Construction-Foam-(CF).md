@@ -18,4 +18,4 @@ When crafted with CF Pellets it can spray a cloud of CF when right clicked on no
 Also it can turn wires into solid block facades, thus covering them up.
 
 ###Electric CF Sprayer
-You need to use Canning Machine to fill this sprayer up with CF Pellets. It can do everything that a regular sprayer can. It requires EU to maintain. Perks of using this Sprayer is its size can be changed by pressing [[Mode Switch Key]].
+You need to use Canning Machine to fill this sprayer up with CF Pellets. It can do everything that a regular sprayer can. It requires EU to maintain. Perks of using this Sprayer is its size can be changed by pressing [Mode Switch Key](#Mode Switch Key).
