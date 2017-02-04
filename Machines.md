@@ -8,7 +8,7 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - [[Crop Analyzer]]
 - Cropmatron
 - [[Electric Furnace]]
-- Electrolyzer
+- [[Electrolyzer]]
 - [[Extractor]]
 - [[Macerator]]
 - Magnetizer
