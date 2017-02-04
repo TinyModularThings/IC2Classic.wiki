@@ -5,5 +5,5 @@ The Magnetizer can be rightclicked with an [Overclocker Upgrade](https://github.
 Tier: [[LV|LV Machines]] / [[MV|MV Machines]]<br/>
 Max Input: 32 EU/t / 128 EU/t<br/>
 Energy Storage: 100 EU / 10000 EU<br/>
-Energy Consumption: 1 EU/t / 10 EU/t<br/>
+Energy Consumption on Charging: 1 EU/blockcharge / 10 EU/blockcharge <br/>
 Metallic Boots Accepted: Iron, Gold, Bronze, Composite, Nano, Quantum
