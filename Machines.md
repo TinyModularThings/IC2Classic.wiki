@@ -11,7 +11,7 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - [[Electrolyzer]]
 - [[Extractor]]
 - [[Macerator]]
-- Magnetizer
+- [[Magnetizer]]
 - Miner
 - Pump
 - Recycler
