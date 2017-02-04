@@ -6,12 +6,13 @@ The Electrolyzer has a more [[Advanced|Advanced Machines]] MV version, the Charg
 
 ### Power Data
 
-Tier: [[No tier]]<br/>
+Tier: No tier<br/>
 Energy Storage: From recipe<br/>
 Input Storage Limit: 70%<br/>
 Output Storage Limit: 30%<br/>
 Discharge Efficiency: 60% + 10% * Cell Tier<br/>
-Energy Consumption: Cell EU/t / 16
+Energy Consumption: Cell EU/t / 16<br/>
+
 | Cell   | Tier | Efficiency | Consumption |
 | ------ | :--: | :--------: | :---------: |
 | BatBox | 1    | 70%        | 2 EU/t      |
