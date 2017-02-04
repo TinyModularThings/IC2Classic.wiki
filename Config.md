@@ -8,18 +8,21 @@ This category defines all configs around Recipes of things
 Enables the Bucket Recipe which requires Tin instead of Iron.
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableCraftingGlowstoneDust
 Enables the Hidden Recipe to create a Glowstone Dust out of other Resources
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableCraftingGunpowder
 Enables the Hidden Recipe to create a Gunpowder out of other Resources
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableCraftingITnt
@@ -27,18 +30,21 @@ Enables the Recipe for Industrial TNT which allows you to get new Type of TNT
 which doesnt kill Items.
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableCraftingNuke
 Enables the Recipe for the Nuke which allows to get a Mega Explosion.
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableCraftingRail
 Enables the Optional Recipe for Rails beeing made out of Bronze.
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableCraftingPiston
@@ -46,11 +52,13 @@ Enables the Optional Recipes for Pistons using differend Metals instead of pure 
 allowing to reduce the Iron consumtion a bit.
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableSecretRecipeHiding
 Enables that Secret Recipes will be hidden from you. This includes some Optional Recipes and UUMatter recipes.
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableKeepSameMachineRecipes
@@ -59,6 +67,7 @@ without ignoring the newly added Recipes.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Note: For Modpackdesigners made
+- Default Input: false
 
 
 ####EnableFurnaceRecipeVanillaShare
@@ -68,6 +77,7 @@ It basicly allows you to make Electric Furnaces Special.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Note: For Modpackdesigners made
+- Default Input: false
 
 
 ####RecyclerBlacklist
@@ -78,6 +88,7 @@ There is a basic format to apply something to the Recycler Blacklist.
 - OreDictionary: ore:ingotCopper
 - Requires Game-Restart
 - Note: For Modpackdesigners made
+- Default Input: minecraft:glass_pane, minecraft:stick, minecraft:snowball, IC2:scaffold
 
 
 ####DissableBronzeTools
@@ -85,6 +96,7 @@ This config removes the Bronze Tools Recipes and their Visiblity in minecraft co
 It was a requested feature because of to many types of the same kind.     
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: false
 
 
 ####EnableSteelRecipes
@@ -93,6 +105,7 @@ That will increase the difficulty a lot.
 This config will auto Dissable if the OreDictionary doesnt contain a Steel Ingot Entry.    
 - Requires Game-Restart
 - Valid Inputs: true / false
+- Default Input: false
 
 
 ###WorldGen
@@ -103,30 +116,35 @@ Is it ores, Trees or how much of each spawns.
 This config enables if IC2 RubberTrees should spawn. Note: You need rubber to get into the mod.    
 So make sure you have another way of spawning rubber
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableWorldGenOreCopper
 Enables that Copper Ore spawns in the Overworld. Another Note: Make sure you have another mod    
 that spawns copper if you want to play this mod.
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableWorldGenOreSilver
 Enables that Silver Ore spawns in the Overworld. Another Note: Make sure you have another mod    
 that spawns Silver if you want to play this mod.
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableWorldGenOreTin
 Enables that Tin Ore spawns in the Overworld. Another Note: Make sure you have another mod    
 that spawns Tin if you want to play this mod.
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableWorldGenOreUranium
 Enables that Uranium Ore spawns in the Overworld. Another Note: Make sure you have another mod    
 that spawns Uranium if you want to play this mod.
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####OreDensityFactor
@@ -134,6 +152,7 @@ This config decides how much Ore Spawns in the world and also how deep it spawn.
 If your think that your IC2 Ores spawn to much or to less then you can modify this number.    
 Note: This effects all active oreSpawns Except Rubbertrees.
 - Valid Inputs: Anything bigger or Equal to 0
+- Default Input: 1
 
 
 ###Features
@@ -144,6 +163,7 @@ what you actually want and what not. These can be most of the time be changed al
 This Enables if you get a Quantum boost while running or if you have to press the [Boost Key](https://github.com/TinyModularThings/IC2Classic/wiki/Keybindings#boost-key),      
 It effects only the Quantum Armor in IC2Classic.    
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableChargePadUpgradeAnySide
@@ -151,6 +171,7 @@ This config effects [[Charge Pads]] if they have Special Upgrades installed,
 by default when PVP Upgrades are installed into the ChargePads these lock the access on all sides,
 but the bottom. This config can override it.
 - Valid Inputs: true / false
+- Default Input: false
 
 
 ####EnableTeleporterInventory
@@ -158,6 +179,8 @@ This Enables that the Teleporter / TeleporterHub are teleporting a Player with i
 When this is dissabled and the Teleporter teleports you then it will drop your inventory beforehand     
 so keep that in mind.
 - Valid Inputs: true / false
+- Default Input: true
+
 
 ####EnableIC2EasyMode
 This config is for all those People who hate Explosions and Cable Melting in IC2,     
@@ -165,6 +188,7 @@ what it basicly does it prevents MachineExplosions and Cable Melting,
 But when a Machine/Cable would break it cuts the EnergyFlow.     
 that means you cant trick the system. You have to still take care of stuff while not risking things.
 - Valid Inputs: true / false
+- Default Input: false
 
 
 ####EnableSpecialElectricArmor
@@ -177,16 +201,20 @@ Lightning also Charges you but anything that could not be absorbed or put into t
 will be applied as Damage. So if you absorb 1 EU the rest get applied as damage.     
 It provides 10 Million EU.
 - Valid Inputs: true / false
+- Default Input: true
+
 
 ####EnableMinerLapotron
 This Config changes the Tier of the Miner and the Ranged Pump to be increased by 2 Tiers    
 It basicly allows you to use a Lapotron Crystal in these machines while it wouldn't been possible before     
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableBurningScrap
 This Config enables that you can burn scrap in any fuel user.    
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####EnableHardEnrichedUran
@@ -194,6 +222,7 @@ This Enables that easy Enriched Uranium Ingot into Enriched Uranium Cell are rem
 To get the differend type of Uranium Cells you have to use Reactor Breeding.    
 - Valid Inputs: true / false
 - Requires Game-Restart
+- Default Input: false
 
 
 ####EnableElytraWindEffect
@@ -201,6 +230,7 @@ This Config Enables that the IC2 Wind Simulation supports or works against the E
 based of the wind and the player Direction.     
 - Valid Inputs: true / false
 - Requires Game-Restart
+- Default Input: false
 
 
 ####EnableElytraPlayerEffect
@@ -209,18 +239,21 @@ Every Player can decide if he wants that kind of effect.
 But also it makes flying overall harder.    
 - Valid Inputs: true / false
 - Requires World-Reload/Server-Relog
+- Default Input: false
 
 
 ####ReactorPlannerMaxTicks
 This Config Sets the Maximum Ticks a Reactor Planner can do at maximum,    
 because the Simulation itself can be really Lagging if you have it set high and have a big setup.     
 - Valid Inputs: anything bigger or equal to 10 Ticks
+- Default Input: 1000
 
 
 ####EnableEnergyBurn
 This Config Enables and Sets the Chance of the features when cables burn that they leave a fire Behind.
 What it basicly adds is a new level of actual base management since Fires can start in wooden bases if you make a mistake.    
 - Valid Inputs: Anything in range of 0-1
+- Default Input: 0
 
 
 ####EnetRenderLimit
@@ -229,6 +262,7 @@ Now there is a way where people can actually share views of that kind of rendere
 The problem is weak computers can be overloaded if something gets spammed.    
 This Config basicly sends a limit of how many renderers you can have active at once.   
 - Valid Inputs: anything bigger or equal to 5
+- Default Input: 5
 
 
 ###Balance
@@ -244,7 +278,7 @@ If you say 50EU then it produces 50EU if you say 5 it produces 5.
 I think i made my point clear.
 All of these require a World Reload/Server Restart.
 
-####% Modifiers
+####% Modifiers (Default = 100)
 - EnergyGeneratorLiquid: Modifies the production of the Liquid Fuel generator. Its a overall modifier.
 - EnergyGeneratorThermalPassive: Modifies the Power Production through the Heat Collection.
 - EnergyGeneratorWater: Modifies the Passive Power Production of the Watermill.
@@ -261,16 +295,17 @@ All of these require a World Reload/Server Restart.
 
 
 ####Actual Production
-- EnergyGeneratorBase: Modifies the EU/t you get from a Generator.
-- EnergyGeneratorScrap: Modifies the EU/t you get from a Slag Generator
-- EnergyGeneratorGeo: Modifies the EU/t you get from a Geothermal Generator
-- EnergyGeneratorThermal: Modifies the EU/t you get from a Thermal Generator
+- EnergyGeneratorBase: Modifies the EU/t you get from a Generator. (Default = 10)
+- EnergyGeneratorScrap: Modifies the EU/t you get from a Slag Generator (Default = 12.5)
+- EnergyGeneratorGeo: Modifies the EU/t you get from a Geothermal Generator (Default = 20)
+- EnergyGeneratorThermal: Modifies the EU/t you get from a Thermal Generator (Default = 25)
 
 
 ####ElectricSuitAbsorbtionScale
 This Config modifies the Effectivity Electric Armors and how much they protect against.     
 So you can decide how much damage the Electric Armor should absorb. It can be 10% or 200% or 5000%.     
 - Valid Inputs: Anything above or equal to 0.1
+- Default Input: 1
 
 
 ####ElectricSuitEnergyCostModifier
@@ -279,6 +314,7 @@ That can be by itself sometimes really unbalanced based of the type of modpack y
 so you have here the option.     
 And again its a % config. You can not set a special case number you set a % of the base value.
 - Valid Inputs: Anything bigger or equal to 0
+- Default Input: 1
 
 
 ####CropDifficulty
@@ -308,17 +344,19 @@ Stat Growth means how the Crop Stats are changing. If they are going up or down 
    - Hard: 25% Chance of Increase, 75% Chance of Decrease.
 - Valid Inputs: Number between 0-3 (0 = Very Easy, 1 = Easy, 2 = Normal, 3 = Hard)
 - Requires World Reload/Server Restart
+- Default Input: 2
 
 
 ####ExplosionPowerNuke
 This Config defines how much Power a Nuke Explosion will have. To compare it a TNT Block has a Explosion Power of 4.
 - Valid Inputs: Any number above or equal to 0
+- Default Input: 35
 
 
 ####ExplosionPowerReactorMax
 This Config defines how much Power a Nuclear Reactor Explosion will have. To compare it a TNT Block has a Explosion Power of 4.
 - Valid Inputs: Any number above or equal to 0
-
+- Default Input: 45
 
 ####UseRealisticWind
 IC2 has a wind simulation to power the Wind Mill or Wave generator.    
@@ -329,6 +367,7 @@ That means you have a bit more still wind.
 - Valid Inputs: true / false
 - Requires World Reload.
 - This effects only Overworld Like Worlds.
+- Default Input: false
 
 
 ####MaxWindStreams
@@ -336,6 +375,7 @@ The Realistic Wind Simulation has a Wind Stream logic. With that you can decide 
 Small note: The more streams you add the more work your CPU gets. So dont go overbord with the amount.
 - Requires World Reload.
 - Valid Inputs: Anything between 1 - 20
+- Default Input: 5
 
 
 ####MaxWindChangeDelay
@@ -343,6 +383,7 @@ Wind Streams need to move and also Change direction and actual Speed every now a
 This config decide what is the maximum time is when the Stream will change. It will be calculated randomly
 but the maximum can decide how long you need to wait.
 - Anything Above or equal to 250 Ticks
+- Default Input: 6000
 
 
 ###Sound
@@ -353,32 +394,38 @@ This Config is accessable from Ingame and you can modify sound strenghts in ther
 ####EnableSounds
 What basicly this allows is  to dissable IC2s Sound Engine.
 - Valid Inputs: true / false
+- Default Input: true
 
 
 ####SoundSourceLimit
 This Config allows you to Limit how many sounds can be played at once in the IC2 Sound Engine.    
 So that you can limit the spam that you are hearing in some cases.     
 -Valid Inputs: Anything bigger then or equal 6. If you set it below it turns of the sound Engine.
+- Default Input: 32
 
 
 ####Master Sound Volume
 This Config allows you to modify all Sounds beeing played. You can make them loud or quiet.
 - Valid Inputs: Anything between 0-1. 0 turns of the Sounds.
+- Default Input: 1
 
 
 ####Tile Sound Volume
 This Config allows you to change the volume of the Block Sounds.
 - Valid Inputs: Anything between 0-1
+- Default Input: 1
 
 
 ####Equippet Item Sound Volume
 This Config allows you to change the volume of Hend Held Item Sounds.
 - Valid Inputs: Anything between 0-1
+- Default Input: 1
 
 
 ####Backpack Sound Volume
 This Config allows you to change the volume of Armor Item Sounds.
 - Valid Inputs: Anything between 0-1
+- Default Input: 1
 
 
 ###Client
@@ -388,10 +435,11 @@ Client Configs are basicly stuff that happens only on the ClientSide on the game
 This config allows you to Decide if keybinding still work even so you have guis open.     
 This has maybe a effect that for example Jetpacks still work like normal if you open your Inventory.    
 - Valid Inputs: true/false
-
+- Default Input: true
 
 ####CropRenderMode
 This Config allows you to choose what type of renderring IC2 Classic has for Crops.    
 This is basicly at the moment a useless config but if a mod adds renderring override to IC2Classic Crops    
 with that you can at least control it.
 - Valid Inputs: 0 = Fancy, 1 = MC Settings, 2 = Fast
+- Default Input: 1
