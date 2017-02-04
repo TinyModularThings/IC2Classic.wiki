@@ -1,4 +1,4 @@
-The **Electrolyzer** is a machine that electrolyzes water and magnetizes magnets. It has no battery inputs and cannot take power from wires, requiring a Storage Unit nearby. It cannot work with Personal Storage, Battery Stations or Creative Storage. It needs the Storage to be at least 70% full to charge and to be 30% full or lower to discharge. The machine's maximum EU/t input and output and discharge's efficiency depend on the Storage tier. It cannot blow up.
+The **Electrolyzer** is a machine that electrolyzes water and magnetizes magnets. It has no battery inputs and cannot take power from wires, requiring a Storage Unit nearby. It cannot work with Personal Storage, Battery Stations or Creative Storage. It needs the storage to be at least 70% full to charge and to be 30% full or lower to discharge. The machine's maximum EU/t input and output and discharge's efficiency depend on the storage tier. It cannot blow up.
 
 The Electrolyzer GUI contains 2 slots and 1 indicator. The left slot is a charge-up slot. The right slot is an output/discharge slot. The bar in the middle is the charge bar. The Electrolyzer can accept [[Inventory Upgrades]].
 
