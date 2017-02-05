@@ -38,7 +38,7 @@ LuV! True LuV!
 
 ### Battery Station
 
-Battery Station allows you to use any [[Batteries]] in a block as a Storage Unit. It bypasses any limits of batteries but cannot discharge tools or non-dischargable armor.</ br>
+Battery Station allows you to use any [[Batteries]] in a block as a Storage Unit. It bypasses any limits of batteries but cannot discharge tools or non-dischargable armor.<br/>
 It has 3 Energy Modes: Low Energy Mode, High Energy Mode and Packet Mode.
 
  - Low Energy Mode makes the Battery Station output the first non-empty battery, left to right.
