@@ -105,53 +105,12 @@ globalMarket
 iridiumStone
 
 //Items
-
-//Dust
-copperDust
-tinDust
-bronzeDust
-silverDust
-ironDust
-goldDust
-coalDust
-hydratedCoalDust
-clayDust
-obsidianDust
-smallIronDust
-netherrackDust
-charcoalDust
-hydratedCharCoalDust
-rareEarthDust
-
-//Ingot
-copperIngot
-tinIngot
-bronzeIngot
-silverIngot
-refinedIronIngot
-uraniumIngot
-mixedMetalIngot
-redstoneUraniumIngot
-blazeUraniumIngot
-enderPearlUraniumIngot
-netherStarUraniumIngot
-charcoalUraniumIngot
-
-//Cell
+//Cells
 emptyCell
-airCell
 waterCell
 lavaCell
-hydratedCoalCell
-coalFuelCell
-bioCell
-bioFuelCell
-electrolyzedWaterCell
-woodGasCell
-plasmaCell
 
 //Mugs
-emptyMug
 mugBooze
 coldCoffee
 darkCoffee
@@ -161,75 +120,19 @@ blackTea
 tea
 iceTea
 
-
 //Crops
-grinPowder
-weedEx
-fertilizer
-hops
-coffeeBeans
-coffeePowder
-teaLeaf
-flour
 cropAnalyzer
 terraWart
 hydrationCell
 
-
-//Ore Drops
-uraniumDrop
-iridiumOre
-
-//Matter
-scrap
+//scrap
 scrapBox
-scrapMetal
-uuMatter
-
-//AdvMachine Stuff
-coalBall
-compressedCoalBall
-coalChunk
-industrialDiamond
-carbonFiber
-carbonMesh
-carbonPlate
-advancedAlloy
-iridiumPlate
-denseCopperPlate
-
-//Blades
-scrapMetalChunk
-scrapMetalBlade
-rawObsidianBlade
-obsidianBlade
-turbineBlade
-
-
-//CellFuel
-plantBall
-compressedPlantBall
-hydratedCoalClump
-bioMesh
-bioBall
-bioRawFiber
-bioCompressedBall
-bioChunk
-rareEarthChunk
-deadMagnet
-magnet
-plasmaCore
 
 //Misc
 stickyResin
-rubber
-electricCircuit
-advancedCircuit
-tinCan
 filledTinCan
 fuelCan
 fullFuelCan
-constructionFoamPellet
 barrel
 
 //Coins
@@ -243,7 +146,6 @@ industrialCoinX32768
 
 
 //Painter
-painter
 blackPainter
 redPainter
 greenPainter
@@ -332,7 +234,6 @@ compactedNuclearJetpack
 
 
 //TFPB
-tfbp
 tfbpMushroom
 tfbpCultivation
 tfbpChilling
@@ -341,7 +242,6 @@ tfbpDesertification
 tfbpFlatificator
 
 //TFPBBiome
-tfbpBiome
 tfbpBiomeCultivation
 tfbpBiomeDesertification
 tfbpBiomeForestification
@@ -351,7 +251,6 @@ tfbpBiomeUndergrowth
 tfbpBiomeChilling
 
 //Upgrades
-upgradeBase
 
 noUse Block
 noUse Item
