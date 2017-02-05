@@ -1,5 +1,7 @@
 ### [[Base Concepts]]
 
+###[[Getting Started]]
+
 ### [[EU Generation]]
 [[Generator]]   
 [[Geothermal Generator]]   
