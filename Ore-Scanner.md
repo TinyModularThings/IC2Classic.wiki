@@ -7,6 +7,6 @@ The Ore Scanner GUI contains 2 slots, 3 buttons and 2 indicators. The upper-left
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 50000 EU<br/>
-Energy Consumption: 200 EU/t + OV/D Scanner Energy Consumption<br/>
+Energy Consumption: 200 EU/t + OV/D Scanner Energy Consumption on Scan Start<br/>
 Scanning Speed: 40 Blocks/t<br/>
 Scanning Range: 2*Scanner Range+1
