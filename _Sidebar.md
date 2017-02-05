@@ -1,7 +1,7 @@
 ### [[Base Concepts]]
 
 ###[[Getting Started]]
-[[Ores]]
+[[Ores]]  
 [[Ingots & Blocks]]
 
 ### [[EU Generation]]
