@@ -12,7 +12,7 @@
 ### Transmission & Storage
 [[Storage Units]]      
 [[Transformers]]     
-[[Cables]]
+[[Cables]]      
 [[Charge Pads]]
 
 ### [[Machines]]
