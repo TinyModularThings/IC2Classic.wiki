@@ -38,9 +38,9 @@ LuV! True LuV!
 
 ### Battery Station
 
-Battery Station allows you to use any [[Batteries]] in a block as a Storage Unit. It bypasses any limits of batteries but cannot discharge tools or non-dischargable armor.<br/>
-It has 3 Energy Modes: Low Energy Mode, High Energy Mode and Packet Mode.
+Battery Station allows you to use any [[Batteries]] in a block as a Storage Unit. It bypasses any limits of batteries but cannot discharge tools or non-dischargable armor.
 
+It has 3 Energy Modes: Low Energy Mode, High Energy Mode and Packet Mode.<br/>
  - Low Energy Mode makes the Battery Station output the first non-empty battery, left to right.
  - High Energy Mode makes the Battery Station output a sum of energy outputs of the batteries inside, rounded down to the closest tier. So, if there are 3 Energy crystals, their tier is MV, MV max output is 128 EU, the sum is 384 EU so the output is 128 EU because it's not enough to go HV. But if one more is added, the sum is 512 EU, which is HV, so the output is 512 EU.
  - Packet Mode simply connects all batteries in parallel, outputting a packet for every battery. Every packet has the tier of the battery it was emitted from.
