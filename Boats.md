@@ -5,8 +5,8 @@ For that IC2 Classic adds 3 Types of Boats.
 ###Rubber Boat
 The Rubber Boat is basicly like your Normal Boat, but sadly it can break when to much fall damage is applied.<br/>
 On the other Hand the Rubber Boat has 1 Unique feature.<br/>
-It can bounce. In other words it can be used to make a parkour or something like that which includes bouncing.<br/>
-
+It can bounce, In other words it can be used to make a parkour or something like that which includes bouncing.<br/>
+When the rubber boat breaks you get a Broken Rubber Boat back which can be repaired with Rubber.<br/>
 
 ###Carbon Boat
 The Carbon boat is your Upgraded Rubber Boat.<br/>
