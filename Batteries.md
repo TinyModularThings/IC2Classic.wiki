@@ -66,7 +66,7 @@ Small, fast and cute.
 
 ### Big Quantum Accumulator
 
-6 Quantum Accumulators together in a parallel connection.
+6 Quantum Accumulators together in a parallel configuration.
 
  - Storage: 5,400,000 EU
  - Transfer Rate: 1,000 EU/t
