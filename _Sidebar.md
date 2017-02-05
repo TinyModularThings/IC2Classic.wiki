@@ -29,7 +29,8 @@
 
 ### Tools and Armor
 [[Tool Box]]    
-[[Batteries & Energy Packs | Batteries]]      
+[[Batteries & Energy Packs | Batteries]]   
+[[Scanners]]       
 [[Nano Suit]]     
 [[Nuclear Jetpack]]
 
