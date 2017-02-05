@@ -1,4 +1,4 @@
-Here is a list of Items which are basicly only used in Crafting Steps but have no other use then that.<br/>
+Here is a list of Items which are only used in Crafting and have no other use than that.<br/>
 - Iron Dust
 - Gold Dust
 - Copper Dust
