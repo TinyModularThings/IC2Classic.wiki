@@ -47,6 +47,7 @@
 
 ### Other Blocks and Items
 [[Construction Foam (CF)]]
+[[Boats]]     
 
 ### [[Config]]
 [[Keybindings]]
