@@ -10,6 +10,7 @@
 [[Solar Turbine]]
 
 ### Transmission & Storage
+[[Storage Units]]      
 [[Charge Pads]]
 
 ### [[Machines]]
