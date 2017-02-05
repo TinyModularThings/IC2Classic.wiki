@@ -147,8 +147,6 @@ coalFuelCell
 bioCell
 bioFuelCell
 electrolyzedWaterCell
-inactiveFuelCell
-fuelCell
 woodGasCell
 plasmaCell
 
@@ -361,17 +359,6 @@ tfbpBiomeChilling
 
 //Upgrades
 upgradeBase
-
-//Reactor Components
-//Reactor Plating
-reactorPlating
-reactorPlatingHeat
-reactorPlatingExplosive
-//Condensator
-reactorCondensator
-reactorCondensatorLap
-//HeatPacks
-reactorHeatPack
 
 noUse Block
 noUse Item
