@@ -1,6 +1,7 @@
 ### [[Base Concepts]]
 
-###[[Getting Started]]
+###Getting Started
+[[Ores]]
 
 ### [[EU Generation]]
 [[Generator]]   
