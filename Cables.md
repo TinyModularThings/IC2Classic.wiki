@@ -155,7 +155,7 @@ Disconnects itself on redstone signal.
 
 ### Plasma Cable
 
-Technically better that Glass Fibre.
+Technically better than Glass Fibre.
 
  - Tier: LuV
  - Max EU/P/t: 32768 EU
