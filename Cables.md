@@ -34,7 +34,7 @@ Be ready to craft it a lot.
 
  - Tier: LV
  - Max EU/P/t: 32 EU
- - Loss: 12.8 EU
+ - Loss: 0.2 EU
  - Mean Loss: 12.8 EU
 
 ## MV Cables
