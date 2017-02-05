@@ -10,15 +10,15 @@ Wooden and prone to catching on fire.
  - Transfer Rate: 32 EU/t
  - Tier: LV
 
-### Multi Funcitonal Electric storage(MFE)
+### Multi Functional Electric storage(MFE)
 
 Warranty void if dropped into void.
 
- - Storage: 128 EU
- - Transfer Rate: 600,000 EU/t
+ - Storage: 600,000 EU
+ - Transfer Rate: 128 EU/t
  - Tier: MV
 
-### Multi Funcitonal Storage Unit (MFSU)
+### Multi Functional Storage Unit (MFSU)
 
 A big mofo storage unit.
 
