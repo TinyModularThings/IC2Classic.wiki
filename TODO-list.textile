@@ -332,12 +332,6 @@ compactedElectricJetpack
 compactedNuclearJetpack
 
 
-//Boats
-boatRubber
-boatRubberBroken
-boatCarbon
-boatElectric
-
 //TFPB
 tfbp
 tfbpMushroom
