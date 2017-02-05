@@ -22,3 +22,4 @@ Silver, a recently added ore, is a less frequently found ore, and is used in mor
 
 And finally, Uranium Ore. Uranium Ore is the rarest of ores, and is used only for late-game purposes. Its primary function, as inferred, is their usage in Nuclear Reactors. Nuclear Reactors generate a substantial amount of power, but require a lot of infrastructure. Refer to [this page](https://github.com/TinyModularThings/IC2Classic/wiki/Nuclear-Reactor) for more information on Nuclear Reactors. Uranium Ingots, created when the Uranium Ore is compressed in a Compressor, can alternatively be used in a Uranium Enricher to create different "enriched" uraniums. For more information on Enriching Uranium and its uses, refer to [this page](https://github.com/TinyModularThings/IC2Classic/wiki/Uranium-Enricher).
 
+<a href="http://imgur.com/hgsySkR"><img src="http://i.imgur.com/hgsySkR.png" title="source: imgur.com" /></a>
