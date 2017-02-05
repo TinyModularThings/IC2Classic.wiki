@@ -20,3 +20,5 @@ Silver, a recently added ore, is a less frequently found ore, and is used in mor
 
 <a href="http://imgur.com/UP8jeMk"><img src="http://i.imgur.com/UP8jeMk.png" title="source: imgur.com" /></a>
 
+And finally, Uranium Ore. Uranium Ore is the rarest of ores, and is used only for late-game purposes. Its primary function, as inferred, is their usage in Nuclear Reactors. Nuclear Reactors generate a substantial amount of power, but require a lot of infrastructure. Refer to [this page](https://github.com/TinyModularThings/IC2Classic/wiki/Nuclear-Reactor) for more information on Nuclear Reactors.
+
