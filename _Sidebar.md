@@ -2,7 +2,6 @@
 
 ###[[Getting Started]]
 [[Ores]]
-
 [[Ingots & Blocks]]
 
 ### [[EU Generation]]
