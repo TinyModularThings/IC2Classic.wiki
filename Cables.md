@@ -131,7 +131,7 @@ Lies! It's 3xIns!
 
  - Tier: EV
  - Max EU/P/t: 2048 EU
- - Loss: 0.9 EU
+ - Loss: 0.8 EU
 
 ### EU-Detector Cable
 
