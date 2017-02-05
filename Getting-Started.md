@@ -16,3 +16,7 @@ Tin is also a commonly used material in IC2C. Tin Ore is also found at varying h
 
 <a href="http://imgur.com/DYFptU4"><img src="http://i.imgur.com/DYFptU4.png" title="source: imgur.com" /></a>
 
+Silver, a recently added ore, is a less frequently found ore, and is used in more late-game recipes. Silver Ingots are used in an alternative recipe for the Glass Fibre Cable, Liquid Fuel Generator, Uranium Enricher, EV-Transformer and various upgrades. It can also be used a Recycler to create Scrap Metal, and its dust is only used to smelt into the Silver Ingot.
+
+<a href="http://imgur.com/UP8jeMk"><img src="http://i.imgur.com/UP8jeMk.png" title="source: imgur.com" /></a>
+
