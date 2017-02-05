@@ -46,7 +46,7 @@
 [[Overgrowth Fertilizer]]      
 
 ### Other Blocks and Items
-[[Crafting Items]]
+[[Crafting Components]]     
 [[Construction Foam (CF)]]     
 [[Boats]]     
 
