@@ -10,5 +10,5 @@ To get started with IC2C, you need to get some of the new ores! Ores are mineral
 
 Copper Ore is one of the many ores that can now be found underground. It can be smelted into its respective ingot counterpart, the Copper Ingot, and is one of the most used ingots (apart from Refined Iron) used in IC2C. It is used to make Copper Cables, which transfer 32 EU/t, and its dust can be crafted with Tin Dust to create Bronze, another useful ingot. Due to its OreDictionary, IC2Cs copper can be used with every mod which uses the ingotCopper Ore Dictionary.
 
-![](http://imgur.com/qHC6Fu8)
+<a href="http://imgur.com/qHC6Fu8"><img src="http://i.imgur.com/qHC6Fu8.png" title="source: imgur.com" /></a>
 
