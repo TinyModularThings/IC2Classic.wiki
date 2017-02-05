@@ -1,10 +1,4 @@
 Here is a list of Items which are only used in Crafting and have no other use than that.<br/>
-- Iron Dust
-- Gold Dust
-- Copper Dust
-- Tin Dust
-- Bronze Dust
-- Silver Dust
 - Coal Dust
 - Hydrated Coal Dust
 - Clay Dust
@@ -14,18 +8,6 @@ Here is a list of Items which are only used in Crafting and have no other use th
 - Charcoal Dust
 - Hydrated Charcoal Dust
 - Rare Earth Dust
-- Copper Ingot
-- Tin Ingot
-- Bronze Ingot
-- Refined Iron Ingot
-- Silver Ingot
-- Refined Uranium Ingot
-- Mixed Metal Ingot
-- Redstone Enriched Uranium Ingot
-- Blaze Enriched Uranium Ingot
-- EnderPearl Enriched Uranium Ingot
-- NetherStar Enriched Uranium Ingot
-- Charcoal Enriched Uranium Ingot
 - Compressed Air Cell
 - H. Coal Cell
 - Coalfuel Cell
