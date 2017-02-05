@@ -1,10 +1,4 @@
 //Blocks
-//Ores
-copperOre
-tinOre
-uraniumOre
-silverOre
-
 //MetalStorage
 copperBlock
 tinBlock
@@ -141,8 +135,6 @@ industrialCoinX64
 industrialCoinX512
 industrialCoinX4096
 industrialCoinX32768
-
-
 
 //Painter
 blackPainter
