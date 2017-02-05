@@ -55,6 +55,6 @@ It also has 3 Box Modes: BatBox Mode, Charging Bench Mode and Battery Station Mo
 
 All the energy you could ever want!
 
- - Transfer Rate: 1 - 2,147,483,647 EU/t
+ - Transfer Rate: 1 - 536,870,912 EU/t
  - Packets: 1 - 100 P/t
- - Tier: ULV - MxV
+ - Tier: ULV - UnkV
