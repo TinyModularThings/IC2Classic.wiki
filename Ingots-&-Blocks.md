@@ -1,3 +1,5 @@
+[WARNING: UNDER CONSTRUCTION]
+
 IndustrialCraft 2 Classic (IC2C) offers a variety of new ingots to use. Alongside the basic Vanilla ingots (Iron and Gold), it introduces Copper, Tin, Bronze, Refined Iron, Silver, Uranium, and Enriched Uranium ingots. All of these Ingots have some use (even if it's just for a Nuclear Reactor...), and are used in multitudes of machines.
 
 **Vanilla Metals**  
