@@ -1,0 +1,99 @@
+Here is a list of Items which are basicly only used in Crafting Steps but have no other use then that.<br/>
+- Iron Dust
+- Gold Dust
+- Copper Dust
+- Tin Dust
+- Bronze Dust
+- Silver Dust
+- Coal Dust
+- Hydrated Coal Dust
+- Clay Dust
+- Obsidian Dust
+- Small Pile of Iron Dust
+- Netherrack Dust
+- Charcoal Dust
+- Hydrated Charcoal Dust
+- Rare Earth Dust
+- Copper Ingot
+- Tin Ingot
+- Bronze Ingot
+- Refined Iron Ingot
+- Silver Ingot
+- Refined Uranium Ingot
+- Mixed Metal Ingot
+- Redstone Enriched Uranium Ingot
+- Blaze Enriched Uranium Ingot
+- EnderPearl Enriched Uranium Ingot
+- NetherStar Enriched Uranium Ingot
+- Charcoal Enriched Uranium Ingot
+- Compressed Air Cell
+- H. Coal Cell
+- Coalfuel Cell
+- Bio Cell
+- Biofuel Cell
+- Electrolyzed Water Cell
+- Fuel Cell
+- Wood Gas Cell
+- Plasma Cell
+- Grin Powder
+- Fertilizer
+- Hops
+- Coffee Beans
+- Coffee Powder
+- Tea Leaf
+- Flour
+- Overgrowth Fertilizer
+- Uranium Ore
+- Iridium Ore
+- Scrap
+- Scrap Metal
+- UU-Matter
+- Coal Ball
+- Compressed Coal Ball
+- Coal Chunk
+- Industrial Diamond
+- Raw Carbon Fibre
+- Raw Carbon Mesh
+- Carbon Plate
+- Advanced Alloy
+- Iridium Plate
+- Dense Copper Plate
+- Base Upgrade
+- Rare Earth Chunk
+- Dead Magnet
+- Magnet
+- Plasma Core
+- Scrap Metal Chunk
+- Scrap Metal Blade
+- Raw Obsidian Blade
+- Obsidian Blade
+- Turbine Blade
+- Plantball
+- Compressed Plants
+- H. Coal
+- Organic Mesh
+- Bio Ball
+- Raw Bio Fiber
+- Compressed Bio Ball
+- Bio Chunk
+- Painter
+- TFBP - Empty
+- TFBP Biome - Emtpy
+- Rubber
+- Electronic Circuit
+- Advanced Circuit
+- Tin Can
+- Stone Mug
+- CF Pellet
+- Near-depleted Uranium Cell
+- Near-depleted Redstone Uranium Cell
+- Near-depleted Blaze Uranium Cell
+- Near-depleted EnderPearl Uranium Cell
+- Near-depleted NetherStar Uranium Cell
+- Near-depleted Charcoal Uranium Cell
+- Re-Enriched Uranium Cell
+- Re-Enriched Redstone Uranium Cell
+- Re-Enriched Blaze Uranium Cell
+- Re-Enriched EnderPearl Uranium Cell
+- Re-Enriched NetherStar Uranium Cell
+- Re-Enriched Charcoal Uranium Cell
