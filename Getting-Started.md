@@ -12,3 +12,7 @@ Copper Ore is one of the many ores that can now be found underground. It can be 
 
 <a href="http://imgur.com/qHC6Fu8"><img src="http://i.imgur.com/qHC6Fu8.png" title="source: imgur.com" /></a>
 
+Tin is also a commonly used material in IC2C. Tin Ore is also found at varying heights, and its ingot is used in the creation of Batteries, Coolant Cells, Empty Cells, and has a chance in the Recycler to make Scrap Metal, used to make Scrap Metal Blades, a utility used in various other crafting recipes. Tin Ingots also make Ultra Low Current Cables, which transfer 5 EU/t, and are required in the Luminator crafting recipe.
+
+<a href="http://imgur.com/DYFptU4"><img src="http://i.imgur.com/DYFptU4.png" title="source: imgur.com" /></a>
+
