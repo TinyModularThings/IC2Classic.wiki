@@ -42,7 +42,7 @@ Not to be used as a Storage Unit.
 
 ### Adjustable-Transformer
 
-Adjustable Transformer is a little different. It can take in any voltage up to LuV but instead of turning it into 2 smaller packets it can be configured in GUI to output any voltage up to LuV in up to 32 packets. The 4-dot side is an input.
+Adjustable Transformer is a little different. It can take in any voltage up to LuV but instead of turning it into 4 smaller packets it can be configured in GUI to output any voltage up to LuV in up to 32 packets. The 4-dot side is an input.
 
  - Lower Tier: ULV-LuV (1-32767 EU/t)
  - Upper Tier: LuV
