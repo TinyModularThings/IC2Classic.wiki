@@ -20,5 +20,5 @@ The Tin Ingot is not as common in IC2C recipes, yet not at rare as the Silver in
 
 <a href="http://imgur.com/FbWgSiG"><img src="http://i.imgur.com/FbWgSiG.png" title="source: imgur.com" /></a>
 
-**Silver**
-Silver, being one of the newest additions of IC2C, has little usage in IC2C. Silver Ingots, as Copper and Tin, can be created from processing Silver Ore, found underground. 
+**Silver**  
+Silver, being one of the newest additions of IC2C, has little usage in IC2C. Silver Ingots, as Copper and Tin, can be created from processing Silver Ore, found underground. Silver ingots are used in the crafting recipes of Glass Fibre Cable, Liquid Fuel Generator, Uranium Enricher, various Upgrades, and the EV-Transformer. Silver Ingots can also be used in a Recycler, like the other metals, to create Scrap Metal. Silver can be stored in block form, but only for storage.
