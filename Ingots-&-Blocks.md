@@ -9,3 +9,6 @@ Even though you may know about Iron and Gold, their use in IC2C is apparent for 
 Refined Iron is the refined version of an Iron Ingot. It's made from smelting an Iron Ingot in a furnace, and is used in almost (if not) every recipe. Its main use is the Machine Block, created from 8 Refined Iron Ingots like a Furnace, and is the "Refined Iron Block". The machine block is used in EVERY machine, even if not in the Recipe itself (as higher tier machines require an Advanced Machine Block). Refined Iron can also be used in the creation of HV and Plasma Cables, both of which are high-end cables. The Electronic Circuit is also crafted using the Refined Iron, along with Mixed Metal Ingots. All in all, it's probably the MOST used Ingot in IC2C.
 
 <a href="http://imgur.com/BBAlqGG"><img src="http://i.imgur.com/BBAlqGG.png" title="source: imgur.com" /></a>
+
+**Copper Ingot**  
+The Copper Ingot is also a commonly used material in IC2C. Copper Ingots are created from processing Copper Ore, and its dust can be used with Tin Dust to create Bronze. The Copper Ingot is used in a variety of crafting recipes, like the Copper Cables (a main component, most notably used in Electronic Circuits, required for essentially every machine), 
