@@ -10,12 +10,15 @@ Refined Iron is the refined version of an Iron Ingot. It's made from smelting an
 
 <a href="http://imgur.com/BBAlqGG"><img src="http://i.imgur.com/BBAlqGG.png" title="source: imgur.com" /></a>
 
-**Copper Ingot**  
-The Copper Ingot is also a commonly used material in IC2C. Copper Ingots are created from processing Copper Ore, and its dust can be used with Tin Dust to create Bronze. The Copper Ingot is used in a variety of crafting recipes, like the Copper Cables*, Sound Beacon, Induction Furnace, LV-Transformer, a few Upgrades, and can be compressed down into a Dense Copper Plate. Dense Copper Plates branch into other utilities such as more Upgrades, Uranium Cells, Coolant Cells, Neutron Reflectors, Reactor Chambers, and Reactor components. The Copper Ingot can also be recycled into Scrap Metal, which is used for various other recipes. Copper can be stored in Block Form, but only for storage; the Copper Block has no recipe usage.
+**Copper**  
+The Copper Ingot is also a commonly used material in IC2C. Copper Ingots are created from processing Copper Ore, and its dust can be used with Tin Dust to create Bronze. The Copper Ingot is used in a variety of crafting recipes, like the Copper Cables, Sound Beacon, Induction Furnace, LV-Transformer, a few Upgrades, and can be compressed down into a Dense Copper Plate. Dense Copper Plates branch into other utilities such as more Upgrades, Uranium Cells, Coolant Cells, Neutron Reflectors, Reactor Chambers, and Reactor components. The Copper Ingot can also be recycled into Scrap Metal, which is used for various other recipes. Copper can be stored in Block Form, but only for storage; thus, the Copper Block has no recipe usage.
 
 <a href="http://imgur.com/5SXAfwW"><img src="http://i.imgur.com/5SXAfwW.png" title="source: imgur.com" /></a>
 
-**Tin Ingot**  
-The Tin Ingot is not as common in IC2C recipes, yet not at rare as the Silver ingot. Tin Ingots are created from processing Tin Ore, identical to that of other ores. Tin Ingots are used in the Canning Machine, Mixed Metal Ingot, Coolant Cells, Reactor Components, BatPack, CF Backpack, Fuel Can, Thermometer, RE-Battery, Tin Can, Dynamite-O-Mote, Universal Cells, Ultra Low-Current Cables and various upgrades. Tin Dust, crafted with Copper Dust, creates Bronze. Tin Ingots can be used in a Recycler to create Scrap Metal, and as stated before, Scrap Metal can be used in other recipes. Tin can be stored in Block Form, but only for storage, as the case of the Copper Block.
+**Tin**  
+The Tin Ingot is not as common in IC2C recipes, yet not at rare as the Silver ingot. Tin Ingots are created from processing Tin Ore, identical to that of other ores. Tin Ingots are used in the recipes of the Canning Machine, Mixed Metal Ingot, Coolant Cells, Reactor Components, BatPack, CF Backpack, Fuel Can, Thermometer, RE-Battery, Tin Can, Dynamite-O-Mote, Universal Cells, Ultra Low-Current Cables and various upgrades. Tin Dust, crafted with Copper Dust, creates Bronze. Tin Ingots can be used in a Recycler to create Scrap Metal, and as stated before, Scrap Metal can be used in other recipes. Tin can be stored in Block Form, but only for storage, as the case of the Copper Block.
 
 <a href="http://imgur.com/FbWgSiG"><img src="http://i.imgur.com/FbWgSiG.png" title="source: imgur.com" /></a>
+
+**Silver**
+Silver, being one of the newest additions of IC2C, has little usage in IC2C. Silver Ingots, as Copper and Tin, can be created from processing Silver Ore, found underground. 
