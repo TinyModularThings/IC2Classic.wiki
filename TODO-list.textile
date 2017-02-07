@@ -183,17 +183,6 @@ bronzeShovel
 bronzeSword
 bronzeHoe
 
-//Base Armor
-bronzeBoots
-bronzeLeggings
-bronzeChest
-bronzeHelmet
-
-compositeBoots
-compositeLeggings
-compositeChest
-compositeHelmet
-
 hazmatBoots
 hazmatLeggings
 hazmatChest
