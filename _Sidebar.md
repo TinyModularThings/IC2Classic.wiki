@@ -57,7 +57,7 @@
 [[Crafting Components]]     
 [[Construction Foam (CF)]]     
 [[Boats]]     
-[[Advanced Comparator]]
+[[Advanced Comparator]]  
 [[Scaffolds]]
 
 ### [[Config]]
