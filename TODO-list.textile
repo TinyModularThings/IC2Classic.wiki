@@ -1,13 +1,7 @@
-//Blocks
-//MetalStorage
-bronzeBlock (Being worked on)
-uraniumBlock (Being worked on)
-silverBlock (Being worked on)
-
 //Plants
-rubberWood
-rubberLeaves
-rubberSapling
+rubberWood (Being worked on)
+rubberLeaves (Being worked on)
+rubberSapling (Being worked on)
 
 //Scaffold
 woodenScaffold
