@@ -16,9 +16,7 @@ ironScaffold
 //Misc
 ironFence
 miningPipe
-miningPipeTip
 rubberSheet
-advComparator
 
 
 //Reinforced Stuff
