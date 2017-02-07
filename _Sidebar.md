@@ -58,6 +58,7 @@
 [[Construction Foam (CF)]]     
 [[Boats]]     
 [[Advanced Comparator]]
+[[Scaffolds]]
 
 ### [[Config]]
 [[Keybindings]]
