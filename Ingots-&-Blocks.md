@@ -22,3 +22,8 @@ The Tin Ingot is not as common in IC2C recipes, yet not at rare as the Silver in
 
 **Silver**  
 Silver, being one of the newest additions of IC2C, has little usage in IC2C. Silver Ingots, as Copper and Tin, can be created from processing Silver Ore, found underground. Silver ingots are used in the crafting recipes of [Glass Fibre Cable](https://github.com/TinyModularThings/IC2Classic/wiki/Cables#glass-fibre-cable), Liquid Fuel Generator, [[Uranium Enricher]], various [[Upgrades]], and the [[EV-Transformer | Transformers]]. Silver Ingots can also be used in a Recycler, like the other metals, to create Scrap Metal. Silver can be stored in block form, but only for storage.
+
+(Picture to be Posted)
+
+**Bronze**  
+Bronze is one of the few alloys available in IC2C. Bronze Dust is made from 3 Copper Dust and 1 Tin Dust, and smelted into Bronze Ingots. Bronze is used for creating Bronze Cables, a slightly worse Gold Cable, Mixed Metal Ingots, the first Wrench, Bronze Tools and Armor, and, as always, can be used in a Recycler to make Scrap Metal.
