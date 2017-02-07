@@ -2,7 +2,7 @@
 
 ###[[Getting Started]]
 [[Ores]]  
-[[Ingots & Blocks]]
+[[Ingots & Blocks]]  
 [[Rubber]]
 
 ### [[EU Generation]]
