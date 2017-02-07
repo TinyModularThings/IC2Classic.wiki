@@ -35,6 +35,7 @@
 [[Tool Box]]    
 [[Batteries & Energy Packs | Batteries]]   
 [[Scanners]]       
+[[Bronze Armor]]      
 [[Nano Suit]]     
 [[Nuclear Jetpack]]
 
