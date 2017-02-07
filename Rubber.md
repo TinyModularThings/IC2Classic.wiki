@@ -16,4 +16,4 @@ Sticky Resign is also used in other recipes, including Sticky Dynamite, Organic 
 
 Rubber, as stated before, is a very useful substance. Nearly every device requires Rubber somewhere in the line, and large amounts are essential in progression. Rubber is used in the creation of Copper Cables, Insulated Bronze Cables (1x and 2x), Insulated Gold Cables (1x and 2x), Insulated HV Cables (1x, 2x, and 4x), Quantum Accumulators, Nightvision Googles, the Hazmat Suit (Scuba Helmet, Hazmat Suit, Hazmat Suit Leggings, and Rubber Boots), alongside Rubber Sheets, various Charge Pads, the Rubber Boat, Industrial Belt, and various upgrades. The cables, especially, are used for many recipes, and the Copper Cables are required for the Electronic Circuit, a utility used in many craftings.
 
-(Picture Coming Soon)
+<a href="http://imgur.com/SJq6ZaD"><img src="http://i.imgur.com/SJq6ZaD.png" title="source: imgur.com" /></a>
