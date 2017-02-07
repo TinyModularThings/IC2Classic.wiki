@@ -58,7 +58,8 @@
 [[Construction Foam (CF)]]     
 [[Boats]]     
 [[Advanced Comparator]]  
-[[Scaffolds]]
+[[Scaffolds]]  
+[[Iron Fence]]  
 
 ### [[Config]]
 [[Keybindings]]
