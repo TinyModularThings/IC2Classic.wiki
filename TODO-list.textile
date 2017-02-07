@@ -201,8 +201,6 @@ quantumNuclearJetplate
 
 staticBoots
 nightVisionGoggles
-solarHelmet
-advSolarHelmet
 electricJetpack
 nuclearJetpack
 compactedElectricJetpack
