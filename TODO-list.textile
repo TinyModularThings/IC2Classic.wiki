@@ -1,8 +1,3 @@
-//Plants
-rubberWood (Being worked on)
-rubberLeaves (Being worked on)
-rubberSapling (Being worked on)
-
 //Scaffold
 woodenScaffold
 ironScaffold
@@ -112,7 +107,6 @@ hydrationCell
 scrapBox
 
 //Misc
-stickyResin
 filledTinCan
 fuelCan
 fullFuelCan
