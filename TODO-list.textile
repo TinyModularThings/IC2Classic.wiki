@@ -1,7 +1,7 @@
 //Misc
-ironFence
-miningPipe
-rubberSheet
+ironFence (Being worked on)
+miningPipe (Being worked on)
+rubberSheet (Being worked on)
 
 
 //Reinforced Stuff
