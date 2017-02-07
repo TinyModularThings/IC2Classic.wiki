@@ -1,7 +1,3 @@
-//Scaffold
-woodenScaffold
-ironScaffold
-
 //Misc
 ironFence
 miningPipe
