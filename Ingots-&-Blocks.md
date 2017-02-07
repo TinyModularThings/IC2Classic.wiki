@@ -23,7 +23,16 @@ The Tin Ingot is not as common in IC2C recipes, yet not at rare as the Silver in
 **Silver**  
 Silver, being one of the newest additions of IC2C, has little usage in IC2C. Silver Ingots, as Copper and Tin, can be created from processing Silver Ore, found underground. Silver ingots are used in the crafting recipes of [Glass Fibre Cable](https://github.com/TinyModularThings/IC2Classic/wiki/Cables#glass-fibre-cable), Liquid Fuel Generator, [[Uranium Enricher]], various [[Upgrades]], and the [[EV-Transformer | Transformers]]. Silver Ingots can also be used in a Recycler, like the other metals, to create Scrap Metal. Silver can be stored in block form, but only for storage.
 
-(Picture to be Posted)
+(Picture Coming Soon)
 
 **Bronze**  
-Bronze is one of the few alloys available in IC2C. Bronze Dust is made from 3 Copper Dust and 1 Tin Dust, and smelted into Bronze Ingots. Bronze is used for creating Bronze Cables, a slightly worse Gold Cable, Mixed Metal Ingots, the first Wrench, Bronze Tools and Armor, and, as always, can be used in a Recycler to make Scrap Metal.
+Bronze is one of the few alloys available in IC2C. Bronze Dust is made from 3 Copper Dust and 1 Tin Dust, and smelted into Bronze Ingots. Bronze is used for creating Bronze Cables, a slightly worse Gold Cable, Mixed Metal Ingots, the first Wrench, Bronze Tools and Armor, and, as always, can be used in a Recycler to make Scrap Metal. Bronze can be stored in Block Form, but only for Storage, as the case in Copper, Tin and Silver.
+
+(Picture to be Posted)
+
+**Uranium**  
+Finally, Uranium. Uranium is (currently) the only "radioactive" material in IC2C, and has very expansive uses. Uranium Ore Blocks are found underground, and when mined, drop the Uranium Ore Item (confusing, right?). This newfound Uranium Ore can be compressed in a Compressor to create Refined Uranium Ingots, the main Uranium material. Refined Uranium Ingots can be used in a Recycler to create Scrap Metal, and stored in Uranium Blocks. The Refined Uranium Ingots can be used to create Uranium Cells, which are used in Nuclear Reactors to generate EU. Using a Refined Uranium Ingot with one Empty Cell creates one Uranium Cell, while using one Refined Uranium Ingot and 8 Empty Cells creates 8 Near-Depleted Uranium Cells, which are used in the recipe of a Damage Conversion Module, and can also be used to create Depleted Isotope Cells, which uses will become apparent once added.  
+Refined Uranium Ingots can also be used in a "Uranium Enricher" to create "Refined Uranium Alloys"; currently, 5 uranium alloys exist, including Redstone Enriched Uranium Ingots, Blaze Enriched Uranium Ingots, EnderPearl Enriched Uranium Ingots, NetherStar Enriched Uranium Ingots, and Charcoal Enriched Uranium Ingots. All can be used in a Recycler to create Scrap Metal, but can not be crafted into blocks. They are used in a near identical purpose to the normal Refined Uranium Ingot, in which they create Uranium Cells. The difference is that that a Redstone Enriched Uranium Ingot creates a Redstone Enriched Uranium Cell, Blaze creates a Blaze Enriched Uranium Cell, so on and so forth. These varying cells have different properties in the Nuclear Reactor, such as a variation in duration, EU generation, etc. - as with the normal Uranium Cells, they can create Depleted Isotope Cells of their type.
+
+(Picture Coming Soon)
+
