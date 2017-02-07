@@ -53,6 +53,7 @@
 [[Crafting Components]]     
 [[Construction Foam (CF)]]     
 [[Boats]]     
+[[Advanced Comparator]]
 
 ### [[Config]]
 [[Keybindings]]
