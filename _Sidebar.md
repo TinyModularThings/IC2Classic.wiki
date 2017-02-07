@@ -3,6 +3,7 @@
 ###[[Getting Started]]
 [[Ores]]  
 [[Ingots & Blocks]]
+[[Rubber]]
 
 ### [[EU Generation]]
 [[Generator]]   
