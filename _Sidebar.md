@@ -38,6 +38,7 @@
 [[Bronze Armor]]      
 [[Composite Armor]]     
 [[Nano Suit]]     
+[[Solar Helmet]]      
 [[Nuclear Jetpack]]
 
 ### [[Upgrades]]
