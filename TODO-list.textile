@@ -38,7 +38,7 @@ machine
 ironFurnace
 recycler
 pump
-miner
+miner (Being worked on)
 cropmatron
 soundBeacon
 stoneMacerator
