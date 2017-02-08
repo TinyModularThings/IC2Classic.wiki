@@ -23,7 +23,9 @@
 ### [[Machines]]
 [[LV Machines]]     
 [[MV Machines]]      
-[[HV Machines]]      
+[[HV Machines]]   
+-All/Machines-  
+[[Miner]]     
 
 ### Nuclear Reactors
 [[Reactor Planner]]       
