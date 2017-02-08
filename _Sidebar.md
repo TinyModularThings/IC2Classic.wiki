@@ -50,6 +50,7 @@
 [[Nano Suit]]     
 [[Solar Helmet]]      
 [[Nuclear Jetpack]]
+[[Cells]]  
 
 ### [[Upgrades]]
 [[Machine Upgrades]]      
