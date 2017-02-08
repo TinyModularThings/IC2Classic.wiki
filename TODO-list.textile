@@ -33,8 +33,7 @@ oceanGenerator
 boiler
 
 //Machines
-machine
-ironFurnace (Being worked on)
+machine (?)
 recycler
 pump
 cropmatron
@@ -77,9 +76,9 @@ iridiumStone
 
 //Items
 //Cells
-emptyCell
-waterCell
-lavaCell
+emptyCell (Being worked on)
+waterCell (Being worked on)
+lavaCell (Being worked on)
 
 //Mugs
 mugBooze
