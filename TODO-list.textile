@@ -1,7 +1,6 @@
 //Misc
 ironFence (Being worked on)
-miningPipe (Being worked on)
-rubberSheet (Being worked on)
+rubberSheet
 
 
 //Reinforced Stuff
@@ -38,7 +37,6 @@ machine
 ironFurnace
 recycler
 pump
-miner (Being worked on)
 cropmatron
 soundBeacon
 stoneMacerator
