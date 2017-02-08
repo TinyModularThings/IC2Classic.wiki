@@ -49,7 +49,7 @@
 [[Composite Armor]]     
 [[Nano Suit]]     
 [[Solar Helmet]]      
-[[Nuclear Jetpack]]
+[[Nuclear Jetpack]]  
 [[Cells]]  
 
 ### [[Upgrades]]
