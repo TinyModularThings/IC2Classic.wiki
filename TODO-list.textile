@@ -34,12 +34,11 @@ boiler
 
 //Machines
 machine
-ironFurnace
+ironFurnace (Being worked on)
 recycler
 pump
 cropmatron
 soundBeacon
-stoneMacerator
 woodGasser
 electricWoodGasser
 rareEarthExtractor
