@@ -23,8 +23,15 @@
 ### [[Machines]]
 [[LV Machines]]     
 [[MV Machines]]      
-[[HV Machines]]   
--All/Machines-  
+[[HV Machines]]  
+[[Stone Macerator]]  
+[[Iron Furnace]]     
+[[Macerator]]  
+[[Electric Furnace]]  
+[[Compressor]]  
+[[Extractor]]  
+[[Canning Machine]]  
+[[Recycler]]  
 [[Miner]]     
 
 ### Nuclear Reactors
