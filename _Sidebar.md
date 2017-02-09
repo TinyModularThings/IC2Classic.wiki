@@ -33,6 +33,7 @@
 [[Canning Machine]]  
 [[Recycler]]  
 [[Miner]]     
+[[Magnetizer]]
 
 ### Nuclear Reactors
 [[Reactor Planner]]       
