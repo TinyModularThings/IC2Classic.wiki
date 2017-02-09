@@ -1,7 +1,3 @@
-//Misc
-rubberSheet (Being Worked On)
-
-
 //Reinforced Stuff
 reinforcedStone
 reinforcedStoneBrick
