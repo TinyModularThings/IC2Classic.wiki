@@ -71,6 +71,7 @@
 [[Advanced Comparator]]  
 [[Scaffolds]]  
 [[Iron Fence]]  
+[[Rubber & Resign Plate]] 
 
 ### [[Config]]
 [[Keybindings]]
