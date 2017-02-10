@@ -7,3 +7,9 @@ Once the set is completed you are basicly saved against all fire damage, Electri
 And when you stand in Lava or Fire you are getting a Potion Effect of Fire Resistance which allows you to swim in lava<br/>
 That may not seem to be usefull but when you enter the nether first, protection against Fire and lava is the most you need and not to any damage.<br/>   
 On Top of that the Scuba Helmet when Equppied, it provides you with Air when you are about to run out of it, if you have Air Cells in your Inventory<br/>
+
+###Armor Components:
+- Scuba Helmet
+- Hazmat Suit
+- Hazmat Suit Leggings
+- Rubber Boots
