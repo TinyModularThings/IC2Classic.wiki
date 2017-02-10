@@ -35,7 +35,7 @@
 [[Miner]]     
 [[Magnetizer]]
 [[Crop Analyzer]]  
-[[Cropmatron]]  
+[[Crop-Matron]]  
 [[Electrolyzer]]  
 [[Pump]]  
 [[Sound Beacon]]  
