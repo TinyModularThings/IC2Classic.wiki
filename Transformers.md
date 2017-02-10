@@ -1,4 +1,4 @@
-The **Transformers** are Machines that turn one packet of higher voltage into 4 packets of lower voltage. They can also turn 4 packets of lower voltage into one packet of higher voltage if powered by redstone. The side with one dot is lower voltage and the side with multiple dots is higher voltage.
+The **Transformers** are Machines that turn one packet of higher voltage into 4 packets of lower voltage. They can also turn 4 packets of lower voltage into one packet of higher voltage if powered by redstone. The sides with one dot are lower voltage and the side with multiple dots is higher voltage.
 
 ### LV-Transformer
 
