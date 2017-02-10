@@ -94,14 +94,6 @@ fuelCan
 fullFuelCan
 barrel
 
-//Coins
-industrialCoin
-industrialCoinX8
-industrialCoinX64
-industrialCoinX512
-industrialCoinX4096
-industrialCoinX32768
-
 //Painter
 blackPainter
 redPainter
