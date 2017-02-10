@@ -1,4 +1,5 @@
-Needs a rewrite!
+Needs a rewrite! - Speiger  
+I am! - Ninja
 
 The **Nuclear Jetpack** is an upgraded version of the Electric Jetpack. It has a maximum storage of 30,000 EU.
 
