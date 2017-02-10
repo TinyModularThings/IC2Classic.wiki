@@ -44,6 +44,7 @@
 
 ### Tools and Armor
 [[Tool Box]]    
+[[Cells]]  
 [[Batteries & Energy Packs | Batteries]]   
 [[Scanners]]       
 [[Bronze Armor]]      
@@ -51,7 +52,6 @@
 [[Nano Suit]]     
 [[Solar Helmet]]      
 [[Nuclear Jetpack]]  
-[[Cells]]  
 
 ### [[Upgrades]]
 [[Machine Upgrades]]      
@@ -65,13 +65,14 @@
 [[Overgrowth Fertilizer]]      
 
 ### Other Blocks and Items
+[[Advanced Comparator]]  
+[[Scaffolds]]  
+[[Iron Fence]]     
+[[Rubber & Resign Sheet]] 
 [[Crafting Components]]     
 [[Construction Foam (CF)]]     
 [[Boats]]     
-[[Advanced Comparator]]  
-[[Scaffolds]]  
-[[Iron Fence]]  
-[[Rubber & Resign Sheet]] 
+[[Coins]]     
 
 ### [[Config]]
 [[Keybindings]]
