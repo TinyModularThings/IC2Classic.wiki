@@ -93,55 +93,55 @@ fullFuelCan
 barrel
 
 //Electric Tools
-electricDrill
-diamondDrill
-electricHoe
-chainSaw
-electricTreeTap
-electricWrench
-precisionWrench
-obscurator
-nanoSaber
-miningLaser
-mowingTool
+electricDrill (Being Worked On)
+diamondDrill (Being Worked On)
+electricHoe (Being Worked On)
+chainSaw (Being Worked On)
+electricTreeTap (Being Worked On)
+electricWrench (Being Worked On)
+precisionWrench (Being Worked On)
+obscurator (Being Worked On)
+nanoSaber (Being Worked On)
+miningLaser (Being Worked On)
+mowingTool (Being Worked On)
 
 //Tools
-treeTap
-wrench
-cutter
-cfSprayer
-dynamiteRemote
-frequencyTransmitter
-euReader
-debugItem
-electricCfSprayer
-machineTool
-thermometer
+treeTap (Being Worked On)  
+wrench (Being Worked On)  
+cutter (Being Worked On)  
+cfSprayer (Being Worked On)  
+dynamiteRemote (Being Worked On)  
+frequencyTransmitter (Being Worked On)  
+euReader (Being Worked On)  
+debugItem (Being Worked On)  
+electricCfSprayer (Being Worked On)  
+machineTool (Being Worked On)  
+thermometer (Being Worked On)  
 
 //Base Tools
-bronzePickaxe
-bronzeAxe
-bronzeShovel
-bronzeSword
-bronzeHoe
+bronzePickaxe (Being Worked On)  
+bronzeAxe (Being Worked On)  
+bronzeShovel (Being Worked On)  
+bronzeSword (Being Worked On)  
+bronzeHoe (Being Worked On)  
 
 //Utility Armor
-cfPack
-jetpack
+cfPack (Being Worked On)  
+jetpack (Being Worked On)  
 
-quantumBoots
-quantumLeggings
-quantumChest
-quantumHelmet
-quantumJetplate
-quantumNuclearJetplate
+quantumBoots (Being Worked On)  
+quantumLeggings (Being Worked On)  
+quantumChest (Being Worked On)  
+quantumHelmet (Being Worked On)  
+quantumJetplate (Being Worked On)  
+quantumNuclearJetplate (Being Worked On)  
 
-staticBoots
-nightVisionGoggles
-electricJetpack
-nuclearJetpack
-compactedElectricJetpack
-compactedNuclearJetpack
+staticBoots (Being Worked On)  
+nightVisionGoggles (Being Worked On)  
+electricJetpack (Being Worked On)  
+nuclearJetpack (Being Worked On)  
+compactedElectricJetpack (Being Worked On)  
+compactedNuclearJetpack (Being Worked On)  
 
 
 //TFPB
