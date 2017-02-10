@@ -1,4 +1,4 @@
-The "Wood Gasificator", a No-Voltage machine introduced by IndustrialCraft 2 Classic (IC2C), is a machine that burns fuel and Wooden Logs (using the Ore Dictionary entry logWood) to create 1000mb of "[Wood Gas](https://github.com/TinyModularThings/IC2Classic/wiki/Cells)", a new "fluid" added. Wood Gas can be burned in a [[Liquid Fuel Generator]] to create 10 EU/t, or compressed (in Cell form) to create Biofuel Cells.
+The "Wood Gasificator", a No-Voltage machine introduced by IndustrialCraft 2 Classic (IC2C), is a machine that burns fuel and Wooden Logs (using the Ore Dictionary entry logWood) to create 1000mb of "[Wood Gas](https://github.com/TinyModularThings/IC2Classic/wiki/Cells)", a new "fluid" added. Wood Gas can be burned in a [[Liquid Fuel Generator]] to create 10 EU/t, or extracted (in Cell form) to create Biofuel Cells.
 
 The [[Electric Wood Gasificator]] runs off Energy, and has a "better" GUI then the normal Gasificator.
 
