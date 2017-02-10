@@ -5,5 +5,8 @@ Cells, or Fluid Cells, are IndustrialCraft 2 Classic (IC2C)s way of transferring
 **Water Cells**  
 Water Cells, created when Empty Cells are filled with Water, are used to carry Water around, in larger quantities then a Vanilla buckets (as they are stackable). Water Cells are used to create Hydrated Coal & Charcoal Dust, along with the Thermometer and Coolant Cells, Overgrowth Fertilizer, Construction Foam, Obsidian, and different coffees. The water can also be extracted when crafted with an empty bucket or glass bottle. When placed in an Extractor, creates a Hydration Cell; when placed in a Compressor, creates a Snowball; finally, when placed in an Electrolyzer, creates Electrolyzed Water, or more correctly, an Electrolyzed Water Cell.
 
-**Lava Cells*  
+**Lava Cells**    
 Lava Cells, the opposite of Water Cells, are created when Empty Cells are filled wihh Lava, and used to carry around lava in larger quantities. The Lava Cell is used to create Heating Cells, Obsidian, and when crafted with a bucket, a Lava Bucket. The Lava Cell can also be used in a Furnace, or Generator, much more efficient then using vanilla Lava Buckets, due to the Cells stacking ability.
+
+**Wood Gas Cells**  
+Wood Gas Cells are created when Wooden Logs are processed in either the [[Wood Gasificator]] or the [[Electric Wood Gasificator]]. Wood Gas can be used in a [[Liquid Fuel Generator]] to create 10 EU/t, and compressed in a [[Compressor]] to create Biofuel Cells. Wood Gas is also a "liquid", and can be stored in Fluid Tanks offered by IC2C or other mods.
