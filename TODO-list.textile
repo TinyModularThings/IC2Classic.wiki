@@ -31,10 +31,8 @@ boiler
 machine (?)
 recycler
 pump
-cropmatron
+cropmatron (Being worked on)
 soundBeacon
-woodGasser
-electricWoodGasser
 rareEarthExtractor
 cropLibary
 
