@@ -21,11 +21,11 @@
 [[Charge Pads]]
 
 ### [[Machines]]
-[[LV Machines]]     
-[[MV Machines]]      
-[[HV Machines]]  
+**No-Voltage Machines**  
 [[Stone Macerator]]  
-[[Iron Furnace]]     
+[[Iron Furnace]]  
+[[Wood Gasificator]]  
+**Low-Voltage Machines**         
 [[Macerator]]  
 [[Electric Furnace]]  
 [[Compressor]]  
@@ -34,6 +34,37 @@
 [[Recycler]]  
 [[Miner]]     
 [[Magnetizer]]
+[[Crop Analyzer]]  
+[[Cropmatron]]  
+[[Electrolyzer]]  
+[[Pump]]  
+[[Sound Beacon]]  
+[[Electric Wood Gasificator]]  
+[[Rare Earth Extractor]]  
+[[Crop Library]]  
+**Medium-Voltage Machines**  
+[[Rotary Macerator]]  
+[[Induction Furnace]]  
+[[Singularity Compressor]]  
+[[Centrifugal Extractor]]  
+[[Vacuum Canner]]  
+[[Compacting Recycler]]  
+[[Charged Electrolyzer]]  
+[[Reactor Planner]]  
+[[Crop Harvester]]  
+[[Ore Scanner]]  
+[[Tesla Coil]]  
+[[Overclocked Pump]]  
+[[Ranged Pump]]  
+**High-Voltage Machines**  
+[[Electric Enchanter]]  
+[[Mass Fabricator]]  
+[[Teleporter]]  
+[[Terraformer]]  
+[[Uranium Enricher]]  
+[[Plasmafier]]  
+**Insane-Voltage Machines**  
+[[Teleporter Hub]]  
 
 ### Nuclear Reactors
 [[Reactor Planner]]       
