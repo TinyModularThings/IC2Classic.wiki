@@ -1,0 +1,3 @@
+The "Electric Wood Gasificator", a Low-Voltage Machine introduced by IndustrialCraft 2 Classic (IC2C), is the electric version of the [[Wood Gasificator]], and uses Energy and Wooden Logs (Ore Dictionaried under logWood) to create 810mb of [Wood Gas](https://github.com/TinyModularThings/IC2Classic/wiki/Cells), which can be burnt in a [[Liquid Fuel Generator]] to create 10EU/t, or compressed in a [[Compressor]] to create Biofuel cells.
+
+<a href="http://imgur.com/YP4Fbyu"><img src="http://i.imgur.com/YP4Fbyu.png" title="source: imgur.com" /></a>
