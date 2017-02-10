@@ -145,11 +145,6 @@ bronzeShovel
 bronzeSword
 bronzeHoe
 
-hazmatBoots
-hazmatLeggings
-hazmatChest
-hazmatHelmet
-
 //Utility Armor
 cfPack
 jetpack
