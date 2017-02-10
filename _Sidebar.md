@@ -49,7 +49,7 @@
 [[Scanners]]       
 [[Bronze Armor]]      
 [[Composite Armor]]     
-[[Hazmat Suit]]
+[[Hazmat Suit]]      
 [[Nano Suit]]     
 [[Solar Helmet]]      
 [[Nuclear Jetpack]]  
