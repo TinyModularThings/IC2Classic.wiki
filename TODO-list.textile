@@ -94,24 +94,6 @@ fuelCan
 fullFuelCan
 barrel
 
-//Painter
-blackPainter
-redPainter
-greenPainter
-brownPainter
-bluePainter
-purplePainter
-cyanPainter
-lightGreyPainter
-darkGreyPainter
-pinkPainter
-limePainter
-yellowPainter
-cloudPainter
-magentaPainter
-orangePainter
-whitePainter
-
 //Electric Tools
 electricDrill
 diamondDrill
