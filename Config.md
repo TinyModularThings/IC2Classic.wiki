@@ -341,7 +341,13 @@ Stat Growth means how the Crop Stats are changing. If they are going up or down 
    - Very Easy: 100% Chance of Increase.
    - Easy: 75% Chance of Increase, 25% Chance of Decrease
    - Normal: 50% Chance of Increase/Decrease
-   - Hard: 25% Chance of Increase, 75% Chance of Decrease.
+   - Hard: 25% Chance of Increase, 75% Chance of Decrease.     
+- Weed Spawn:<br/>
+Weed Spawn means how big the Chance is of Not Weed spawning if you dont have Weed-Ex and crossing attempts Fail.    
+   - Very Easy: 4% Chance
+   - Easy: 2% Chance
+   - Normal: 1% Chance
+   - Hard: 0.5% Chance
 - Valid Inputs: Number between 0-3 (0 = Very Easy, 1 = Easy, 2 = Normal, 3 = Hard)
 - Requires World Reload/Server Restart
 - Default Input: 2
