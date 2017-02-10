@@ -11,5 +11,6 @@ When this mode is Enabled the Painter when it would run out it would refill from
 The Auto Paint Refill supports the OreDictionary.<br/>
 
 The Painter has 32 Uses once created or Refilled.<br/>
+And all 16 Colors are featured.<br/>
 
 Mod Support is included
