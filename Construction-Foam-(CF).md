@@ -1,3 +1,5 @@
+- Needs Rewrite. Not enough Information detailed.
+
 ###Construction Foam
 Construction Foam (CF as short) is a block that you can either place on the world by hand or using [[CF Sprayer]].    
 Once placed on the world CF will take time to harden up (or you can right click it with sand to harden it instantly).   
