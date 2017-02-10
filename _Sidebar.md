@@ -63,7 +63,7 @@
 [[Terraformer]]  
 [[Uranium Enricher]]  
 [[Plasmafier]]  
-**Insane-Voltage Machines**  
+**Ludicrous-Voltage Machines**  
 [[Teleporter Hub]]  
 
 ### Nuclear Reactors
