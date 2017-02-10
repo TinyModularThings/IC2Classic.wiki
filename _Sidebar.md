@@ -45,6 +45,7 @@
 ### Tools and Armor
 [[Tool Box]]    
 [[Cells]]  
+[[Painters]]      
 [[Batteries & Energy Packs | Batteries]]   
 [[Scanners]]       
 [[Bronze Armor]]      
