@@ -75,8 +75,8 @@
 
 ### Tools and Armor
 **Tools**  
-[[Bronze Tools]]    
 [[Treetap]]  
+[[Bronze Tools]]    
 [[Wrench]]  
 [[Insulation Cutter]]  
 [[CF Sprayer]]  
