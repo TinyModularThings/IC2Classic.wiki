@@ -8,6 +8,7 @@ Getting Started with IC2C is not a very complicated process, but can be a little
 
 * [Ores](https://github.com/TinyModularThings/IC2Classic/wiki/Ores)  
 * [Ingots & Blocks] (https://github.com/TinyModularThings/IC2Classic/wiki/Ingots-%26-Blocks)  
+* [[Rubber]]
 
 **Starting Off**  
 Starting IC2C is the same as any mod! Make sure JEI is installed, as it's almost essential! No recipes will be shown.
