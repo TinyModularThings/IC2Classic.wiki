@@ -2,4 +2,4 @@ IndustrialCraft 2 Classic (IC2C) does not allow you to break machines with your 
 
 The Wrench is not only used for this purpose, but also used in Recipes. The MFS Unit Upgrade Kit and Electric Wrench both require the normal, bronze Wrench to craft.
 
-The Wrench also has a 20% chance to fail at picking up the machine, and will drop the machine block used in the recipe.
+The Wrench also has a 20% chance to fail at picking up the machine, and will drop the machine block used in the recipe. The Wrench also has a durability bar, and, like other tools, will break once the durability runs out. Alternative wrenches are available, including the [[Electric Wrench]] and [[Precision Wrench]].
