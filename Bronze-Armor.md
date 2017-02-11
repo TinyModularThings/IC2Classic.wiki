@@ -1,7 +1,13 @@
-Bronze Armor is a Differend Metal Armor which can be compared to Iron Armor but is made out of Bronze Ingots.<br/>
+[[Bronze | https://github.com/TinyModularThings/IC2Classic/wiki/Ingots-%26-Blocks]] is a helpful Alloy in IndustrialCraft 2 Classic (IC2C), and can be used to make Armor. Bronze Armor is relatively cheap to make (as Bronze is only 3 Copper Dust and 1 Tin Dust), but very strong as well. With Iron Armor durability, supplies Diamond Armor protection.
 
-It has the Durability of Iron Armor,<br/>
-but the Protection of Diamond armor,<br/>
-which makes it to a short lasting diamond Armor.<br/>
+**Bronze Helmet**  
+Crafted from 5 Bronze, has 165 Durability and gives the player 3 Armor Points.
 
-You can repair it with bronze Ingots.
+**Bronze Chestplate**  
+Crafted from 8 Bronze, has 240 Durability, while giving the player 8 Armor Points. It can be crafted with any Jetpack type to add protection to the Jetpack.
+
+**Bronze Leggings**  
+Crafted from 7 Bronze, has 225 Durability and supplies the player with an extra 6 Armor Points.
+
+**Bronze Boots**  
+195 Durability and offering 3 extra Armor Points, can be crafted using 4 Bronze.
