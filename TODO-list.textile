@@ -107,20 +107,12 @@ mowingTool (Being Worked On)
 
 //Tools
 cfSprayer (Being Worked On)  
-dynamiteRemote (Being Worked On)  
 frequencyTransmitter (Being Worked On)  
 euReader (Being Worked On)  
 debugItem (Being Worked On)  
 electricCfSprayer (Being Worked On)  
 machineTool (Being Worked On)  
 thermometer (Being Worked On)  
-
-//Base Tools
-bronzePickaxe (Being Worked On)  
-bronzeAxe (Being Worked On)  
-bronzeShovel (Being Worked On)  
-bronzeSword (Being Worked On)  
-bronzeHoe (Being Worked On)  
 
 //Utility Armor
 cfPack (Being Worked On)  
