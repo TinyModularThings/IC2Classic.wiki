@@ -106,9 +106,6 @@ miningLaser (Being Worked On)
 mowingTool (Being Worked On)
 
 //Tools
-treeTap (Being Worked On)  
-wrench (Being Worked On)  
-cutter (Being Worked On)  
 cfSprayer (Being Worked On)  
 dynamiteRemote (Being Worked On)  
 frequencyTransmitter (Being Worked On)  
