@@ -1,4 +1,5 @@
-- Has Incorrect data
+- Has Incorrect data - Speiger
+- Is fixing - Ninja
 
 The Miner, a new block introduced by IndustrialCraft 2 Classic (IC2C), is a Mining Utility that runs off EU.
 
