@@ -107,12 +107,10 @@ mowingTool (Being Worked On)
 
 //Tools
 cfSprayer (Being Worked On)  
-frequencyTransmitter (Being Worked On)  
 euReader (Being Worked On)  
 debugItem (Being Worked On)  
 electricCfSprayer (Being Worked On)  
 machineTool (Being Worked On)  
-thermometer (Being Worked On)  
 
 //Utility Armor
 cfPack (Being Worked On)  
