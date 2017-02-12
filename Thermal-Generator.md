@@ -1,6 +1,6 @@
 The Thermal Generator is the Upgraded version of the [[Geothermal Generator]],    
 which includes more lava out of lava,    
-More energy production per tick and also passive / free Energy from the envioment.    
+More energy production per tick and also passive / free Energy from the environment.    
 
 
 ###PowerData
