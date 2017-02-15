@@ -46,3 +46,7 @@ Fuel Cells can also be crafted with Dense Copper Plates to form Double and Quad 
 ### Fuel Efficiency
 
 As mentioned, Fuel Cells lose durability once per second, when they release neutron bursts. However, they emit heat and EU every time they release *or receive* a neutron. As such, clusters of Fuel Cells produce more EU per tick, and EU in total, than individual fuel cells, over their full life span. The only problem is accounting for the large amounts of heat these clusters produce. The theoretical maximum efficiency of a Reactor is 7 (each Fuel Cell produces 7x its base EU per tick and in total), which can be achieved by using only Quad Fuel Cells, and surrounding all Quad Fuel Cells with only either other Quad Fuel Cells, or Neutron Reflectors.
+
+### TLDR
+
+[Some Assembly Required](http://i.imgur.com/yYD4fJu.png)
