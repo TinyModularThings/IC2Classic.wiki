@@ -1,5 +1,3 @@
-[WARNING: UNDER CONSTRUCTION]
-
 **Introduction**
 
 IndustrialCraft 2 Classic (IC2C) is a very large, expansive tech mod with varying aspects, ranging from Ore Doubling to Nuclear Physcis, down to Crops. It offers its own Energy System, EU, new ores, Copper, Tin, Uranium, and Silver, and uses many resources.
