@@ -8,6 +8,13 @@ constructionFoamWall
 constructionFoam
 reinforcedDoor
 
+
+//Explosives
+industrialTNT
+nuke
+dynamite
+stickyDynamite
+
 //Luminator
 luminator
 luminatorMultipart
