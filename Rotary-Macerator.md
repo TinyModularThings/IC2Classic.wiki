@@ -4,4 +4,4 @@ The First being that it has 2 output spots instead of one. You can macerate a st
 
 Secondly, the Rotary Macerator has to "heat up" to get up to full speed. It can't accept Overclocker Upgrades, but a Lever can be placed to "active" it when nothing is being processed. The higher its % (shown in the GUI), the faster it goes. This is an incredibly helpful function, as no overclockers are required for it to go fast!
 
-And finally, as mentioned above, the Rotary Macerator is a Medium-Voltage Machine. It can easily connect to Bronze and Gold Cables without Transformer Upgrades. Going up to HV or LuV cables (HV, Glass Fibre, and Plasma) requires the use of Transformer Upgrades to not explode.
+And finally, as mentioned above, the Rotary Macerator is a Medium-Voltage Machine. It can easily accept anything Below or Equal to MV (128EU/p) without Transformer Upgrades. Going up to a Higher Voltage will require a Transformer Upgrade.
