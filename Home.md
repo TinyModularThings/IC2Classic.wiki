@@ -9,5 +9,5 @@ In the time since its creation, it has expanded beyond its original 'classic' fo
 When installing IC2C, make sure it is not installed along side of IC2 Experimental! They are tagged the same for inter-mod compatibility and can make use of most IC2 addons. However, you'll find a lot of the common addons for IC2 Experimental, such as Compact Solars, are already included in IC2C. Hayo!
 
 ##IMPORTANT INFO
-If someone wants to help here you find the [[Todo-List]]
+If someone wants to help here you find the [[Todo-List]]<br/>
 Stuff that needs fixing. So that we dont forget. [[Fix List]]
