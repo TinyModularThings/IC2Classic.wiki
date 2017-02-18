@@ -6,7 +6,7 @@ The reaons is in its set Boost:<br/>
 Once the set is completed you are basicly saved against all fire damage, Electricty Damage and Radioactivity Damage.<br/>
 And when you stand in Lava or Fire you are getting a Potion Effect of Fire Resistance which allows you to swim in lava<br/>
 That may not seem to be usefull but when you enter the nether first, protection against Fire and lava is the most you need and not to any damage.<br/>   
-On Top of that the Scuba Helmet when Equppied, it provides you with Air when you are about to run out of it, if you have Air Cells in your Inventory<br/>
+On Top of that the Scuba Helmet when Equppied, it provides you with Air when you are about to run out of it, if you have [[Air Cells || Cells]] in your Inventory<br/>
 
 ###Armor Components:
 - Scuba Helmet
