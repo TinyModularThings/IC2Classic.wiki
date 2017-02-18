@@ -8,8 +8,8 @@ This list just mentions changes that needs to be done and which things are missi
 
   Tool Speed List:
   - Mining Drill: 200 Ticks (10 second) per block mined. (No boost) (Enchantment Support)
-  - Diamond Drill: 66 ticks (3,3 seconds) per block Mined. (3 Ticks boost per tick) (Enchantment Support)
-  - Mining Laser: 2 Ticks (0.1 second) per block mined. (100 Ticks boost per tick) (No Enchantment Support)
+  - Diamond Drill: 66 ticks (3,3 seconds) per block Mined. (3 Ticks boost per tick) (14 EU energy Cost increase/t) (Enchantment Support)
+  - Mining Laser: 2 Ticks (0.1 second) per block mined. (100 Ticks boost per tick) (80 EU energy Cost increase/t) (No Enchantment Support)
 
   Efficiency Enchantment Speed Boost:
   - lvl 1: 2 Ticks boost.
@@ -17,6 +17,14 @@ This list just mentions changes that needs to be done and which things are missi
   - lvl 3: 10 ticks boost.
   - lvl 4: 17 ticks boost.
   - lvl 5: 26 ticks boost. 
+   
+  Enchantment Cost Modifiers (if eu cost modifier is below 0 eu it stops at 0 EU): 
+  - Efficiency: Equal to Speed Boost Increase. (just as a increase)
+  - Unbreaking: 
+    - lvl 1: 2 EU reduction
+    - lvl 2: 8 EU reduction
+    - lvl 3: 18 EU reduction
+  
 
 [[Canning Machine]]:
 - The new Two modes where it refills refillable items (like Condensators or Reflectors)
