@@ -4,7 +4,9 @@ The Recycler has a configurable blacklist of items that will not produce scrap. 
 
 The Recycler GUI contains 7 slots and 2 indicators, in the same format as the [[Electric Furnace]]. Input, Battery, Output, and 4 [[Upgrades]].
 
-The Recyler has a more [[Advanced|Advanced Machines]] MV version, the Compacting Recycler.
+The Recycler doesn't recycle Scrap placed into it; instead, it will do nothing until 9 Scrap are placed in, where it will then "recycle" (or, to use a more correct term, compress) into a Scrap Box.
+
+The Recyler has a more [[Advanced|Advanced Machines]] MV version, the [[Compacting Recycler]].
 
 ### Power Data
 
