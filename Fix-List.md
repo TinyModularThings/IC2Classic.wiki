@@ -1,7 +1,6 @@
 This list just mentions changes that needs to be done and which things are missing or are wrong.
 
 [[Miner]]:
-- Info that the Pump can fill into tanks. 
 - Differend Tools in miner (drills/MiningLaser) have the miner operate at differend speeds and changes the cost of it.
 - Miner has a Config to increase its inventory Tier to HV so HV Batteries can be inserted.
 - Enchantment on drills/mininglaser effects speed & energy cost.
