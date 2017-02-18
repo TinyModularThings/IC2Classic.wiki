@@ -10,3 +10,4 @@ When installing IC2C, make sure it is not installed along side of IC2 Experiment
 
 ##IMPORTANT INFO
 If someone wants to help here you find the [[Todo-List]]
+Stuff that needs fixing. So that we dont forget. [[Fix List]]
