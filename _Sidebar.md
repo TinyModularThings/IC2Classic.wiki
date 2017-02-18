@@ -128,7 +128,7 @@
 [[Advanced Comparator]]  
 [[Scaffolds]]  
 [[Iron Fence]]     
-[[Rubber & Resign Sheet]] 
+[[Rubber & Resign Sheet]]     
 [[Crafting Components]]     
 [[Construction Foam (CF)]]     
 [[Boats]]     
