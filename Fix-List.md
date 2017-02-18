@@ -7,9 +7,6 @@ This list just mentions changes that needs to be done and which things are missi
 - Enchantment on drills/mininglaser effects speed & energy cost.
 - Cost info for tools is missing.
 
-[[Recycler & Compacting Recylcer | Recycler]]: 
-- Missing The Special Recipe Info
-
 [[Canning Machine]]:
 - The new Two modes where it refills refillable items (like Condensators or Reflectors)
 
