@@ -6,12 +6,6 @@ This list just mentions changes that needs to be done and which things are missi
 [[Adv Machines]]:
 - Missing Power info (Storage, Usage)
 
-[[Frequency Transmitter]]:
-- Missing Air Right Click removes the current stored position
-
-[[Insulation Cutter]]:
-- Durability info of 512 is missing.
-
 [[Dynamite Remote]]:
 - Remote Only detonates loaded & Same dimension Dynamite Sticks. And it doesnt delete them all after a call.
 It stores the ones which didnt detonate.
