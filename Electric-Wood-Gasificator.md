@@ -2,4 +2,11 @@ The "Electric Wood Gasificator", a Low-Voltage Machine introduced by IndustrialC
 
 The Electric Wood Gasificator, unlike its NV counterpart, takes 130 ticks to process and uses 1 EU/t (130 EU per Process). The Electric Wood Gasificator can also have the Wood Gas it generates extracted from it, due to its internal storage.
 
+### Power Data<br/>
+Tier: [[LV|LV Machines]]<br/>
+Max Input: 32 EU/t<br/>
+Energy Storage: 500 EU<br/>
+Energy Consumption: 1 EU/t<br/>
+Work Time: 130 Ticks/operation<br/>
+
 <a href="http://imgur.com/YP4Fbyu"><img src="http://i.imgur.com/YP4Fbyu.png" title="source: imgur.com" /></a>
