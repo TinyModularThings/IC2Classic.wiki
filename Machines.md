@@ -13,10 +13,10 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - [[Macerator]]
 - [[Magnetizer]]
 - [[Miner]]
-- Pump
+- [[Pump]]
 - [[Recycler]]
 - Sound Beacon
-- Electric Wood Gasser
+- [[Electric Wood Gasser]]
 - Rare Earth Extractor
 - Crop Library
 
