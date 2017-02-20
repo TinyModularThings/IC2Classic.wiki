@@ -23,3 +23,5 @@ _Known_ Compatible Metallic Boots:
 * Water Walking Boots (Random Things)
 * Obsidian Water Walking Boots (Random Things)
 * Lava Waders (Random Things)
+
+<a href="http://imgur.com/qv0CZZN"><img src="http://i.imgur.com/qv0CZZN.png" title="source: imgur.com" /></a>
