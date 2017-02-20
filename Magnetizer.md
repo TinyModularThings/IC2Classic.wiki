@@ -4,6 +4,8 @@ The Magnetizer, a block offered by IndustrialCraft 2 Classic (IC2C), has the abi
 
 The Magnetizer can be rightclicked with an [Overclocker Upgrade](Machine Upgrades#overclocker-upgrade). It allows the Magnetizer to accept any amount of fences, upgrades its energy storage and upgrades its tier to 2 but increases the energy consumption x10.
 
+###Power Data
+
 Tier: [[LV|LV Machines]] / [[MV|MV Machines]]<br/>
 Max Input: 32 EU/t / 128 EU/t<br/>
 Energy Storage: 100 EU / 10000 EU<br/>
