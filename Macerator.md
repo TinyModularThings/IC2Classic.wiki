@@ -6,8 +6,7 @@ The Macerator GUI contains 7 slots and 2 indicators. The upper-left and center-r
 
 The Macerator  has a more [[Advanced|Advanced Machines]] MV version, the Rotary Macerator.
 
-### Power Data
-
+### Power Data<br/>
 Tier: [[LV|LV Machines]]<br/>
 Max Input: 32 EU/t<br/>
 Energy Storage: 800 EU<br/>
