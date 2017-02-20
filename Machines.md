@@ -26,8 +26,8 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - Crop Harvester
 - [[Reactor Planner]]
 - Tesla Coil
-- Overclocked Pump
-- Ranged Pump
+- [[Overclocked Pump]]
+- [[Ranged Pump]]
 
 ### [[HV Machines]]
 - Electric Enchanter
