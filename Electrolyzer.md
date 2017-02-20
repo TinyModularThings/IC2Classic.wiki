@@ -19,3 +19,6 @@ Energy Consumption: Cell EU/t / 16<br/>
 | MFE    | 2    | 80%        | 8 EU/t      |
 | MFSU   | 3    | 90%        | 32 EU/t     |
 | PESU   | 6    | 120%       | 2048 EU/t   |
+
+
+<a href="http://imgur.com/GIZRiry"><img src="http://i.imgur.com/GIZRiry.png" title="source: imgur.com" /></a>
