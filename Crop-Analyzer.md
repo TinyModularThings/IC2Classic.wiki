@@ -1,4 +1,4 @@
-The Crop Analyzer is the Block form of the Hend-Held Cropnalyzer.     
+The Crop Analyzer, also known as the "Crop Scanner",  is the Block form of the Hend-Held Cropnalyzer.     
 What this block allows you to do is to automaticly process the scanning of Crops,     
 Instead of constantly open your gui and move items around.     
 
@@ -23,3 +23,5 @@ Tier: [[LV|LV Machines]]<br/>
 Max Input: 32 EU/t<br/>
 Energy Storage: 10000 EU<br/>
 Energy Consumption: 1 EU/t<br/>
+
+<a href="http://imgur.com/boVdXnz"><img src="http://i.imgur.com/boVdXnz.png" title="source: imgur.com" /></a>
