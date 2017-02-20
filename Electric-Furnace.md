@@ -11,3 +11,5 @@ Max Input: 32 EU/t<br/>
 Energy Storage: 390 EU<br/>
 Energy Consumption: 3 EU/t<br/>
 Work Time: 130 Ticks/operation<br/>
+
+<a href="http://imgur.com/QXAM7Oc"><img src="http://i.imgur.com/QXAM7Oc.png" title="source: imgur.com" /></a>
