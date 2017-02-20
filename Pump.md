@@ -3,3 +3,5 @@ Fluids are annoying, but can also be used to generate Energy (ex. Lava in a Geot
 The Pump gathers fluids below it. Being a Low Voltage machine, can accept up to 32 EU/t; receiving 33+ EU/t will cause the machine to explode. The Pump uses 1 EU/t, and takes 200 ticks (200 EU) to pump up one block. When [[Cells]] are supplied to it, will automatically put the pumped fluid in the Cell, and placed filled Cells into containers next to it. Alternatively, will fill Fluid-Accepting blocks (like a Tank) next to it automatically.
 
 When used in conjunction with the [[Miner]], will pump fluids the [[Miner]] encounters. If pumping water and a Compressor is next to it, will create snowballs; the Pump is replacing the Water Cells in the Compressor.
+
+<a href="http://imgur.com/oLMDly6"><img src="http://i.imgur.com/oLMDly6.png" title="source: imgur.com" /></a>
