@@ -7,5 +7,12 @@ When Cells are supplied to it, will automatically put the pumped fluid in the Ce
 *Nerd Info*  
 The Overclocked Pump can stably support up to 4 Solar Turbines, making it an ideal pump for a Solar Turbine farm. 
 
+### Power Data<br/>
+Tier: [[MV|MV Machines]]<br/>
+Max Input: 128 EU/t<br/>
+Energy Storage: 2500 EU<br/>
+Energy Consumption: 8 EU/t<br/>
+Work Time: 25 Ticks/operation<br/>
+
 <a href="http://imgur.com/fjMtlzL"><img src="http://i.imgur.com/fjMtlzL.png" title="source: imgur.com" /></a>
 
