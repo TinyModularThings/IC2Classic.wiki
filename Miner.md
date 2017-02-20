@@ -28,12 +28,12 @@ As stated above, the Mining Drill and Diamond Drill can be enchanted with Effici
 
 The Miner also has a Config Option to increase its Inventory Tier (the Tier of Energy Storage you can insert; for example, a Batbox can't take a Lapotronic Crystal) to also accept HV Storage Capacitors.
 
-###Power Data
-- Tier: LV
-- Max Input: 32 EU/t
-- Energy Storage: 10000 EU
-- Energy Consumption: 1 EU/t + Drill Cost Modifiers + Item Recharge.
-- Work Time: 200 Ticks/operation - Drill Modifiers
-- Max Range: Based Of the Scanner
+###Power Data <br/>
+Tier: [[LV|LV Machines]]<br/>
+Max Input: 32 EU/t<br/>
+Energy Storage: 10000 EU<br/>
+Energy Consumption: 1 EU/t + Drill Cost Modifiers + Item Recharge.<br/>
+Work Time: 200 Ticks/operation - Drill Modifiers<br/>
+Max Range: Based Of the Scanner<br/>
 
 <a href="http://imgur.com/B2erfvu"><img src="http://i.imgur.com/B2erfvu.png" title="source: imgur.com" /></a>
