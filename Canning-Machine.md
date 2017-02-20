@@ -14,3 +14,5 @@ Energy Storage: 631 EU<br/>
 Energy Consumption: 1 EU/t<br/>
 Work Time: 100 Ticks/operation (Food or Fuel); 50 Ticks/operation (Construction Foam)<br/>
 Note: When filling Fuel Cans, each Fuel Cell consumes its own 100 Ticks; and if the target Fuel Can is removed, stored progress and fuel is lost.
+
+<a href="http://imgur.com/cHQoQiR"><img src="http://i.imgur.com/cHQoQiR.png" title="source: imgur.com" /></a>
