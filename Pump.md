@@ -4,4 +4,11 @@ The Pump gathers fluids directly below it. Being a Low Voltage machine, can acce
 
 When used in conjunction with the [[Miner]], will pump fluids the [[Miner]] encounters. If pumping water and a Compressor is next to it, will create snowballs; the Pump is replacing the Water Cells in the Compressor.
 
+### Power Data<br/>
+Tier: [[LV|LV Machines]]<br/>
+Max Input: 32 EU/t<br/>
+Energy Storage: 200 EU<br/>
+Energy Consumption: 1 EU/t<br/>
+Work Time: 200 Ticks/operation<br/>
+
 <a href="http://imgur.com/oLMDly6"><img src="http://i.imgur.com/oLMDly6.png" title="source: imgur.com" /></a>
