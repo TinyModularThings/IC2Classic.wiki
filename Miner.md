@@ -34,5 +34,6 @@ The Miner also has a Config Option to increase its Inventory Tier (the Tier of E
 - Energy Storage: 10000 EU
 - Energy Consumption: 1 EU/t + Drill Cost Modifiers + Item Recharge.
 - Work Time: 200 Ticks/operation - Drill Modifiers
+- Max Range: Based Of the Scanner
 
 <a href="http://imgur.com/B2erfvu"><img src="http://i.imgur.com/B2erfvu.png" title="source: imgur.com" /></a>
