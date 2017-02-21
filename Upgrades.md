@@ -33,6 +33,8 @@ There are 4 Types of Upgrades. Each with their own individual use.
 - [Slot Access Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-access-upgrade)
 - [Slot Side Upgrade] (https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-side-upgrade)
 - [Redstone Deconductor Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#machine-access-upgrade)
+- [Slot Diversity Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#slot-diversity-upgrade)
+- [Stack Diversity Upgrade](https://github.com/TinyModularThings/IC2Classic/wiki/Inventory-Upgrades#stack-diversity-upgrade)
 
 ### [[ChargePad Modules]]
 - [Damage Conversion Module](https://github.com/TinyModularThings/IC2Classic/wiki/ChargePad-Modules#damage-conversion-module)
