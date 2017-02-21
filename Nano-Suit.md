@@ -9,6 +9,8 @@ On top of that The Nano Suit can be enchanted with the [[Electric Enchanter]] to
 
 Basicly a Nice little Upgrade to get a Armor that will never break and with a good protection on the start.  
 
+Pro tip: Getting hit by a lightning bolt while standing on the ground will fully charge the Nano Suit. But be carefull, if hit by one while flying or jumping, you will instantly die
+
 ###Energy Data
 * Max Energy Storage: 100.000 EU
 * Transferlimit: 160 EU/t
