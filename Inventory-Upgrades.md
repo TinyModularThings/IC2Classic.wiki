@@ -76,3 +76,21 @@ It will not turn it literaly into a Glass Block but it gets the redstone behavio
 That basicly allows that the machine gets powered by a redstone signal but the signal will not travel through it.    
 
 - Upgrade Type: Machine Modifier
+
+##Slot Diversity Upgrade
+The Slot Diversity Upgrade is a Upgrade which allowes no longer Items to be placed in 2 Differend Slots.    
+This means you can only insert 1 Slot 1 Item. This counts only for InWorld Interaction like Hoppers or Upgrades.     
+This also can be affected by Slot Access Upgrade since this effects only slots that can be seen from that side.    
+Which allows to make differend combos.     
+If more then 1 Slot of 1 Item/Block is found it blocks the insertion of these items.
+
+- Upgrade Type: Slot Modiifer
+
+
+##Stack Diversity Upgrade
+The Stack Diversity Upgrade is a Upgrade Extension to the Slot Diversity Upgrade.     
+That means it requires that Upgrade to work.
+What it does it changes the 1 Item per slot and not more to 1 Stack per Item in the seen Inventory Slots.     
+Which means you can have 2 Slots filled with the same item but it will not block the insertion until you have more then 1 Full Stack in the Inventory.
+
+- Upgrade Type: Slot Modiifer
