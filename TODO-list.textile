@@ -88,8 +88,6 @@ scrapBox
 
 //Misc
 filledTinCan
-fuelCan
-fullFuelCan
 barrel
 
 //Electric Tools
