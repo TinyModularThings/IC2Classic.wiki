@@ -7,4 +7,4 @@ To use the Treetap, you need to right-click a full resin spot on the rubber tree
 The Treetap is also used with the Booze Barrel, to create a "tap" for the Barrel.
 
 Durability: 16 uses  
-Chance of destroying the tapping spot: Unknown
+Chance of destroying the tapping spot: 20%
