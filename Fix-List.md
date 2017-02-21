@@ -16,10 +16,6 @@ It stores the ones which didnt detonate.
 [[Cells]]:
 - Some Special Cells like the Air cell (which provides air with a Scuba Helmet) is missing in there.
 
-[[Treetap]]:
-- Durability info is missing (16),
-- When multi click on resin spots with Tree tap it drains them completly and also prevents them from refilling.
-
 [[Wrench]]:
 - Wrench interaction information is completly wrong.
 - Normal Click will try to rotate it towards the side you click it on.
