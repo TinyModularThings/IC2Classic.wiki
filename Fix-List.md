@@ -13,9 +13,6 @@ It stores the ones which didnt detonate.
 [[Thermometer]]:
 - Missing info of Durability (200)
 
-[[Cells]]:
-- Some Special Cells like the Air cell (which provides air with a Scuba Helmet) is missing in there.
-
 [[Wrench]]:
 - Wrench interaction information is completly wrong.
 - Normal Click will try to rotate it towards the side you click it on.
