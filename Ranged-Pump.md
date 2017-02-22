@@ -1,3 +1,5 @@
-The Ranged Pump, a version of the IndustrialCraft 2 Classic (IC2C) [[Pump]], acts as a BuildCraft Pump.
+The Ranged Pump, a version of the IndustrialCraft 2 Classic (IC2C) [[Pump]], works similarly to the [BuildCraft Pump](https://ftbwiki.org/Pump_(BuildCraft)).
 
-TO BE FINISHED. HI SPEIGER. DO NOT KILL ME. THANKS. NINJA.
+Contrasting IC2C's other Pumps, the Ranged Pump draws from a "pool" of liquid, instead of the liquid directly beneath it. 
+
+*to be finished*
