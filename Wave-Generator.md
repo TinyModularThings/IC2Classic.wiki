@@ -3,7 +3,7 @@ It checks up to 200 Blocks in 1 direction for water and the more water there is 
 Raining doubles the production based on how strong the rain is.  
 Thunderstorms can 17x the power production in best cases.  
 
- - Power Output: 0-200 EU/t
+ - Production: 0-200 EU/t
  - Average Production at best length without weather: 50 EU/t
  - Internal Energy Buffer: 8000 EU
  - Refresh Rate: 256 Ticks
