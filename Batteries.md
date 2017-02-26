@@ -69,7 +69,7 @@ Small, fast and cute.
 6 Quantum Accumulators together in a parallel configuration.
 
  - Storage: 5,400,000 EU
- - Transfer Rate: 1,000 EU/t
+ - Transfer Rate: 6,000 EU/t
  - Tier: LV
 
 # Energy Packs and Belts
