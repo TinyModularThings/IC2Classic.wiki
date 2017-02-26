@@ -6,10 +6,6 @@ This list just mentions changes that needs to be done and which things are missi
 [[Adv Machines]]:
 - Missing Power info (Storage, Usage)
 
-[[Dynamite Remote]]:
-- Remote Only detonates loaded & Same dimension Dynamite Sticks. And it doesnt delete them all after a call.
-It stores the ones which didnt detonate.
-
 [[Thermometer]]:
 - Missing info of Durability (200)
 
