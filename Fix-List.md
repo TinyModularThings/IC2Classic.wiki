@@ -6,9 +6,6 @@ This list just mentions changes that needs to be done and which things are missi
 [[Adv Machines]]:
 - Missing Power info (Storage, Usage)
 
-[[Thermometer]]:
-- Missing info of Durability (200)
-
 [[Wrench]]:
 - Wrench interaction information is completly wrong.
 - Normal Click will try to rotate it towards the side you click it on.
