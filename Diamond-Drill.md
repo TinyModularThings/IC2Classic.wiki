@@ -4,3 +4,5 @@ The Diamond Drill isn't much different from the [[Mining Drill]]; apart from the
 
 The Diamond Drill can also be Enchanted to increase its speed, among other things; check out the [[Enchantment Info | Enchantment-Info]] page for more information.
 
+The Diamond Drill also has a new "Dirt Mode", which digs up soil slower; this is very useful for precise ground digging. It can be activated using the [[Mode Switch Key | Keybindings]], and draws no extra energy then its base usage per operation.
+
