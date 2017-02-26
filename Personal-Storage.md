@@ -18,7 +18,7 @@ The Personal Safe is an item storage that has same amount of slots as the double
 
 ### Personal Tank
 
-The Personal Tank is a fluid storage that can store up to 128 buckets of any fluid. The slot on top left is an input slot, the slot below it collects leftover cells or buckets, the slot on top right is an empty cell/bucket input slot and the slot below it collects full cells/buckets. The gauge in the middle is the tank. Like most tanks, it can only store one fluid type at the time. It cannot be wrenched if it has anything in it.
+The Personal Tank is a fluid storage that can store up to 128 buckets of any fluid. The slot on top left is an input slot, the slot below it collects leftover cells or buckets, the slot on top right is an empty cell/bucket input slot and the slot below it collects full cells/buckets. The gauge in the middle is the tank. Like most tanks, it can only store one fluid type at the time. It cannot be wrenched if it has any cells in it, but it can be wrenched with fluid inside and it stores the fluid.
 
  - Storage: 128 B
 
