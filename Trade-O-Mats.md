@@ -14,4 +14,9 @@ It's also possible to setup trade cap per player or delay between trades. If bot
 The basic Trade-O-Mat, in buying mode, has 4 arrow buttons, which are the same as in selling mode, the Trade button, which performs the trade if possible, the ShowHover Items button, which switches view of items to be traded for and the Trade Info and Trade Requirements buttons which show trade data. It also has Stock side window, which shows how many times the current trade can be finished, and the Trade Count side window which allows buying or selling multiple times at once.  
 To trade, dump all items to sell on the left side, choose the amount to sell in the Trade Count, put cells or batteries on the right if it's a Fluid- or Energy-O-Mat, press Trade button and pick the spoils.
 
+### Global and Local Market
+
 The buying mode can be forced in your own Trade-O-Mats by right-clicking them while holding side inventory key (C by default).
+
+You can use items through Local or Global Markets instead of coins. Their use has to be allowed in the trade and they have to be configured first. The Local Market works in a 11x11x11 area while the Global Market works as long as it exists.   
+To trade using the Market, simply put the item that has a market price big enough into the trade input slots. If the item's configured price is bigger than the trade coin value, leftover coins are placed in the Trade-O-Mat's output slots. Both Markets are Creative Mode features, thus, they create coins from thin air. Do note that they cannot make coins from thick air or underwater.
