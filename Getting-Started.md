@@ -26,3 +26,6 @@ Finally, it's time to upgrade the Machinery. [[Stone Macerators | Stone Macerato
 
 **Industrial Adventure**  
 And now, your adventure into IndustrialCraft 2 Classic is your own. You have Energy, a few Machines, Rubber, Ingots, and more. The possibilities are endless; open a Nuclear Facility, set-up giant Solar Arrays, create huge UU-Matter Factories, compress your food into canned food; you can even create Electric Tools like the Drills and Chainsaw, Electric Wrench and Treetap, the Mowing Tool, and create fantastic armor like Nano Suit and Quantum Suit. Harness your Energy to fly above mountains with Jetpacks: this will, truly, be the largest, most expansive sandbox that you will _ever_ step in. 
+
+**Extra Notes**  
+W.I.P
