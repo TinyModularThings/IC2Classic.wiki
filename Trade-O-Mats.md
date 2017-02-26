@@ -1,4 +1,4 @@
-The Trade-O-Mats allow to trade items, fluids or energy between players.  
+The **Trade-O-Mats** allow to trade items, fluids or energy between players.  
 There are three Trade-O-Mats in IC2C - Trade-O-Mat, which sells items, Fluid-O-Mat, which sells fluids, and Energy-O-Mat, which sells energy. The Trade-O-Mats can pull from any Personal Storage that belongs to you.
 
 ## Selling
@@ -11,4 +11,7 @@ It's also possible to setup trade cap per player or delay between trades. If bot
 
 ## Buying
 
-The basic Trade-O-Mat, in buying mode, has *[[!#&^%$&!%#&^*@%$&@$NOCARRIER]]*
+The basic Trade-O-Mat, in buying mode, has 4 arrow buttons, which are the same as in selling mode, the Trade button, which performs the trade if possible, the ShowHover Items button, which switches view of items to be traded for and the Trade Info and Trade Requirements buttons which show trade data. It also has Stock side window, which shows how many times the current trade can be finished, and the Trade Count side window which allows buying or selling multiple times at once.  
+To trade, dump all items to sell on the left side, choose the amount to sell in the Trade Count, put cells or batteries on the right if it's a Fluid- or Energy-O-Mat, press Trade button and pick the spoils.
+
+The buying mode can be forced in your own Trade-O-Mats by right-clicking them while holding side inventory key (C by default).
