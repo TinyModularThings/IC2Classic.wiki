@@ -32,3 +32,6 @@ This list just mentions changes that needs to be done and which things are missi
 
 [[Construction Foam (CF)]]:
 - Needs complete rewrite...
+
+[[Debug Item (Admin)]]:  
+- Needs more information
