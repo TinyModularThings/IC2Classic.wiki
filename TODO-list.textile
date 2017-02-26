@@ -29,10 +29,7 @@ boiler
 
 //Machines
 machine (?)
-recycler
-pump
 cropmatron (Being worked on)
-soundBeacon
 rareEarthExtractor
 cropLibary
 
@@ -42,8 +39,6 @@ chargedElectrolyzer
 oreScannerBlock
 teslaCoil
 cropHarvester
-overclockedPump
-rangedPump
 
 //HVMachines
 terraformer
@@ -91,23 +86,17 @@ filledTinCan
 barrel
 
 //Electric Tools
-electricDrill (Being Worked On)
-diamondDrill (Being Worked On)
-electricHoe (Being Worked On)
-chainSaw (Being Worked On)
-electricTreeTap (Being Worked On)
-precisionWrench (Being Worked On)
-obscurator (Being Worked On)
-nanoSaber (Being Worked On)
-miningLaser (Being Worked On)
-mowingTool (Being Worked On)
+precisionWrench
+obscurator
+nanoSaber
+miningLaser 
 
 //Tools
-cfSprayer (Being Worked On)  
-euReader (Being Worked On)  
-debugItem (Being Worked On)  
-electricCfSprayer (Being Worked On)  
-machineTool (Being Worked On)  
+cfSprayer 
+euReader
+debugItem
+electricCfSprayer 
+machineTool
 
 //Utility Armor
 cfPack (Being Worked On)  
