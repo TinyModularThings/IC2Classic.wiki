@@ -6,6 +6,10 @@ This list just mentions changes that needs to be done and which things are missi
 [[Adv Machines]]:
 - Missing Power info (Storage, Usage)
 
+[[Electric Tools]]
+- I think they miss the information that they are unbreakable. (debaitable)
+- Dia Drill has a dirt mode which can be enabled by Modeswitch rightclick and it will dig ground blocks 50% slower.
+
 [[Wrench]]:
 - Wrench interaction information is completly wrong.
 - Normal Click will try to rotate it towards the side you click it on.
