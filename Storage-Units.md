@@ -1,7 +1,5 @@
 The **Storage Units** are block-based EU storage. They generally output all the EU their tier allows.
 
-The side with a dot is the output.
-
 ## Storage Units
 
 ### BatBox
