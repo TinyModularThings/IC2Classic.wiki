@@ -3,3 +3,5 @@ The Dynamite-O-Mote (Dynamite Remote) can be used to explode Dynamite Sticks tha
 Several remotes can be used to activate separate Explosives at varying times; You can place some explosives on one wall, more on the other, and link them to two separate remotes. When only one remote is detonated, it won't detonate all of the explosives, because the other explosives were linked with a different remote.
 
 The Remote has two Crafting Recipes; one requires a [[Frequency Transmitter]], while the other doesn't; each recipes have their benefits, dependent on the resources you have obtained.
+
+**Note**: The Dynamite Remote will only detonate in LOADED CHUNKS in the SAME DIMENSION where the Remote is used. If some dynamite isn't loaded, will not remove them from its cache; it will remain stored, and when loaded, can be detonated without re-linking.
