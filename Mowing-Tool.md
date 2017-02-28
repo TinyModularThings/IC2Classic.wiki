@@ -1,4 +1,4 @@
-Everybody loves Sickles or Scythes, but unfortunately, aren't in IndustrialCraft 2 Classic (IC2C). Instead, we have the Mowing Tool!
+Everybody loves Sickles or Scythes, but unfortunately, aren't in IndustrialCraft 2 Classic (IC2C). Instead, we have the Mowing Tool, an Electric Tool that doesn't break, but instead uses Energy!
 
 The Mowing Tool, an Electric Utility crafted from a Turbine Blade, Electronic Circuit, RE-Battery, and 4 [[Refined Iron Ingots | Ingots & Blocks]], is a Low-Voltage tool. As such, the Mowing Tool can be charged in a [[Batbox | Storage Units]] and higher, and will also be charged from an equipped utility, such as a Batpack, Industrial Belt, etc.
 
