@@ -2,6 +2,7 @@ This list just mentions changes that needs to be done and which things are missi
 
 [[Canning Machine]]:
 - The new Two modes where it refills refillable items (like Condensators or Reflectors)
+- To Above: I (Ninja) have begun adding a list of the refillable items, but need more information from Speiger (I will receive). I am aware of no "modes", except that new things were added. I will contact Speiger about this, and hopefully get this removed from the Fix List!
 
 [[Adv Machines]]:
 - Missing Power info (Storage, Usage)
