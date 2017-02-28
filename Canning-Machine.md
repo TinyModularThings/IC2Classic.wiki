@@ -5,9 +5,11 @@ When filling Tin Cans, the number of Cans filled is dependent upon the value of 
 The Canning Machine GUI contains only 4 slots. The upper-middle slot is the item to be canned. The lower middle slot is the can to be filled. The right side is the output, and the left side is a Battery slot. The Canning Machine cannot take standard machine upgrades.
 
 A recent addition to the Canning Machine allows it to refill fillable items, not dislike the RSH and LZH Condensators. Using their proper filling material, below is a list of refillable items:  
-* RSH Condensators
-* LZH Condensators
-* Speiger Needs To Tell Me More Information. Sorry.
+* RSH Condensators  
+* LZH Condensators  
+* Neutron Reflector  
+* Thick Neutron Reflector  
+* Iridium Neutron Reflector  
 
 The Canning Machine has a (much) more [[Advanced|Advanced Machines]] MV version, the Vacuum Canner.
 
