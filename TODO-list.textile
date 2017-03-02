@@ -30,8 +30,6 @@ boiler
 //Machines
 machine (?)
 cropmatron (Being worked on)
-rareEarthExtractor
-cropLibary
 
 //AdvMachines
 advMachine
@@ -99,22 +97,22 @@ electricCfSprayer
 machineTool
 
 //Utility Armor
-cfPack (Being Worked On)  
-jetpack (Being Worked On)  
+cfPack   
+jetpack   
 
-quantumBoots (Being Worked On)  
-quantumLeggings (Being Worked On)  
-quantumChest (Being Worked On)  
-quantumHelmet (Being Worked On)  
-quantumJetplate (Being Worked On)  
-quantumNuclearJetplate (Being Worked On)  
+quantumBoots  
+quantumLeggings  
+quantumChest  
+quantumHelmet  
+quantumJetplate  
+quantumNuclearJetplate   
 
-staticBoots (Being Worked On)  
-nightVisionGoggles (Being Worked On)  
-electricJetpack (Being Worked On)  
-nuclearJetpack (Being Worked On)  
-compactedElectricJetpack (Being Worked On)  
-compactedNuclearJetpack (Being Worked On)  
+staticBoots   
+nightVisionGoggles   
+electricJetpack  
+nuclearJetpack  
+compactedElectricJetpack   
+compactedNuclearJetpack     
 
 
 //TFPB
