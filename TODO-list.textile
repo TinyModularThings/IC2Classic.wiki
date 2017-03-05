@@ -19,14 +19,6 @@ stickyDynamite
 luminator
 luminatorMultipart
 
-//Generator
-basicTurbine
-liquidFuelGenerator
-slagGenerator
-waveGenerator
-oceanGenerator
-boiler
-
 //Machines
 machine (?)
 cropmatron (Being worked on)
