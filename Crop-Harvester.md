@@ -15,7 +15,7 @@ The Crop Harvester has delays for certain things; the easiest way to interpret t
 
 The Crop Harvester also has Circumstance-Dependent variables.
 * Speed Delay can be changed, but is defaulted at 20 ticks (1 Second)
-* Overclockers will decrease Speed Delay by different amounts based on how many are implemented
+* Overclockers will decrease Speed Delay by different amounts based on how many are implemented  
 |Overclocker Upgrades|Speed Delay|
 |--------------------|-----------|
 |0|20 ticks (1 Second)|
