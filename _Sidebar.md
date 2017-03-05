@@ -27,7 +27,7 @@
  - [Batbox](https://github.com/TinyModularThings/IC2Classic/wiki/Storage-Units#batbox) 
  - [MFE](https://github.com/TinyModularThings/IC2Classic/wiki/Storage-Units#multi-functional-electric-storagemfe)
  - [MFSU](https://github.com/TinyModularThings/IC2Classic/wiki/Storage-Units#multi-functional-storage-unit-mfsu)
- - [PESU](https://github.com/TinyModularThings/IC2Classic/wiki/Storage-Units#plasma-energy-storage-unit)
+ - [PESU](https://github.com/TinyModularThings/IC2Classic/wiki/Storage-Units#plasma-energy-storage-unit)  
 [[Transformers]]     
 [[Cables]]      
 [[Charge Pads]]
