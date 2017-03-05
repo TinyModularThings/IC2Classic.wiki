@@ -60,7 +60,7 @@
 [[Charged Electrolyzer]]  
 [[Reactor Planner]]  
 [[Crop Harvester]]  
-[[Ore Scanner]]  
+[[Ore Probe]]  
 [[Tesla Coil]]  
 [[Overclocked Pump]]  
 [[Ranged Pump]]  
