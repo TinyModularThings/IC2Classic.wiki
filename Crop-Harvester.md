@@ -13,7 +13,7 @@ The Crop Harvester has delays for certain things; the easiest way to interpret t
 * If the Harvester has more then 100 EU stored and its output is not jammed, the Harvester will add a Speed Delay onto its counter for a random time between 0-20 ticks (0-1 Seconds)
 * When the Harvester is harvesting a Crop, will add a Speed Delay onto its counter for a random time between 0-20 ticks (0-1 Seconds)
 
-The Crop Harvester also has Circumstance-Dependent variables.
+The Crop Harvester can accept varying upgrades, and has specific Circumstance-Dependent variables.
 * Speed Delay can be changed, but is defaulted at 20 ticks (1 Second)
 * Overclockers will decrease Speed Delay by different amounts based on how many are implemented  
 
@@ -24,3 +24,14 @@ The Crop Harvester also has Circumstance-Dependent variables.
 |2|5 ticks (.25 Second)|
 |3|2 ticks (.1 Second)|
 |4+|0 ticks (0 Seconds)|
+
+* Field Expansion Modules can be inserted in to increase the Harvester's can range; by default is 3x3x3, but can be increased to a maximum of 11x11x11; 1 Block Range to 5 Block Range.
+
+|Field Expansion Module Types|Range Increase|
+|----------------------------|--------------|
+|Basic Field Expansion Module|1 Block|
+|(Normal) Field Expansion Module|2 Blocks|
+|Advanced Field Expansion Module|3 Blocks|
+
+The Energy Usage for adding the Field Expansion Module upgrades is not increased, but because more crops are being checked, will slightly slow down the machine and draw more energy.
+
