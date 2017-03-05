@@ -1,3 +1,5 @@
+Invalid Data! (Needs Rewrite)
+
 [[Electrolyzers | Electrolyzer]] added by IndustrialCraft 2 Classic (IC2C), are slow. The Charged Electrolyzer can make that process go faster!
 
 Crafted from 7 Low-Voltage Transformers, an [[Electrolyzer]], and an Advanced Machine Casing, the Charged Electrolyzer is a Medium-Voltage Machine, and can accept up to 128 EU/t. When 129 EU/t is received, the machine will explode. No Upgrades can be inserted into the Charged Electrolyzer.
