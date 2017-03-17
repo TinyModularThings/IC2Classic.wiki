@@ -1,5 +1,3 @@
-# Storage Units
-
 |                 Name                   | Tier | Capacity, eU  | Voltage, eU
 | -------------------------------------- | ---- | ------------: | --------------:
 | Batbox                                 |  LV  |        40,000 |      32
