@@ -1,44 +1,15 @@
-The **Transformers** are Machines that turn one packet of higher voltage into 4 packets of lower voltage. They can also turn 4 packets of lower voltage into one packet of higher voltage if powered by redstone. The sides with one dot are lower voltage and the side with multiple dots is higher voltage.
+Transformer, essentially, takes one packet of higher voltage and sends a few packets of smaller one.  
+Redstone signal inverts this, allowing to turn lower voltage into higher one.  
 
-### LV-Transformer
+Sides with single circle are for smaller voltage and one with multiple - for higher.
 
-The least buggy one.
-
- - Lower Tier: LV
- - Upper Tier: MV
- - Internal Storage: 256 EU
-
-### MV-Transformer
-
-Totally not just 2 wires in a box.
-
- - Lower Tier: MV
- - Upper Tier: HV
- - Internal Storage: 1,024 EU
-
-### HV-Transformer
-
-A suspected downshifter.
-
- - Lower Tier: HV
- - Upper Tier: EV
- - Internal Storage: 4,096 EU
-
-### EV-Transformer
-
-Part of the longest recipe chain in IC2C.
-
- - Lower Tier: EV
- - Upper Tier: IV
- - Internal Storage: 16,384 EU
-
-### IV-Transformer
-
-Not to be used as a Storage Unit.
-
- - Lower Tier: IV
- - Upper Tier: LuV
- - Internal Storage: 65,536 EU
+|      Name       | Lower voltage | Higher voltage | Internal Storage
+| --------------- | ------------: | -------------: | ---------------:
+| LV-transformer  | 32 eU         | 128 eU         | 256 eU
+| MV-transformer  | 128 eU        | 512 eU         | 1,024 eU
+| HV-transformer  | 512 eU        | 2,048 eU       | 4,048 eU
+| EV-transformer  | 2,048 eU      | 8,096 eU       | 16,384 eU
+| IV-transformer  | 8,096 eU      | 32,768 eU      | 65,536 eU
 
 ### Adjustable-Transformer
 
