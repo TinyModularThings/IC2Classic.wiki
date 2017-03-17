@@ -1,6 +1,6 @@
 ### [[Base Concepts]]
 
-###[[Getting Started]]
+### [[Getting Started]]
 [[Ores]]  
 [[Ingots & Blocks]]  
 [[Rubber]]
