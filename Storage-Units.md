@@ -1,4 +1,4 @@
-|                 Name                   | Tier | Capacity, eU  | Voltage, eU
+|                 Name                   | Tier | Capacity, EU  | Voltage, EU
 | -------------------------------------- | ---- | ------------: | --------------:
 | Batbox                                 |  LV  |        40,000 |      32
 | MFE (Multi-functional energy storage)  |  MV  |       600,000 |     128
