@@ -5,6 +5,7 @@ The Electric Enchanter is a Enchanter made for Electric Tools.
 This is the only way to (besides anvil) enchant electric tools.
 ### Recipe
 It Has the Recipe as Follows :
+
 ![Recipe](http://i.imgur.com/l3KA7OP.png)
 
 It has a Internal Storage of 1 Million EU. And uses to enchant/anvil items 500 EU/t
