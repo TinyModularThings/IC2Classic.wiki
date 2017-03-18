@@ -36,8 +36,13 @@ Unlike the Enchanter mode which can only take Unenchanted items the Anvil mode c
 This mode works almost Equal to the Enchant mode but you don't require lapis and the repair Cost is calculated differently.
 
 The Repair Cost (which is the cost to apply stuff to tools or repair them) is calculated like this:
-The Enchantment count + the stored Repair cost in the tool + the same things just from the items you want to add into your tool/book.
+`(C + R + B) x 10`
+Where :
+- Enchantment count (C)
+- Stored Repair cost in the tool (R) 
+- XP Required from the items you want to add into your tool/book. (B)
 And the result value gets multiplied by 10.
+
 
 The XP Info (XP Needed / XP Stored) tells you how much XP you need (that is not counted in lvls its counted in XP Points.) and how much you have stored.
 The Electric Enchanter can store up to 10000 XP which is about 20-30 lvls worth of XP.
