@@ -1,8 +1,7 @@
 ## NOTE Needs a rewrite for normal People.
 
-Electric Enchanter
-The Electric Enchanter is a Enchanter made for Electric Tools.
-This is the only way to (besides anvil) enchant electric tools.
+The Electric Enchanter is a Enchanter made for Electric Tools.<br/>
+This is the only way to (besides anvil) enchant electric tools.<br/>
 ### Recipe
 It Has the Recipe as Follows :
 
