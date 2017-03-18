@@ -36,7 +36,9 @@ Unlike the Enchanter mode which can only take Unenchanted items the Anvil mode c
 This mode works almost Equal to the Enchant mode but you don't require lapis and the repair Cost is calculated differently.
 
 The Repair Cost (which is the cost to apply stuff to tools or repair them) is calculated like this:
+
 `(C + R + B) x 10`
+
 Where :
 - Enchantment count (C)
 - Stored Repair cost in the tool (R) 
