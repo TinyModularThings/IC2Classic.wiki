@@ -6,7 +6,7 @@ It will take a bit of infrastructure to begin manufacturing these beauties using
 
 Be careful picking them back up though. The ULV Solar Panels are fragile so don't use your Pickaxe. Dismantle them with your wrench! Advanced tiers, however, are more resilient and can be mined with a Pickaxe. You savage.
 
-###Power Data    
+### Power Data    
 All devices operate only when there is a direct line of sight to the sky and during the day cycle.    
 
 * ULV            
