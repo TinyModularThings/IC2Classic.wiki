@@ -11,4 +11,4 @@ Per side, a comparator that is used to check thing can be selected.
 Comparator Mode also allows you to modify the redstone output per option:
 * Invert: Inverts the Redstone Signal; 0 turns into 15, while 11 turns into 4
 * Static: If the value would be larger then 0, it will instantly be 5
-* Byte: SuperCircuitMaker (SCM) Support; allows you to turn the comparator output for it into "byte" lever, which offers a more detailed output.
+* Byte: SuperCircuitMaker (SCM) Support; allows you to turn the comparator output for it into "byte" level, which offers a more detailed output.
