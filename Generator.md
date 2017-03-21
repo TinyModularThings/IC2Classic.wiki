@@ -4,7 +4,7 @@ At 10 EU/t, it can power most of your basic [[Low Voltage|LV Machines]] machines
 
 For extra options, try out other mods' solid fuels. Railcraft's Coal Coke or Forestry's Peat make great alternatives. However, be advised that the Generator will continue burning even if its energy storage is full, so be sure to use (or store) your power so you don't waste it.
 
-### PowerData
+### Power Data
 
 Tier: Low Voltage (32EU)    
 Max Production: 10 EU/t<br/>
