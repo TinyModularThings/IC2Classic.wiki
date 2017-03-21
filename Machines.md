@@ -21,7 +21,7 @@ Machines are divided into three tiers based on the amount of EU/t they consume a
 - [[Pump]]
 - [[Recycler]]
 - [[Sound Beacon]]
-- [[Electric Wood Gasser]]
+- [[Electric Wood Gasificator]]
 - [[Rare Earth Extractor]]
 - [[Crop Library]]
 
