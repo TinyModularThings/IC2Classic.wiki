@@ -1,6 +1,6 @@
 IC2 is a mod about industrialization. That means machinery. Many of the blocks in IC2 are machines.
 
-Machines are divided into three tiers based on the amount of EU/t they consume and, more importantly, can safely accept.
+Machines are divided into currently five tiers based on the amount of EU/t they consume and, more importantly, can safely accept. NV Machines(No-Voltage) do not require electrical energy, but need a supply of furnace fuels like coal or wood.
 
 ### NV Machines
 - [[Stone Macerator]]
