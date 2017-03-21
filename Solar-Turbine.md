@@ -5,7 +5,8 @@ Basicly the Solar Turbine combines Sun Heat + Water into steam which will be the
 Turns the Solar Turbine in a more effective Power Generator without Exponentially increasing the cost.    
 
 
-###PowerData
+### Power Data
+
 Tier: Low Voltage (32EU) <br/>
 Max Power Production: 10 EU/t <br/>
 Effective EU over a day Night Cycle: 7.5 EU/t <br/>
