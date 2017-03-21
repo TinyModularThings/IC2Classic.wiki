@@ -6,7 +6,7 @@ There are tiered variants, ranging from this Ultra-Low Voltage to High Voltage. 
 
 **1.7.10 Note:** Tin cables are a bad idea for the ULV Windmill. The Windmill in 1.7.10 has an oversized Internal Buffer. If it ever gets full, then all tin cables it is attached to would vaporize on the next energy request.
 
-###Power Data 
+### Power Data 
 * ULV         
 Max Passive Production: 4 EU/t       
 Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
