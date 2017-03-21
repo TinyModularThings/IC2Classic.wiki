@@ -145,6 +145,6 @@
 ### [[Config]]
 [[Keybindings]]
 
-###[[Enchantment Info]]
+### [[Enchantment Info]]
 
 ### [[Interactions with Other Mods]]
