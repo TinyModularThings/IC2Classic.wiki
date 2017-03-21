@@ -1,12 +1,12 @@
-Composite Armor is a Mix out of 3 Types of Components.<br/>
-* Leather Armor which protects you against blasts better. Because of its Flexability.
-* Iron Armor for the General Metal Armor Protection.
-* Reinfroced Alloy Which improves the Armor Strenght and Durability
+Composite Armor combines aspects of three different materials.<br/>
+* Leather Armor, which protects you better against blasts, because of its flexibility.
+* Iron Armor, for the general metal armor protection.
+* Reinforced Alloy, which improves the armor strength and durability
 
-Which creates you the best early game Vanilla Like Armor you can get that is breakable.<br/>
-It has a better Damage absorbtion then Diamond Armor (96% Absorbtion vs 80%),<br/>
-and it has almost double the amount of the Durability of Diamond Armor.<br/>
+This mix of aspects creates the best non electric early game armor you can get in IC2C.<br/>
+It has a better damage absorption then Diamond Armor (96% absorption vs 80%)<br/>
+and it has almost double the amount of the durability of Diamond Armor.<br/>
 
-So its a good improvement on Armors if you havent got to EU yet which allows you to have a nice protection.<br/>
+So its a good improvement on Armors if you haven't got to EU yet which allows you to have a nice protection.<br/>
 
-On top of it you can enchant it so that it absorbs 100% of the damage. But again this is not a armor that is made for infinity.
+On top of that you can enchant it so that it absorbs 100% of the damage. But like every non electrical armor, it doesn't last forever.
