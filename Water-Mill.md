@@ -6,7 +6,7 @@ If you want your Water Mills to work harder, you can pipe water in or use bucket
 
 If you're looking for more power, check your JEI (Just Enough Items) interface for directions on manufacture. Each tier gets exponentially expensive and needs more water, but you get what you pay for... all for **FREE POWER**!
 
-###Power Data
+### Power Data
 * ULV            
 Active Production: 1 EU/t <br/>
 Max Passive Production: 0.25 EU/t <br/>
