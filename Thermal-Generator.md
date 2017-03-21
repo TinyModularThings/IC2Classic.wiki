@@ -3,7 +3,8 @@ which includes more lava out of lava,
 More energy production per tick and also passive / free Energy from the environment.    
 
 
-###PowerData
+### Power Data
+
 Active Production: 25 EU/t <br/>
 1 Bucket Lava: 1250 mB of Fuel <br/>
 1250mB Fuel: 31250 EU <br/>
