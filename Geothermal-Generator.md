@@ -2,7 +2,7 @@ The Geothermal Generator is a one cubic meter machine that generates a decent am
 
 There are several versatile options available to you when operating your generator. It works butted up against a machine or an energy storage device, or attached to a copper cable or better. You can manually place filled lava buckets or cells in it, or you can pipe lava in. Efficiency in this machine is improved in this model; when power has nowhere to flow, it stops burning fuel unlike the basic Generator. However you wish to upgrade your energy infrastructure, the Geothermal Generator has your needs covered.
 
-###Power Data   
+### Power Data   
 Max Production: 20 EU/t (LV)    
 1,000mB (Lava): 20,000 EU    
 Energy Storage: 20 EU    
