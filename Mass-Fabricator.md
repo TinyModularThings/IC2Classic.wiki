@@ -21,5 +21,5 @@ Simple said, amplifier makes the Mass Fabricator run six times as fast as withou
 ### Power Data<br/>
 
 Tier: [[HV|HV Machines]]<br/>
-Max Input: 1.000.000 EU/t<br/>
+Max Input: 512 EU/p<br/>
 EU per Operation: 1.000.000 EU<br/>
