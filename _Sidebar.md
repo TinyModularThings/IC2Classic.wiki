@@ -140,7 +140,8 @@
 [[Crafting Components]]     
 [[Construction Foam (CF)]]     
 [[Boats]]     
-[[Coins]]     
+[[Coins]]
+[[UU-Matter]]     
 
 ### [[Config]]
 [[Keybindings]]
