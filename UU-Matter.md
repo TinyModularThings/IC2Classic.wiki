@@ -8,6 +8,6 @@ The recipes are hidden in JEI, so you need to experiment a bit.</br>
 
 Be aware, UU-Matter is the only way to get **Iridium Ore**, which is a crafting component for the most advanced items and blocks.
 
-![](http://imgur.com/k7IAkNE)
+![](http://i.imgur.com/k7IAkNE.png)
 
 The hiding of UU-Matter recipes can be disabled in the [[Config]] using "EnableSecretRecipeHiding=false" but this isn't recommended.
