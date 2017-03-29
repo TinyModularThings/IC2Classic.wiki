@@ -7,7 +7,6 @@
 | Battery station                        | var. |      variable |    var.
 | _Creative Storage_                     | var. |      variable |    var.
 
-+ Batbox is flammable.  
 + Battery Station is special storage that works as container for battery-items.  
   It has 3 operation modes:
   - normal;
