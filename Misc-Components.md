@@ -9,7 +9,7 @@ Fuel Cells are the best additive to the canned fuel. However, they have to be cr
 
 ### Heating Cells
 
-Heating Cells generate heat when placed in the reactor. They give their full heat value to every component around them. What's different about them is that they can be stacked, and every extra cell in slot will add their heat to the output. They cannot be used in steam reactors, for obvious reasons.
+Heating Cells generate heat when placed in the reactor. They give their full heat value to the Reactor. What's different about them is that they can be stacked, and every extra cell in slot will add their heat to the output. They cannot be used in steam reactors, for obvious reasons.
 
  - Heat per Cell: 2
  - Max Stack: 64
