@@ -1,4 +1,4 @@
-The Debug Item from IndustrialCraft 2 Classic (IC2C) is meant for Admins; this page will not be helpful nor useful in the slightest of ways to None Modders
+The Debug Item from IndustrialCraft 2 Classic (IC2C) is meant for Admins; this page will not be helpful nor useful in the slightest of ways to Non-Modders
 
 The Debug-Item is a creative only item which has 2 modes.
 
