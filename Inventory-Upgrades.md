@@ -77,7 +77,7 @@ That basicly allows that the machine gets powered by a redstone signal but the s
 
 - Upgrade Type: Machine Modifier
 
-##Slot Diversity Upgrade
+## Slot Diversity Upgrade
 The Slot Diversity Upgrade is a Upgrade which allowes no longer Items to be placed in 2 Differend Slots.    
 This means you can only insert 1 Slot 1 Item. This counts only for InWorld Interaction like Hoppers or Upgrades.     
 This also can be affected by Slot Access Upgrade since this effects only slots that can be seen from that side.    
@@ -87,7 +87,7 @@ If more then 1 Slot of 1 Item/Block is found it blocks the insertion of these it
 - Upgrade Type: Slot Modiifer
 
 
-##Stack Diversity Upgrade
+## Stack Diversity Upgrade
 The Stack Diversity Upgrade is a Upgrade Extension to the Slot Diversity Upgrade.     
 That means it requires that Upgrade to work.
 What it does it changes the 1 Item per slot and not more to 1 Stack per Item in the seen Inventory Slots.     
