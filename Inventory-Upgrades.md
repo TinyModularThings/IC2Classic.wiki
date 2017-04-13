@@ -70,7 +70,7 @@ Everything else is the same as the Slot Type Upgrade.
 
 - Upgrade Type: Slot Modifier
 
-##Redstone Deconductor Upgrade
+## Redstone Deconductor Upgrade
 The Redstone Deconductor Upgrade is a upgrade that allows you to turn a Machine into a Glass Block.     
 It will not turn it literaly into a Glass Block but it gets the redstone behavior of a Glass Block.     
 That basicly allows that the machine gets powered by a redstone signal but the signal will not travel through it.    
