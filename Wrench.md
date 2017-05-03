@@ -1,13 +1,16 @@
-IndustrialCraft 2 Classic (IC2C) does not allow you to break machines with your pickaxe; a Wrench must be used. The bronze wrench, the first wrench you'll use, is crafted using 6 [[Bronze Ingots | Ingots & Blocks]]. 
+IndustrialCraft 2 Classic (IC2C) doesn't allow you to break machines with yout pickaxe, like other mods; instead, you need to use a wrench! The first wrench you'll be using is created from 6 [[Bronze Ingots | Ingots & Blocks]].
 
-The Wrench is used for many things, including picking machines up, rotating machines, etc.
-* To pick a machine up, right-click on machine front.
-* To pick a machine up, hold shift, and right-click two times.
+The Wrench is used in many ways, most notably picking up and rotating machines.
+* To pick up a machine, right-click on the machine front.
+* To pick up a machine, shift-right-click on the machine back.
 * To rotate the machine front to the side you click on, right-click any side that is not the machine front.
 * To rotate the machine front to the opposite side of the side you click on, shift-right-click any side.
 * To cycle through a machine sides clockwise, alt-right-click.
 * To cycle through a machine sides counter-clockwise, shift-alt-right-click.
+* Rotating a Machine uses 1 Durability.
+* Performing a Special Action on a Machine uses 5 Durability.
+* Picking up a Machine uses 10 Durability.
 
-If the wrench can not rotate a machines sides, the wrench will perform a special action with the machine; if the machine can not perform a special action, will drop the machine. Rotating a machine takes off one durability, performing a special action takes 5, and picking a machine up takes 10. In IC2C, picking up a machine with a wrench still has the posibility to fail, and will return the machine casing of the machine back to you. The percentage for failure is dependent on the machine, not the type of wrench. Alternative wrenches are available, including the [[Electric Wrench]] and [[Precision Wrench]].
+If the wrench can't rotate a machine, the wrench will attempt to perform a special action on the machine, such as taking a blueprint out of a terraformer, removing an anchor from a cable, etc. - if the wrench fails to perform a special action on the machine, will drop the machine instead. The bronze wrench doesn't guarantee you will always pick up your machine, and each machine has a percentage of failure for dropping itself. Better wrenches, such as the [[Electric Wrench]] and [[Precision Wrench]], will lower the percentage a machine can fail.
 
-The Wrench is not only used for this purpose, but also used in Recipes. The MFS Unit Upgrade Kit and [[Electric Wrench]] both require the bronze wrench to craft.
+The wrench is also used for crafting the MFS Unit Upgrade Kit and the [[Electric Wrench]].
