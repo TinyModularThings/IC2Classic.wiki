@@ -1,5 +1,3 @@
-WARNING: This page needs a rewrite. Speiger decided to completley change how Wrenches work after I wrote the page.
-
 IndustrialCraft 2 Classic (IC2C) does not allow you to break machines with your pickaxe; a Wrench must be used. The bronze wrench, the first wrench you'll use, is crafted using 6 [[Bronze Ingots | Ingots & Blocks]]. 
 
 The Wrench is used for many things, including picking machines up, rotating machines, etc.
