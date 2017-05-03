@@ -7,6 +7,6 @@ The Electric Wrench, instead of using durability, uses EU, thus, any durability 
    * Fortune I 90.64%, 
    * Fortune II 91.67%, 
    * Fortune III 94.4201%.
-* The Electric Wrench offers a "lossless mode", which will prevent loss of a machine. Lossless mode requires more energy if the machine would have otherwise been lost; 50% charge must be maintained in the Electric Wrench for Lossless Mode to function. Lossless mode also has a limit of 15 uses. After 15 uses, the Electric Mode on lossless mode will not save a machine from being destroyed.
+* The Electric Wrench offers a "lossless mode", enabled from right-clicking while Mode Switch Key is being held down, which will prevent loss of a machine. Lossless mode requires more energy if the machine would have otherwise been lost; 50% charge must be maintained in the Electric Wrench for Lossless Mode to function. Lossless mode also has a limit of 15 uses. After 15 uses, the Electric Mode on lossless mode will not save a machine from being destroyed.
 
 The Electric Wrench is used in the recipie of the [[Precision Wrench]], [[Machine Tool]], Lapotronic Upgrade Kit, Fission Upgrade Kit, and Crystalizor Upgrade Kit.
