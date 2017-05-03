@@ -26,7 +26,13 @@ Machines are divided into currently five tiers based on the amount of EU/t they 
 - [[Crop Library]]
 
 ### [[MV Machines]]
-- [[Advanced Machines]] (Induction Furnace, Centrifugal Extractor, Compacting Recycler, Singluarity Compressor, Rotary Macerator, Vacuum Canner)
+- [[Rotary Macerator]]
+- [[Induction Furnace]]
+- [[Centrifugal Extractor]]
+- [[Compacting Recycler]]
+- [[Singularity Compressor]]
+- [[Vacuum Canner]]
+- [[Charged Electrolyzer]]
 - [[Ore Probe]]
 - [[Crop Harvester]]
 - [[Reactor Planner]]
