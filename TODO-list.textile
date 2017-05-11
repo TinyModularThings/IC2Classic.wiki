@@ -48,8 +48,6 @@ personalEnergyStorage
 personalEnergyStorageBatBox
 personalEnergyStorageMFE
 personalEnergyStorageMFSU
-localMarket
-globalMarket
 iridiumStone
 
 
