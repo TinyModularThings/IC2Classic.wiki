@@ -50,6 +50,8 @@
 [[Electric Wood Gasificator]]  
 [[Rare Earth Extractor]]  
 [[Crop Library]]  
+[[Machine Buffer]]  
+[[Machine Tank]]  
 **Medium-Voltage Machines**  
 [[Rotary Macerator]]  
 [[Induction Furnace]]  
