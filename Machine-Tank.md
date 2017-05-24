@@ -5,4 +5,4 @@ The Machine Tank, crafted from 8 Glass surrounding a [[Machine Buffer]], the Mac
 Different from the [[Machine Buffer]], the Machine Tank has no inventory: Instead, it has a 64,000mb tank. The Tank is also multi-layered, which means that the tank can store up to 64,000mb of different fluids.
 
 NERD NOTES:
-After 32,000mb is stored in the tank, the Machine Tank will have issues with synchronizing. Although this is an issue, it is rare to have 32,0000mb fluids stored, using an IC2C Machine Tank.
+After 32,000 different fluids are stored in the tank, the Machine Tank will have issues with synchronizing. Although this is an issue, it is virtually impossible to have 32,000 different fluids stored without many other mods, and using an IC2C Machine Tank, which there are many other alternatives to storing fluids available.
