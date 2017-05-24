@@ -12,6 +12,7 @@ Enables the Bucket Recipe which requires Tin instead of Iron.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableCraftingGlowstoneDust**</br>
@@ -19,6 +20,7 @@ Enables the Hidden Recipe to create a Glowstone Dust out of other Resources
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableCraftingGunpowder**</br>
@@ -26,6 +28,7 @@ Enables the Hidden Recipe to create a Gunpowder out of other Resources
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableCraftingITnt**</br>
@@ -34,6 +37,7 @@ which doesn't kill Items.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableCraftingNuke**</br>
@@ -41,6 +45,7 @@ Enables the Recipe for the Nuke which allows to get a Mega Explosion.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableCraftingRail**</br>
@@ -48,6 +53,7 @@ Enables the Optional Recipe for Rails being made out of Bronze.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableCraftingPiston**</br>
@@ -56,21 +62,13 @@ allowing to reduce the Iron consumption a bit.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableSecretRecipeHiding**</br>
 Enables that Secret Recipes will be hidden from you. This includes some Optional Recipes and UUMatter recipes.
 - Valid Inputs: true / false
 - Default Input: true
-
-
-**EnableKeepSameMachineRecipes**</br>
-This Enables that Recipes for Machines can be the same input with different Input Requirement amount    
-without ignoring the newly added Recipes.
-- Requires Game-Restart
-- Valid Inputs: true / false
-- Note: Made for modpack designers
-- Default Input: false
 
 
 **EnableFurnaceRecipeVanillaShare**</br>
@@ -81,6 +79,7 @@ It basically allows you to make Electric Furnaces Special.
 - Valid Inputs: true / false
 - Note: Made for modpack designers
 - Default Input: false
+- Server Synced
 
 
 **RecyclerBlacklist**</br>
@@ -92,6 +91,7 @@ There is a basic format to apply something to the Recycler Blacklist.
 - Requires Game-Restart
 - Note: Made for modpack designers 
 - Default Input: minecraft:glass_pane, minecraft:stick, minecraft:snowball, IC2:scaffold
+- Server Synced
 
 
 **DissableBronzeTools**</br>
@@ -100,6 +100,7 @@ It was a requested feature because of to many types of the same kind.
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: false
+- Server Synced
 
 
 **EnableSteelRecipes**</br>
@@ -109,6 +110,7 @@ This config will auto disable if the OreDictionary doesn't contain a Steel Ingot
 - Requires Game-Restart
 - Valid Inputs: true / false
 - Default Input: false
+- Server Synced
 
 
 ### WorldGen</br>
@@ -212,12 +214,14 @@ This Config changes the Tier of the Miner and the Ranged Pump to be increased by
 It basically allows you to use a Lapotron Crystal in these machines while it wouldn't been possible before     
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableBurningScrap**</br>
 This Config enables that you can burn scrap in any fuel user.    
 - Valid Inputs: true / false
 - Default Input: true
+- Server Synced
 
 
 **EnableHardEnrichedUran**</br>
@@ -226,6 +230,7 @@ To get the different type of Uranium Cells you have to use Reactor Breeding.
 - Valid Inputs: true / false
 - Requires Game-Restart
 - Default Input: false
+- Server Synced
 
 
 **EnableElytraWindEffect**</br>
@@ -280,6 +285,7 @@ If you say 50EU then it produces 50EU if you say 5 it produces 5.
  
 I think i made my point clear.
 All of these require a World Reload/Server Restart.
+And all of these are server Synced
 
 #### Modifiers (Default = 100)</br>
 - EnergyGeneratorLiquid: Modifies the production of the Liquid Fuel generator. Its a overall modifier.
@@ -318,6 +324,31 @@ so you have here the option.
 And again its a % config. You can not set a special case number you set a % of the base value.
 - Valid Inputs: Anything bigger or equal to 0
 - Default Input: 1
+
+
+**RFPerEU**</br>
+This Config defines how much RF you get Per EU in the Flux Generators.
+- Valid Inputs: Anything bigger then 0
+- Default Input: 8
+- Server Synced
+
+
+**EUPerUU**</br>
+This Config modifies how much EU you need per UUMatter.
+It is there to allow balancing of UUMatter. Its a multiplier and the bigger you go the bigger it gets.
+- Valid Inputs: Anything between: 0.01 and 1900 (Anything bigger risks the overgrowth by the number limitation the game has)
+- Default Input: 1
+- Requires World Reload
+- Server Synced
+
+
+**UUNeedsScrap**</br>
+This config decides that you have to use Amplifier of any Sorts in the Massfabricator to produce UU-Matter.
+If it doesnt have Amplifier it will not produce UUMatter at all.
+- Valid Inputs: true/false
+- Default Input: false
+- Requires World Reload
+- Server Synced
 
 
 **CropDifficulty**</br>
@@ -404,13 +435,6 @@ This Config is accessible from Ingame and you can modify sound strengths in ther
 What basically this allows is  to disable IC2s Sound Engine.
 - Valid Inputs: true / false
 - Default Input: true
-
-
-**SoundSourceLimit**</br>
-This Config allows you to Limit how many sounds can be played at once in the IC2 Sound Engine.    
-So that you can limit the spam that you are hearing in some cases.     
--Valid Inputs: Anything bigger then or equal 6. If you set it below it turns of the sound Engine.
-- Default Input: 32
 
 
 **Master Sound Volume**</br>
