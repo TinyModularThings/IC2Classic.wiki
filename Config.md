@@ -1,6 +1,9 @@
 Every mod has a Config. IndustrialCraft Classic is no exception.    
 In this page you will find a detailed explanation for each config entry.
 
+Special Infos about the config:
+Whenever a server synced config is changed the server will send a info over to the client to sync that.
+
 ### Crafting</br>
 This category defines all configs around Recipes of things
 
