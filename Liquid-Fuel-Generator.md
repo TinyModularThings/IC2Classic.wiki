@@ -1,6 +1,8 @@
 The **Liquid Fuel Generator** is a Generator that uses liquid fuels like oil instead of solid fuels.
 The Production and burn time varies by the fuel. The generator accepts any amount of liquid fuel, up to 1 Bucket worth at once.  
 
+You can also click with a fluid container like a WoodGas Cell on to the Liquid Fuel Generator and it will auto fill the tank and empty the Fluid Container
+
  - Internal Energy Buffer: 10000 EU  
  - Known fuels:
 
