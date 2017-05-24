@@ -40,13 +40,15 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to take Items from Personal Safes.     
 A Basic Import Upgrade imports every Time a machine is finishing a Operation or when the machine was 20 Ticks idle.   
 
-- Maximum stack size: 64 (but effects to not stack)
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: 1 Item
 
 ## Import Upgrade
 The Import Upgrade is a more advanced version of the Basic Import Upgrade. It automatically takes in full stacks of items from the selected machine side, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.
 
-- Maximum stack size: 64 (but effects to not stack)
+- Maximum stack size: 64 
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 
@@ -56,14 +58,16 @@ Right Click on a Blocks Side and it will copy the direction the Side is facing. 
 Right Click with the Side Inventory Key Pressed will set you as the owner of the Upgrade allowing you to send Items into Personal Safes.      
 A Basic Export Upgrade Exports every time a Machine is finishing a Operation or when a Machine was 20 Ticks idle.     
 
-- Maximum stack size: 64 (but effects to not stack)
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: 1 Item
 
 ## Export Upgrade
 The Export Upgrade is a more Advanced Version of a Basic Export Upgrade.
 The Export Upgrade is a more advanced version of the Basic Export Upgrade. It attempts to export up to full stacks of produced items, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.
 
-- Maximum stack size: 64, (but effects to not stack)
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 
@@ -86,7 +90,7 @@ The Experience Collector Upgrade collects experience as if player extracted item
 
 - Maximum stack size: 1
 - Experience storage: 250 (~13 Levels)
-- Experience loss: 90%
+- Experience loss: 50%
 
 ## Efficiency Upgrade
 The Efficiency Upgrade reduces the power consumption of machines. Unlike other Upgrades, a single Efficiency Upgrade has minimal effect, so they must be stacked to have meaningful effects.
@@ -142,7 +146,8 @@ The Filtered Import Upgrade is a upgraded version of a Import Upgrade.
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
 
-- Maximum stack size: 64, (but effects to not stack)
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 - Filtered Slots: 9
@@ -152,7 +157,8 @@ The Filtered Basic Export Upgrade is a upgraded version of a Basic Export Upgrad
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
 
-- Maximum stack size: 64 (but effects to not stack)
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: 1 Item
 - Filtered Slots: 9
 
@@ -161,7 +167,8 @@ The Filtered Export Upgrade is a upgraded version of a Export Upgrade.
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
 
-- Maximum stack size: 64, (but effects to not stack)
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 - Filtered Slots: 9
