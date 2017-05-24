@@ -2,6 +2,7 @@ The Thermal Generator is the Upgraded version of the [[Geothermal Generator]],
 which includes more lava out of lava,    
 More energy production per tick and also passive / free Energy from the environment.    
 
+You can also click with a fluid container like a Lava Bucket on to the Thermal Generator and it will auto fill the tank and empty the Fluid Container
 
 ### Power Data
 
