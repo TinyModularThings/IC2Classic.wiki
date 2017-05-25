@@ -44,7 +44,7 @@ Explosive results.
 
 ### Fuel Cell  
 Radioactive, radioactive!  
-Created in a breeder [Reactor](Nuclear Reactor) from Inactive Fuel Cells.
+Created in a breeder [Reactor](Nuclear_Reactor) from Inactive Fuel Cells.
 
  - Additive Value: 70%  
  - Max Fuel Per Can: 2  
