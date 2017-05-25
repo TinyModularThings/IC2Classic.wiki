@@ -7,6 +7,11 @@ Due to Fuel Value being rounded multiple times during the creation, the actual F
 
 # Ingredients
 
+| Fuels         | Fuel Ticks  |
+| ------------  | ----------: |
+| Biofuel Cell  | 868 Ticks   |
+| Biofuel Cell  | 868 Ticks   |
+
 ## Fuels  
 Fuels add flat Fuel Value.
 
