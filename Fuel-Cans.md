@@ -7,49 +7,11 @@ Due to Fuel Value being rounded multiple times during the creation, the actual F
 
 # Ingredients
 
-| Fuels         | Fuel Ticks  |
-| ------------  | ----------: |
-| Biofuel Cell  | 868 Ticks   |
-| Biofuel Cell  | 868 Ticks   |
-
-## Fuels  
-Fuels add flat Fuel Value.
-
-### Biofuel Cell  
-Weaker but much cheaper.
-
- - Fuel Value: 868 FT
-
-### Coalfuel Cell  
-Stronger, but less green.
-
- - Fuel Value: 2548 FT
-
-## Additives  
-Additives multiply the Fuel Value.  
-The maximum fuel per can is the maximum amount of fuels in a can that can be added before the additive becomes stronger.
-
-### Redstone  
-The weakest additive.  
-
- - Additive Value: 20%  
- - Max Fuel Per Can: 5  
-
-### Glowstone Dust  
-Not as glowy as Fuel Cell but works.  
-
- - Additive Value: 30%  
- - Max Fuel Per Can: 4  
-
-### Gunpowder  
-Explosive results.  
-
- - Additive Value: 40%  
- - Max Fuel Per Can: 3  
-
-### Fuel Cell  
-Radioactive, radioactive!  
-Created in a breeder [Reactor](Nuclear-Reactor) from Inactive Fuel Cells.
-
- - Additive Value: 70%  
- - Max Fuel Per Can: 2  
+| Fuels          | Fuel Ticks  | Fuel Multiplier |
+| -------------- | ----------: | --------------: |
+| Biofuel Cell   | 868 Ticks   | None            |
+| Coalfuel Cell  | 2548 Ticks  | None            |
+| Redstone       | None        | +20%            |
+| Glowstone Dust | None        | +30%            |
+| Gunpowder      | None        | +40%            |
+| Fuel Cell      | None        | +70%            |
