@@ -10,18 +10,18 @@ moving power? use the previous item setup but instead put an mfsu (_or any ic2c 
 
 need lava from the nether in the overworld, or water to nether? you can even transport fluids similar to items and power.
 
-**the base eu cost can be calculated by using this formula**
+**the base eu cost can be calculated by using this formula**<br/>
 W = the weight of the thing your teleporting
 
 W(10 + distance in Blocks (_square math_)  ^ 0.7 (_if it is a dimswitch its 0.9_) * 5)
 
-the weight of things:
-Item: 100 (_% based of the stacksize vs max stacksize_) Weight
-Animals, Minecart, Boats: 100 Weight
-Players: 1000 Weight + Every Item in his inventory (_item calculation_),
-Ghast: 2500 Weight
-EnderDragon/Wither: 10000 Weight,
-Monster/Animals/Villagers: 500 Weight + Inventory Weight.
+the weight of things:<br/>
+Item: 100 (_% based of the stacksize vs max stacksize_) Weight<br/>
+Animals, Minecart, Boats: 100 Weight<br/>
+Players: 1000 Weight + Every Item in his inventory (_item calculation_),<br/>
+Ghast: 2500 Weight<br/>
+EnderDragon/Wither: 10000 Weight,<br/>
+Monster/Animals/Villagers: 500 Weight + Inventory Weight.<br/>
 Fluids: 1 Weight per 10 millibuckets of fluid.
 
 
