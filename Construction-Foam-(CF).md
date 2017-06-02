@@ -1,23 +1,20 @@
 - Needs Rewrite. Not enough Information detailed.
 
-###Construction Foam
-Construction Foam (CF as short) is a block that you can either place on the world by hand or using [[CF Sprayer]].    
-Once placed on the world CF will take time to harden up (or you can right click it with sand to harden it instantly).   
-When CF dried up it counts as actual solid block. CF also requires some light to dry, more the light faster it dries.      
+Construction Foam (CF for short) is a block that you can either place in the world by hand or use a [[CF Sprayer]].    
+Once placed in the world CF will take time to harden up (or you can right click it with sand to harden it instantly).   
+When CF dries it counts as a solid block. CF also requires light to dry, the more the light the faster it dries.      
 
-While CF is wet it is passable and easily breakable. After CF hardens up it is color-able with [[Paint Brush]] also it's texture can be changed into other blocks using [[Obsucrutor]]. 
+While CF is wet you can pass though it and easily break it by hand. After CF dries it can be painted with a [[Paint Brush]] also it's texture can be changed into other blocks using the [[Obsucrutor]]. 
 
-CF Sprayers are more efficient and practical at using CF. Two types of Sprayers exist:
+CF Sprayers are more efficient and practical at making CF. CF be can crafted with clay dust, a water container (cell, bucket, or bottle) redstone, and coal dust shapelessly and then placed in the world or can be sprayed on ground (to create a 5x5 diamond pattern), on scaffold, on iron scaffold to make [[reinforced stone]]. There are 2 sprayers. a manual one and an electric one.
 
-###CF Pellet
-Made by processing a CF Block in the compressor.
+CF Sprayer can be crafted with 5 cobblestone and a stick. It can be filled by putting it in the crafting grid with pellets.
 
-###CF Pack
-IT can be refilled with CF pellets to hold more CF, then it can be worn and used by CF Sprayers as a backup.
+Electric Sprayer can be crafted by using a CF sprayer, an electric circuit, and a re battery. It is filled using the canning machine and pellets. It requires EU to maintain. Perks of using this Sprayer is its size can be changed by pressing [Mode Switch Key](#Mode Switch Key).
 
-###CF Sprayer
-When crafted with CF Pellets it can spray a cloud of CF when right clicked on normal block. Also you can spray on Wooden Scaffolds and it will turn all the connected scaffolds into CF and will drop them on the ground. Alternatively it will turn Reinforced Scaffolds into Reinforced Stone.
-Also it can turn wires into solid block facades, thus covering them up.
+CF Pellets are created by putting CF in a compressor. Its more efficient the more blocks you spray at one time.
 
-###Electric CF Sprayer
-You need to use Canning Machine to fill this sprayer up with CF Pellets. It can do everything that a regular sprayer can. It requires EU to maintain. Perks of using this Sprayer is its size can be changed by pressing [Mode Switch Key](#Mode Switch Key).
+
+CF Backpack  can be crafted by using 2 CF sprayers, 1 electronic circuit. 1 tin ingot and 4 (empty) fuel cans. It can be refilled with CF pellets in the canning machine. It can be worn and used by CF Sprayers as a backup.
+
+ 
