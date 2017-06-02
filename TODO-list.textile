@@ -20,19 +20,13 @@ luminator
 luminatorMultipart
 
 //Machines
-machine (?)
 cropmatron (Being worked on)
 
 //AdvMachines
-advMachine
 chargedElectrolyzer
-oreScannerBlock
-teslaCoil
-cropHarvester
 
 //HVMachines
 terraformer
-massfabricator
 teleporter
 electricEnchanter
 plasmafier
@@ -82,7 +76,6 @@ miningLaser
 //Tools
 cfSprayer 
 euReader
-debugItem
 electricCfSprayer 
 machineTool
 
@@ -121,6 +114,3 @@ tfbpBiomeIrrigation
 tfbpBiomeMushroom
 tfbpBiomeUndergrowth
 tfbpBiomeChilling
-
-noUse Block
-noUse Item
