@@ -6,7 +6,7 @@ Crafted from 7 [[Electrolyzed Water Cells | Cells]], an [[Extractor]] and an Adv
 
 As with every Advanced Machine, the Centrifugal Extractor must first "heat up" before it can meet its maximum speed. It begins heating up when in usage, but can also have a Redstone Signal applied to it (or a Redstone Inverter Upgrade added) to heat it up (and maintain its speed) when not running. When heating up (and maintaining its speed, or "heat"), the Centrifugal Extractor will consistently draw energy.
 
-###PowerData<br/>
+### PowerData<br/>
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
