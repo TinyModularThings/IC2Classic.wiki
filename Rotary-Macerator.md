@@ -6,7 +6,7 @@ Secondly, the Rotary Macerator has to "heat up" to get up to full speed. It can'
 
 And finally, as mentioned above, the Rotary Macerator is a Medium-Voltage Machine. It can easily accept anything Below or Equal to MV (128EU/p) without Transformer Upgrades. Going up to a Higher Voltage will require a Transformer Upgrade.
 
-###PowerData<br/>
+### PowerData<br/>
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
