@@ -6,7 +6,7 @@ Although, as with every Advanced Machine, the Induction Furnace needs to "heat u
 
 The Induction Furnace, probably the cheapest of the Advanced Machines, is crafted using 7 [[Copper Ingots | Ingots & Blocks]], an [[Electric Furnace]], and an Advanced Machine Casing.
 
-###PowerData<br/>
+### PowerData<br/>
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
