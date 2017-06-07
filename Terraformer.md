@@ -20,4 +20,4 @@ There are 2 types of TerraformingBP:
 Tier: [[HV|HV Machines]]<br/>
 Max Input: 512 EU/t<br/>
 Energy Storage: 100,000 EU<br/>
-Energy Consumption: 3000-5000EU/t
+Energy Consumption: 3000-10000EU/t (Blueprint Defines the cost)
