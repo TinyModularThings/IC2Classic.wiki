@@ -4,7 +4,7 @@ The Induction Furnace has 2 inputs, meaning that it can smelt two items at once.
 
 Although, as with every Advanced Machine, the Induction Furnace needs to "heat up" to smelt at top-speed. Applying a Redstone Signal (or inserting a Redstone Inverter Upgrade) will begin heating the machine up without items being smelted; when the redstone signal is applied, however, the machine will immediately begin using Energy to heat up, and maintains that energy usage to maintain at its heat capacity.
 
-The Induction Furnace, probably the cheapest of the Advanced Machines, is crafted using 7 [[Copper Ingots | Ingots & Blocks]], an [[Electric Furnace]], and an Advanced Machine Casing.
+The Induction Furnace, probably the cheapest of the Advanced Machines, is crafted using 7 [[Copper Ingots | Ingots & Blocks]], an [[Electric Furnace]], and an Advanced Machine Block.
 
 ### PowerData<br/>
 Tier: [[MV|MV Machines]]<br/>
