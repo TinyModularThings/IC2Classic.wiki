@@ -72,6 +72,7 @@
 [[Teleporter]]  
 [[Terraformer]]  
 [[Uranium Enricher]]  
+**Extreme-Voltage Machines**  
 [[Plasmafier]]  
 **Ludicrous-Voltage Machines**  
 [[Teleporter Hub]]  
