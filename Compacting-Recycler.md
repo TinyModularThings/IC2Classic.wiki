@@ -4,7 +4,7 @@ The Compacting Recycler is crafted from 7 Pistons, a [[Recycler]], and an Advanc
 
 As with every Advanced Machine, the Compacting Recycler needs to "heat up" to reach its maximum speed potential. When running a process, will gradually speed up, but will stop when its process is over. When a redstone siganl applied (or Redstone Inverter Upgrade inserted), the Machine will begin to draw EU and heat up. EU will continue to be used even when fully heated, to maintain its speed.
 
-###PowerData<br/>
+### PowerData<br/>
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
