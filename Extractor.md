@@ -2,7 +2,7 @@ The **Extractor** is one of the less obvious IC2C machines, but one of the more 
 
 The Extractor GUI contains 7 slots and 2 indicators, in the same format as the [[Electric Furnace]]. Input, Battery, Output, and 4 [[Upgrades]].
 
-The Extractor has a more [[Advanced|Advanced Machines]] MV version, the Centrifugal Extractor.
+The Extractor has a more Advanced MV version, the [[Centrifugal Extractor]].
 
 ### Power Data
 
