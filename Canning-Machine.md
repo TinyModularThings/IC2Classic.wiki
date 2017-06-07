@@ -11,7 +11,7 @@ A recent addition to the Canning Machine allows it to refill fillable items, not
 * Thick Neutron Reflector  
 * Iridium Neutron Reflector  
 
-The Canning Machine has a (much) more [[Advanced|Advanced Machines]] MV version, the Vacuum Canner.
+The Canning Machine has a (much) more Advanced MV version, the [[Vacuum Canner]].
 
 ### Power Data
 
