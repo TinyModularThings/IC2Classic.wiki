@@ -12,7 +12,7 @@ This list just mentions changes that needs to be done and which things are missi
 [[Electric Enchanter]]
 - Needs Rewrite.
 
-CheckList for Spelling:    
+CheckList for Spelling/Language:    
 * [[CF Sprayer]]
 * [[Plasmafier]]
 * [[Electric CF Sprayer]]
