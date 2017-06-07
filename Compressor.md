@@ -2,7 +2,7 @@ The **Compressor** does what it sounds like it does: it compresses things. It's 
 
 The Compressor GUI contains 7 slots and 2 indicators, in the same format as the [[Electric Furnace]]. Input, Battery, Output, and 4 [[Upgrades]].
 
-The Compressor has a more [[Advanced|Advanced Machines]] MV version, the Singularity Compressor.
+The Compressor has a more Advanced MV version, the [[Singularity Compressor]].
 
 ### Power Data
 
