@@ -1,10 +1,10 @@
-The Plasmafier is your bridge to Endgame resources.
-It is a machine that requires UU-Matter and a lot of Power to to produce Plasma.
+The Plasmafier is your bridge to Endgame resources.<br/>
+It is a machine that requires UU-Matter and a lot of Power to to produce Plasma.<br/>
 
-This Plasma can be filled into a Cell which will be used to produce Engame based Items/Blocks.
-It Consumes over the time of 1000 Ticks (50 Seconds) 10 UUMatter and 10240000EU to produce 1 Plasma Cell.
+This Plasma can be filled into a Cell which will be used to produce Engame based Items/Blocks.<br/>
+It Consumes over the time of 1000 Ticks (50 Seconds) 10 UUMatter and 10240000EU to produce 1 Plasma Cell.<br/>
 
-The plasma can be also Seen in the World since the Plasmafier has a Fancy Renderer
+It can store up to 10 Cells worth of Plasma in its internal Storage.<br/>
 
 ### Power Data
 
