@@ -7,4 +7,5 @@ and it can almost Spray 3 time more then the [[CF Sprayer]].
 But that comes with a tiny cost. It needs 5EU per Block that was being Sprayed.
 Since its not 100% Flexible you can choose between 1, 2, 4, 8, 16, 32 Blocks being Sprayed.
 
-To fill it up you put it into a [[Canning Machine]] or [[Vaccum Canner]] with CF-Pellets.
+To fill it up you put it into a [[Canning Machine]] or [[Vacuum Canner]] with CF-Pellets.
+The Ratio for each pellet is 26 Blocks Per CF Pellet.
