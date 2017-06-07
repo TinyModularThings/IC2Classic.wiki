@@ -6,3 +6,9 @@ The Vacuum Canner is crafted from 6 [[Compressed Air Cells | Cells]], a [[Pump]]
 
 The Vacuum Canner, like its basic [[Canning Machine]] counterpart, can be used to refill fillable items (like the RSH and LZH Condensators). A full list can be viewed on the [[Canning Machine]]'s page.
 
+### PowerData<br/>
+Tier: [[MV|MV Machines]]<br/>
+Max Input: 128 EU/t<br/>
+Energy Storage: 10,000 EU<br/>
+Energy Consumption: 1EU/t not working, 16 EU/t Working<br/>
+Max Speed: 10,000<br/>
