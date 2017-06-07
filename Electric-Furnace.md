@@ -2,7 +2,7 @@ The **Electric Furnace** is probably the simplest IC2 machine, and it's exactly 
 
 The Electric Furnace GUI contains 7 slots and 2 indicators. The upper-left and center-right slots are the same input/output as a regular Furnace. The lower-left slot can hold an RE-Battery to power the machine. The lightning bolt symbol is a charge indicator, showing how much EU the Furnace contains. The right four slots are [[Upgrade|Upgrades]] slots. The Electric Furnace can accept [[Machine Upgrades]] and [[Inventory Upgrades]].
 
-The Electric Furnace has a more [[Advanced|Advanced Machines]] MV version, the Induction Furnace.
+The Electric Furnace has a more Advanced MV version, the [[Induction Furnace]].
 
 ### Power Data
 
