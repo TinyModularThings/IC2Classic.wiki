@@ -1,5 +1,5 @@
 **Reinforced Stone** can be crafted by using 8 stone around an advance alloy plate giving 8 reinforced stone. It can also be crafted in world by spraying [CF](https://github.com/TinyModularThings/IC2Classic/wiki/Construction-Foam-(CF)) on iron scaffolding and allowing it to harden. 
-![](https://images.discordapp.net/.eJwFwUEOhCAMAMC_cLetBVr1MxuCBE1UCOBps3_fma9522U2c4xR-4a4nz2WtkMfpYWcIJeSrxTq2SGWG8MYIR53ekZHZq_OqRXxq1eSZUHLxKsSW_ZeaLVOkGnWiWQi_swCrGAJ6pPN7w-M6COw.1aMBbp0JcXyZT5jxHaBvup253Go?width=801&height=437)
+<a href="http://imgur.com/1mEUJ"><img src="http://i.imgur.com/a/1mEUJ.png" title="source: imgur.com" /></a>
 
 **Reinforced Stone Brick** can be crafted by using 4 reinforced stone in a 2x2 grid to get 4 reinforced stone brick.
 
