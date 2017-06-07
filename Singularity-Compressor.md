@@ -2,7 +2,7 @@ A Singularity Compressor from IndustrialCraft 2 Classic (IC2C) is an Advanced ve
 
 Crafted from 7 Obsidian, a [[Compressor]] and an Advanced Machine Casing, is an ideal fit for a compressor. The Singularity Compressor has 2 Outputs (and one Input), making it optimal for normal usage. Consecutive with its other Advanced Counterparts, the Singularity Compressor needs to "heat up" to reach its fastest compressing point. The Singularity Compressor heats up when in usage, but can also be heated up if a Redstone Signal is applied; alternatively, a Redstone Inverter Upgrade can be inserted to heat up. When heating up, the Singularity Compressor uses Energy, and has a constant energy usage to maintain its heat.
 
-###PowerData<br/>
+### PowerData<br/>
 Tier: [[MV|MV Machines]]<br/>
 Max Input: 128 EU/t<br/>
 Energy Storage: 10,000 EU<br/>
