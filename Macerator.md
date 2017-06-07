@@ -4,7 +4,7 @@ The Macerator is not an especially fast machine (requiring 20 seconds or 400 Tic
 
 The Macerator GUI contains 7 slots and 2 indicators. The upper-left and center-right slots are input and output slots. The lower-left slot can hold an RE-Battery to power the machine. The lightning bolt symbol is a charge indicator, showing how much EU the Macerator contains. The right four slots are [[Upgrade|Upgrades]] slots. The Macerator can accept [[Machine Upgrades]] and [[Inventory Upgrades]].
 
-The Macerator  has a more [[Advanced|Advanced Machines]] MV version, the Rotary Macerator.
+The Macerator  has a more Advanced MV version, the [[Rotary Macerator]].
 
 ### Power Data<br/>
 Tier: [[LV|LV Machines]]<br/>
