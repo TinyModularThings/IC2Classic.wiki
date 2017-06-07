@@ -2,7 +2,7 @@ The **Electrolyzer** is a machine that electrolyzes water and magnetizes magnets
 
 The Electrolyzer GUI contains 2 slots and 1 indicator. The left slot is a charge-up slot. The right slot is an output/discharge slot. The bar in the middle is the charge bar. The Electrolyzer can accept [[Inventory Upgrades]].
 
-The Electrolyzer has a more [[Advanced|Advanced Machines]] MV version, the [[Charged Electrolyzer]].
+The Electrolyzer has a more Advanced MV version, the [[Charged Electrolyzer]].
 
 ### Power Data
 
