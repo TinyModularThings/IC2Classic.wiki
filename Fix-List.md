@@ -12,8 +12,12 @@ This list just mentions changes that needs to be done and which things are missi
 [[Electric Enchanter]]
 - Needs Rewrite.
 
+[[Teleporter]]
+- Needs Rewrite
+
 CheckList for Spelling/Language:    
 * [[CF Sprayer]]
 * [[Plasmafier]]
 * [[Electric CF Sprayer]]
 * [[CF Backpack]]
+* [[Nano Saber]]
