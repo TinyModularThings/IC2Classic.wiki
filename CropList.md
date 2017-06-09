@@ -679,10 +679,9 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Points per Step: 600 Points
 - Optimal Harvest Step: 7
 - Step after Harvest: 2
-- Attributes: Red, Redstone, Wheat
-- Crop Drop: 50% Chance 1x Redstone, 50% Chance 1x Wheat
+- Attributes: Blue, Lapis, Wheat
+- Crop Drop: 1 Lapis
 - Special Drop Case: 50% Drop Chance
-- Special Abilities: Emits a Light and Redstone Signal when fully grown
 - Can be turned into Seed Drop Mode
 - Seed Drop: 1x Wheat Seed
 - Properies:
@@ -692,8 +691,43 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 2
   - Weed: 0
 - Special Requirements:
-  - Requires a LightLevel between 5-10.
+  - Requires a Humidity Level of 8 or higher on the CropStick.
 
 ### Glow Shroom
+- Crop Tier: 5
+- Growth Steps: 3
+- Points per Step: 1000 Points
+- Optimal Harvest Step: 3
+- Step after Harvest: 2
+- Attributes: Yellow, Nether, Light, Soulsand
+- Crop Drop: 1x Glowstone Dust
+- Special Drop Case: 80% Drop Chance
+- Properies:
+  - Chemistry: 2
+  - Consumable: 4
+  - Defensive: 0
+  - Colorful: 3
+  - Weed: 0
+- Special Requirements:
+  - Requires a Glowstone Block next or on Top of it to fully grow
+
 
 ### Hemp
+- Crop Tier: 1
+- Growth Steps: 6
+- Points per Step: Step 1-3: 600 Points, Step 4-6: 100 Points
+- Optimal Harvest Step: 6
+- Step after Harvest: 4
+- Attributes: Leaves, Ingrident, Green
+- BaseSeed: 1x Hemp Seed
+- Crop Drop: 1x Hemp
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Hemp Seed
+- Properies:
+  - Chemistry: 2
+  - Consumable: 2
+  - Defensive: 0
+  - Colorful: 2
+  - Weed: 0
+- Special Requirements:
+  - Requires a LightLevel of 7 or higher to grow
