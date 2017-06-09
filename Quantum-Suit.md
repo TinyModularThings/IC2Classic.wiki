@@ -7,7 +7,7 @@ The Quantumsuit helmet is crafted from a [[Nanosuit Helmet | Nano Suit]], Lapotr
 
 The Quantumsuit Helmet can also be equipped with an EU-Reader, Cropnalyzer, and Thermometer, which unlocks tooltips on select items, as well as providing more information when using WAILA or One Probe.
 
-**Quantumsuit Chestplates**
+**Quantumsuit Chestplates**  
 IC2C offers three quantumsuit chestplates to use, including the Quantumsuit Bodyarmor, Quantumsuit Bodyjetplate, and Nuclear Quantumsuit Bodyjetplate.
 
 The Quantumsuit Bodyarmor is your first and most basic of the three chestplates. Crafted from a Nanosuit Bodyarmor, three Advanced Alloys, 4 Iridium Plates and a Lapotron Crystal, the Quantumsuit Bodyarmor will, if you catch on fire, put the fire on you out. This does not, however, work if you are sitting in fire or lava, and you will remain on fire. The Quantumsuit Bodyarmor has a storage of 1,000,000 EU.
