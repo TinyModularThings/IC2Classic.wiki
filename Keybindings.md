@@ -44,3 +44,8 @@ The Hud Expand key is the key that changes hud information in certan cases.
 What the Hude key allows you to change is basicly to change shown information or stop certen rendering features that would be else constantly running.
 
 - Default Keybinding: X key 
+
+### Toggle Key
+The Toggle Key has 1 thing that it has to do. Turn on and off your jetpack in IC2 Classic it has no other use then that.
+
+- Defaulting Keybinding: V key
