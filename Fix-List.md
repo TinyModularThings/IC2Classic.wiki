@@ -26,4 +26,4 @@ CheckList for Spelling/Language:
 * [[Nano Saber]]
 * [[Obscurator]]
 * [[Machine Upgrades]]
-* [[InventoryUpgrades]]
+* [[Inventory Upgrades]]
