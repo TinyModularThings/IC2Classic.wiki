@@ -225,7 +225,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Optimal Harvest Step: 4
 - Step after Harvest: 2
 - Attributes: Gray, Leaves, Metal
-- Crop Drop: 1x Small Iron Dust
+- Crop Drop: 1x Iron Dust
 - Special Drop Case: 50% Drop Chance
 - Properies:
   - Chemistry: 2
@@ -244,7 +244,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Optimal Harvest Step: 4
 - Step after Harvest: 2
 - Attributes: Gold, Leaves, Metal
-- Crop Drop: 1x Golden Nugget
+- Crop Drop: 1x Gold Dust
 - Properies:
   - Chemistry: 2
   - Consumable: 0
@@ -599,3 +599,101 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 0
 - Special Requirements:
   - Requires a LightLevel of 9 or higher to grow
+
+### Malachite
+- Crop Tier: 6
+- Growth Steps: 4
+- Points per Step: lvl1-2: 800 Points, lvl 3: 2000 Points
+- Optimal Harvest Step: 4
+- Step after Harvest: 2
+- Attributes: Orange, Leaves, Metal
+- Crop Drop: 1x Copper Dust
+- Special Drop Case: 50% Drop Chance
+- Properies:
+  - Chemistry: 2
+  - Consumable: 0
+  - Defensive: 0
+  - Colorful: 1
+  - Weed: 0
+- Special Requirements:
+  - Requires at lvl 3 a Copper Ore or Copper Block under the soil
+
+### Stannum
+- Crop Tier: 6
+- Growth Steps: 4
+- Points per Step: lvl1-2: 800 Points, lvl 3: 2000 Points
+- Optimal Harvest Step: 4
+- Step after Harvest: 2
+- Attributes: White, Leaves, Metal
+- Crop Drop: 1x Tin Dust
+- Special Drop Case: 50% Drop Chance
+- Properies:
+  - Chemistry: 2
+  - Consumable: 0
+  - Defensive: 0
+  - Colorful: 1
+  - Weed: 0
+- Special Requirements:
+  - Requires at lvl 3 a Tin Ore or Tin Block under the soil
+
+### Argentum
+- Crop Tier: 6
+- Growth Steps: 4
+- Points per Step: lvl1-2: 800 Points, lvl 3: 2000 Points
+- Optimal Harvest Step: 4
+- Step after Harvest: 2
+- Attributes: Silver, Leaves, Metal
+- Crop Drop: 1x Silver Dust
+- Special Drop Case: 50% Drop Chance
+- Properies:
+  - Chemistry: 2
+  - Consumable: 0
+  - Defensive: 0
+  - Colorful: 1
+  - Weed: 0
+- Special Requirements:
+  - Requires at lvl 3 a Silver Ore or Silver Block under the soil
+
+### Lumilia
+- Crop Tier: 6
+- Growth Steps: 4
+- Points per Step: lvl 1-2: 800 Points, lvl 3: 50 Points
+- Optimal Harvest Step: 4
+- Step after Harvest: 3
+- Attributes: Yellow, Leaves, Flower
+- Crop Drop: 1x Oak Leaves
+- Special Drop Case: 200% Drop Chance
+- Abilities: Emits light of 15
+- Properies:
+  - Chemistry: 3
+  - Consumable: 0
+  - Defensive: 0
+  - Colorful: 1
+  - Weed: 0
+- Special Requirements:
+  - Requires Light Level below 2 to grow. (No Skylight)
+
+### Blue Wheat
+- Crop Tier: 6
+- Growth Steps: 7
+- Points per Step: 600 Points
+- Optimal Harvest Step: 7
+- Step after Harvest: 2
+- Attributes: Red, Redstone, Wheat
+- Crop Drop: 50% Chance 1x Redstone, 50% Chance 1x Wheat
+- Special Drop Case: 50% Drop Chance
+- Special Abilities: Emits a Light and Redstone Signal when fully grown
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Wheat Seed
+- Properies:
+  - Chemistry: 3
+  - Consumable: 0
+  - Defensive: 0
+  - Colorful: 2
+  - Weed: 0
+- Special Requirements:
+  - Requires a LightLevel between 5-10.
+
+### Glow Shroom
+
+### Hemp
