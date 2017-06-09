@@ -9,6 +9,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Yellow, Food, Wheat
 - BaseSeed: 1x Wheat Seed
 - Crop Drop: 1x Wheat
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Wheat Seed
 - Properies:
   - Chemistry: 0
   - Consumable: 4
@@ -263,6 +265,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Crop Drop: 50% Chance 1x Redstone, 50% Chance 1x Wheat
 - Special Drop Case: 50% Drop Chance
 - Special Abilities: Emits a Light and Redstone Signal when fully grown
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Wheat Seed
 - Properies:
   - Chemistry: 3
   - Consumable: 0
@@ -461,6 +465,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: BeetRoots, Food, Purple
 - Crop Drop: 1x BeetRoot
 - Base Seed: 1x BeetRoot Seed
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x BeetRoot Seed
 - Properies:
   - Chemistry: 0
   - Consumable: 4
@@ -478,6 +484,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Leaves, Sapling, Green
 - Crop Drop: 1x Oak Log
 - Base Seed: 1x Oak Sapling
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Oak Sapling
 - Properies:
   - Chemistry: 1
   - Consumable: 0
@@ -497,6 +505,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Leaves, Sapling, Green
 - Crop Drop: 1x Birch Log
 - Base Seed: 1x Birch Sapling
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Birch Sapling
 - Properies:
   - Chemistry: 1
   - Consumable: 0
@@ -516,6 +526,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Leaves, Sapling, Green
 - Crop Drop: 1x Spruce Log
 - Base Seed: 1x Spruce Sapling
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Spruce Sapling
 - Properies:
   - Chemistry: 1
   - Consumable: 0
@@ -535,6 +547,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Leaves, Sapling, Green
 - Crop Drop: 1x Jungle Log
 - Base Seed: 1x Jungle Sapling
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Jungle Sapling
 - Properies:
   - Chemistry: 1
   - Consumable: 0
@@ -554,6 +568,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Leaves, Sapling, Green
 - Crop Drop: 1x Acacia Log
 - Base Seed: 1x Acacia Sapling
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Acacia Sapling
 - Properies:
   - Chemistry: 1
   - Consumable: 0
@@ -573,6 +589,8 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Attributes: Leaves, Sapling, Green
 - Crop Drop: 1x Dark Oak Log
 - Base Seed: 1x Dark Oak Sapling
+- Can be turned into Seed Drop Mode
+- Seed Drop: 1x Dark Oak Sapling
 - Properies:
   - Chemistry: 1
   - Consumable: 0
