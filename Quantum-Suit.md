@@ -12,6 +12,6 @@ IC2C offers three quantumsuit chestplates to use, including the Quantumsuit Body
 
 The Quantumsuit Bodyarmor is your first and most basic of the three chestplates. Crafted from a Nanosuit Bodyarmor, three Advanced Alloys, 4 Iridium Plates and a Lapotron Crystal, the Quantumsuit Bodyarmor will, if you catch on fire, put the fire on you out. This does not, however, work if you are sitting in fire or lava, and you will remain on fire. The Quantumsuit Bodyarmor has a storage of 1,000,000 EU.
 
-The Quantumsuit Bodychestplate, crafted from a Quantumsuit Bodyarmor, Compacted Jetpack, Lapotron Crystal, and two Advanced Circuits, has the same ability as the Bodyarmor, with the added abilities of the [[Compacted Jetpack | Jetpacks]], which can be viewed in detail at its respective page. In summary, the Quantumsuit Bodychestplate allows users to fly using their Quantumsuit.
+The Quantumsuit Bodyjetplate, crafted from Quantumsuit Bodyarmor, Compacted Jetpack, Lapotron Crystal, and two Advanced Circuits, has the same ability as the Bodyarmor, with the added abilities of the [[Compacted Jetpack | Jetpacks]], which can be viewed in detail at its respective page. In summary, the Quantumsuit Bodyjetplate allows users to fly using their Quantumsuit.
 
-The Nuclear Quantumsuit Bodychestplate, crafted from a Quantumsuit
+The Nuclear Quantumsuit Bodyjetplate, crafted from Quantumsuit Bodyarmor, Compacted Nuclear Jetpack, Lapotron Crystal, and two Advanced Circuits, has the same ability as the Bodyarmor, with the added abilities of the [[Compacted Nuclear Jetpack | Jetpacks]], which can be viewed in detail at its respective page. In summary, the Nuclear Quantumsuit BodyJetplate allows users to fly using their Quantumsuit.
