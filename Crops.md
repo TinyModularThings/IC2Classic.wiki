@@ -14,6 +14,18 @@ Cropsticks themselves are TileEntities, with a set of properties in themselves.
 
 The total stats of a Crop, as well as its 'tier', determine the amount of Nutrients and Hydration consumed per crop growth tick. One crop growth tick occurrs every 256 server ticks (12.8 seconds), which also means that as long as Crops are hydrated and fertilized, they have a constant growth rate. If, however, the total stats on a Crop are too high, it may become extremely difficult to sustain its hydration and fertilization, and Crops with very high resource demands will likely die if they hit a growth tick with no Nutrients or Hydration.
 
+A Full list of the Crop Farmlands:
+- Farmland:
+  - +2 Humidity
+- Dirt:
+  - -1 Nutrients, (if Coarse Dirt -4 Nutrients)
+- Sponge:
+  - -2 Nutrients
+  - +4 Humidity (if wet)
+- SoulSand:
+  - -3 Humidity
+  - +5 Nutrients
+
 A full list of possible growable Crops in IC2 Classic:
 - [Wheat](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#wheat)
 - [Pumpkin](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#pumpkin)
