@@ -1,6 +1,6 @@
 This page covers you with all the crops and their stats, levels, infos and more.
 
-###Wheat    
+### Wheat    
 - Crop Tier: 1
 - Growth Steps: 7
 - Points per Step: 200 Points
@@ -19,7 +19,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 9 or higher to grow
 
 
-###Pumpkin
+### Pumpkin
 - Crop Tier: 1
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 200 Points, lvl 3: 600 Points
@@ -36,7 +36,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 1
 
 
-###Melon
+### Melon
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 250 Points, lvl 3: 700 Points
@@ -53,7 +53,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 0
 
 
-###Dandelion
+### Dandelion
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 400 Points, lvl 3: 600 Points
@@ -72,7 +72,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 12 or higher to grow
 
 
-###Rose
+### Rose
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 400 Points, lvl 3: 600 Points
@@ -92,7 +92,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
 
 
 
-###Blackthorn
+### Blackthorn
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 400 Points, lvl 3: 600 Points
@@ -110,7 +110,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 12 or higher to grow
 
 
-###Tulip
+### Tulip
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 400 Points, lvl 3: 600 Points
@@ -128,7 +128,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 12 or higher to grow
 
 
-###Cyazint
+### Cyazint
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 400 Points, lvl 3: 600 Points
@@ -146,7 +146,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 12 or higher to grow
 
 
-###Venomilia
+### Venomilia
 - Crop Tier: 3
 - Growth Steps: 6
 - Points per Step: lvl 1-2 400 Points, lvl 3-5: 600 Points
@@ -164,7 +164,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 12 or higher to grow if growth level is below 5.
 
 
-###Reed
+### Reed
 - Crop Tier: 2
 - Growth Steps: 3
 - Points per Step: 200 Points
@@ -181,7 +181,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 2
 
 
-###Sticky Reed
+### Sticky Reed
 - Crop Tier: 4
 - Growth Steps: 4
 - Points per Step: lvl1-2: 200 Points, lvl 3: 400 Points
@@ -197,7 +197,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 1
 
 
-###Cocoa Beans
+### Cocoa Beans
 - Crop Tier: 3
 - Growth Steps: 4
 - Points per Step: lvl 1-2: 400 Points, lvl 3: 900 Points
@@ -216,7 +216,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires 3 Nutrient Points
 
 
-###Ferru
+### Ferru
 - Crop Tier: 6
 - Growth Steps: 4
 - Points per Step: lvl1-2: 800 Points, lvl 3: 2000 Points
@@ -235,7 +235,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires at lvl 3 a Gold Ore or Iron Block under the soil
 
 
-###Aurelia
+### Aurelia
 - Crop Tier: 8
 - Growth Steps: 4
 - Points per Step: lvl1-2: 1000 Points, lvl 3: 2200 Points
@@ -253,7 +253,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires at lvl 3 a Gold Ore or Gold Block under the soil
 
 
-###Redwheat
+### Redwheat
 - Crop Tier: 6
 - Growth Steps: 7
 - Points per Step: 600 Points
@@ -273,7 +273,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel between 5-10.
 
 
-###Nether Wart
+### Nether Wart
 - Crop Tier: 5
 - Growth Steps: 3
 - Points per Step: 1000 Points
@@ -292,7 +292,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 1
 
 
-###Terra Wart
+### Terra Wart
 - Crop Tier: 5
 - Growth Steps: 3
 - Points per Step: 1000 Points
@@ -311,7 +311,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 0
 
 
-###Coffee
+### Coffee
 - Crop Tier: 7
 - Growth Steps: 5
 - Points per Step: lvl1-2 1400 Points, lvl3: 700 Points, lvl4: 2100 Points
@@ -327,7 +327,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 0
 
 
-###Hops
+### Hops
 - Crop Tier: 5
 - Growth Steps: 7
 - Points per Step: 600 Points
@@ -344,7 +344,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
 - Special Requirements:
   - Requires a LightLevel of 9 or higher to grow
 
-###Carrots
+### Carrots
 - Crop Tier: 2
 - Growth Steps: 3
 - Points per Step: 400 Points
@@ -361,7 +361,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 2
 
 
-###Potato
+### Potato
 - Crop Tier: 2
 - Growth Steps: 3
 - Points per Step: 400 Points
@@ -378,7 +378,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 2
 
 
-###Red Mushroom
+### Red Mushroom
 - Crop Tier: 2
 - Growth Steps: 3
 - Points per Step: 400 Points
@@ -397,7 +397,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires at least 1 Humidity
 
 
-###Brown Mushroom
+### Brown Mushroom
 - Crop Tier: 2
 - Growth Steps: 3
 - Points per Step: 400 Points
@@ -416,7 +416,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires at least 1 Humidity
 
 
-###Cactus
+### Cactus
 - Crop Tier: 2
 - Growth Steps: 4
 - Points per Step: 300 Points
@@ -434,7 +434,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 0
 
 
-###Tea
+### Tea
 - Crop Tier: 5
 - Growth Steps: 5
 - Points per Step: 300 Points
@@ -452,7 +452,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   -Requires a LightLevel of 7 or higher to grow
 
 
-###Beet Roots
+### Beet Roots
 - Crop Tier: 2
 - Growth Steps: 3
 - Points per Step: 400 Points
@@ -469,7 +469,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Weed: 2
 
 
-###Oak Sapling
+### Oak Sapling
 - Crop Tier: 3
 - Growth Steps: 5
 - Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
@@ -488,7 +488,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 9 or higher to grow
 
 
-###Birch Sapling
+### Birch Sapling
 - Crop Tier: 3
 - Growth Steps: 5
 - Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
@@ -507,7 +507,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 9 or higher to grow
 
 
-###Spruce Sapling
+### Spruce Sapling
 - Crop Tier: 3
 - Growth Steps: 5
 - Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
@@ -526,7 +526,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 9 or higher to grow
 
 
-###Jungle Sapling
+### Jungle Sapling
 - Crop Tier: 3
 - Growth Steps: 5
 - Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
@@ -545,7 +545,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 9 or higher to grow
 
 
-###Acacia Sapling
+### Acacia Sapling
 - Crop Tier: 3
 - Growth Steps: 5
 - Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
@@ -564,7 +564,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Requires a LightLevel of 9 or higher to grow
 
 
-###Dark Oak Sapling
+### Dark Oak Sapling
 - Crop Tier: 3
 - Growth Steps: 5
 - Points per Step: lvl1-3: 600 Points, lvl4: 150 Points
