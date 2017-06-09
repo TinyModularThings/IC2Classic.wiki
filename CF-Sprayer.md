@@ -1,5 +1,5 @@
-The CF-Sprayer is your most basic device to Create Construction Foam in a Large Scale.<br/>
-While you can Craft Construction-Foam to Construction Foam Wall it is rather wastefull to go that route.<br/>
+The CF-Sprayer is your most basic device to create Construction Foam on a large scale.<br/>
+While you can craft Construction Foam Wall from Construction Foam, it is rather wasteful to go that route.<br/>
 
 When processing Construction-Foam further by Compressing it into pellets you can insert the CF-Pellets into the CF-Sprayer,<br/>
 which grants you 12 Extra Blocks per CF you compress.
