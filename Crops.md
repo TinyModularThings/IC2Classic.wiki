@@ -49,7 +49,6 @@ A full list of possible growable Crops in IC2 Classic:
 - [Dark Oak Sapling](https://github.com/TinyModularThings/IC2Classic/wiki/CropList#dark-oak-sapling)
 - [Malachite]()
 - [Stannum]()
-- [Aurelia]()
 - [Argentum]()
 - [Lumilia]()
 - [Blue Wheat]()
