@@ -149,7 +149,7 @@
 [[Crafting Components]]     
 [[Construction Foam (CF)]]   
 [[Reinforced Blocks]]       
-[[Explosive]]      
+[[Explosives]]      
 [[Boats]]     
 [[Coins]]       
 [[UU-Matter]]      
