@@ -13,5 +13,5 @@ The sticky dynamite is just like the normal dynamite, but when thrown at a wall 
 ### Nuke
 <details> 
   <summary>CLASSIFIED SECRET IC2 DATA, THIS DATA MIGHT CAUSE NAUSEA AND SICKNESS TO SERVER OWNERS</summary>
-   <p> The Nuke is a special explosive added by the IC2C. It is different from the IC2Experimental's nuke only because it is easier to craft. It has an outrageous sized explosive and must be detonated in an area you don't want to lose. It can even break obsidian. The recipe is hidden but can be enabled in the [configs](https://github.com/TinyModularThings/IC2Classic/wiki/Config#enablesecretrecipehiding). </p> 
+   <p> The Nuke is a special explosive added by the IC2C. It is different from the IC2Experimental's nuke only because it is easier to craft. It has an outrageous sized explosive and must be detonated in an area you don't want to lose. It can even break obsidian. The recipe is hidden but can be enabled in the [[configs | Config]]. </p> 
 </details>
