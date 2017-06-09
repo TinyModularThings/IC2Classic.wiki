@@ -21,18 +21,21 @@
 [[Wave Generator]]     
 [[Ocean Generator]]     
 [[Fuel Boiler]]     
+[[Flux Generators]]     
 
 ### Transmission & Storage
 [[Storage Units]]  
 [[Transformers]]     
 [[Cables]]      
-[[Charge Pads]]
+[[Charge Pads]]      
+[[Luminators]]
 
 ### [[Machines]]
 **No-Voltage Machines**  
 [[Stone Macerator]]  
 [[Iron Furnace]]  
-[[Wood Gasificator]]  
+[[Wood Gasificator]]   
+[[Industrial Worktable]]     
 **Low-Voltage Machines**         
 [[Macerator]]  
 [[Electric Furnace]]  
@@ -99,7 +102,8 @@
 [[Tool Box]]      
 [[Cells]]  
 [[Painters]]      
-[[Scanners]]  
+[[Scanners]]   
+[[TFBP]]
 [[Batteries & Energy Packs | Batteries]]               
 [[Mining Drill]]  
 [[Diamond Drill]]  
@@ -113,6 +117,7 @@
 [[Mowing Tool]]  
 [[Electric CF Sprayer]]  
 [[Obscurator]]  
+[[Portable Teleporter]]    
 [[Debug Item (Admin)]]  
 **Armor**  
 [[Bronze Armor]]   
@@ -122,7 +127,8 @@
 [[Solar Helmets]]   
 [[Jetpacks]]  
 [[Nano Suit]]  
-[[Quantum Suit]]    
+[[Quantum Suit]]   
+[[Shields]]     
 
 ### [[Upgrades]]
 [[Machine Upgrades]]      
@@ -143,9 +149,14 @@
 [[Crafting Components]]     
 [[Construction Foam (CF)]]   
 [[Reinforced Blocks]]       
+[[Explosive]]      
 [[Boats]]     
 [[Coins]]       
 [[UU-Matter]]      
+
+### Personal Blocks
+[[Personal Storage]]
+[[Trade O Mats]]
 
 ### [[Config]]
 [[Keybindings]]
