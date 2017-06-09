@@ -11,9 +11,6 @@ luminatorMultipart
 //Machines
 cropmatron (Being worked on)
 
-//AdvMachines
-chargedElectrolyzer
-
 //HVMachines
 teleporter
 electricEnchanter
