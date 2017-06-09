@@ -3,7 +3,7 @@ Of the armors available in IndutrialCraft 2 Classic (IC2C), the Quantum Suit is,
 Every Quantumsuit piece has its own special abilities (ex. Helmet feeds, Chestplate puts out fire, leggings run FAST and boots jump), and can each be dyed much like vanilla leather armor.
 
 **Quantumsuit Helmet**  
-The Quantumsuit helmet is crafted from a [[Nano Suit Helmet | Nano Suit]], Lapotron Crystal, two Iridium Plates, Reinforced Glass, and two Advanced Circuits. The Quantumsuit Helmet, which has 1,000,000 EU Storage, will automatically feed you if you have filled tin cans in your inventory, and will automatically remove Wither, Radiation, and Poison potion effects from you. The Quantumsuit Helmet also prevents you from drowning, as it will automatically refill your oxygen bar when it gets low; this is not compatibility for GalactiCraft, Advanced Rocketry, or any other "oxygen-requiring" mod.
+The Quantumsuit helmet is crafted from a [[Nanosuit Helmet | Nano Suit]], Lapotron Crystal, two Iridium Plates, Reinforced Glass, and two Advanced Circuits. The Quantumsuit Helmet, which has 1,000,000 EU Storage, will automatically feed you if you have filled tin cans in your inventory, and will automatically remove Wither, Radiation, and Poison potion effects from you. The Quantumsuit Helmet also prevents you from drowning, as it will automatically refill your oxygen bar when it gets low; this is not compatibility for GalactiCraft, Advanced Rocketry, or any other "oxygen-requiring" mod.
 
 The Quantumsuit Helmet can also be equipped with an EU-Reader, Cropnalyzer, and Thermometer, which unlocks tooltips on select items, as well as providing more information when using WAILA or One Probe.
 
