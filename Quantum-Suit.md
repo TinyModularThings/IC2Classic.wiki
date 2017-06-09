@@ -1,6 +1,6 @@
 Of the armors available in IndutrialCraft 2 Classic (IC2C), the Quantum Suit is, by far, the best armor available in the game. Seldom mods beat or even match the Quantum Suit in protection and abilities.
 
-Every Quantumsuit piece has its own special abilities (ex. Helmet feeds, Chestplate puts out fire, leggings run FAST and boots jump), and can each be dyed much like vanilla leather armor.
+Every Quantumsuit piece has its own special abilities (ex. Helmet feeds, Chestplate puts out fire, leggings run FAST and boots jump), and can each be dyed much like vanilla leather armor. Rapiers, from Tinker's Construct, which are armor piercing, do not pierce Quantumsuit Armor, since Quantumsuit Armor absorbs all damage.
 
 **Quantumsuit Helmet**  
 The Quantumsuit helmet is crafted from a [[Nanosuit Helmet | Nano Suit]], Lapotron Crystal, two Iridium Plates, Reinforced Glass, and two Advanced Circuits. The Quantumsuit Helmet, which has 1,000,000 EU Storage, will automatically feed you if you have filled tin cans in your inventory, and will protect you from Wither, Radiation, and Poison effects. The Helmet will also prevent you from drowning, as it will automatically refill your oxygen bar when it gets low; this is not compatibility for GalactiCraft, Advanced Rocketry, or any other "oxygen-requiring" mod.
