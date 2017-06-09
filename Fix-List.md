@@ -25,5 +25,4 @@ CheckList for Spelling/Language:
 * [[CF Backpack]]
 * [[Nano Saber]]
 * [[Obscurator]]
-* [[Machine Upgrades]]
-* [[Inventory Upgrades]]
+* [[Portable Teleporter]]
