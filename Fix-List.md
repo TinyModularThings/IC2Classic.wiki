@@ -21,3 +21,4 @@ CheckList for Spelling/Language:
 * [[Electric CF Sprayer]]
 * [[CF Backpack]]
 * [[Nano Saber]]
+* [[Obscurator]]
