@@ -10,7 +10,7 @@ The Quantumsuit Helmet can also be equipped with an EU-Reader, Cropnalyzer, and 
 **Quantumsuit Chestplates**  
 IC2C offers three quantumsuit chestplates to use, including the Quantumsuit Bodyarmor, Quantumsuit Bodyjetplate, and Nuclear Quantumsuit Bodyjetplate.
 
-The Quantumsuit Bodyarmor is your first and most basic of the three chestplates. Crafted from a Nanosuit Bodyarmor, three Advanced Alloys, 4 Iridium Plates and a Lapotron Crystal, the Quantumsuit Bodyarmor will, if you catch on fire, put the fire on you out. This does not, however, work if you are sitting in fire or lava, and you will remain on fire. The Quantumsuit Bodyarmor has a storage of 1,000,000 EU.
+The Quantumsuit Bodyarmor is your first and most basic of the three chestplates. Crafted from a Nanosuit Bodyarmor, three Advanced Alloys, 4 Iridium Plates and a Lapotron Crystal, the Quantumsuit Bodyarmor will, if you are on fire, put that fire out; it will not do this if you are standing in fire, or some other fire-giving substance such as lava or magma blocks. The Quantumsuit Bodyarmor has an EU Storage of 1,000,000.
 
 The Quantumsuit Bodyjetplate, crafted from Quantumsuit Bodyarmor, Compacted Jetpack, Lapotron Crystal, and two Advanced Circuits, has the same ability as the Bodyarmor, with the added abilities of the [[Compacted Jetpack | Jetpacks]], which can be viewed in detail at its respective page. In summary, the Quantumsuit Bodyjetplate allows users to fly using their Quantumsuit.
 
