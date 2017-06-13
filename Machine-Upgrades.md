@@ -136,7 +136,7 @@ The Slowness Upgrade is the extreme opposite of the Overclocker Upgrade. The Slo
 - Power consumption: -40% EU
 - Processing speed: -50%
 
-##Filtered Basic Import Upgrade
+## Filtered Basic Import Upgrade
 The Filtered Basic Import Upgrade is a upgraded version of a Basic Import Upgrade.     
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
@@ -145,7 +145,7 @@ On top of that there is a Invert Button which allows you to make it a blacklist.
 - Item transfer rate: 1 Item
 - Filtered Slots: 9
 
-##Filtered Import Upgrade
+## Filtered Import Upgrade
 The Filtered Import Upgrade is a upgraded version of a Import Upgrade.     
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.    
@@ -161,7 +161,7 @@ The maximum Stacksize of this upgrade will be also set to 1 so stacking no longe
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 - Filtered Slots: 9
 
-##Filtered Basic Export Upgrade
+## Filtered Basic Export Upgrade
 The Filtered Basic Export Upgrade is a upgraded version of a Basic Export Upgrade.     
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
@@ -171,7 +171,7 @@ On top of that there is a Invert Button which allows you to make it a blacklist.
 - Item transfer rate: 1 Item
 - Filtered Slots: 9
 
-##Filtered Export Upgrade
+## Filtered Export Upgrade
 The Filtered Export Upgrade is a upgraded version of a Export Upgrade.     
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
@@ -188,22 +188,22 @@ The maximum Stacksize of this upgrade will be also set to 1 so stacking no longe
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 - Filtered Slots: 9
 
-##Basic Fluid Import Upgrade
-##Fluid Import Upgrade
-##Basic Fluid Export Upgrade
-##Fluid Export Upgrade
-##Basic Filtered Fluid Import Upgrade
-##Filtered Fluid Import Upgrade
-##Basic Filtered Fluid Export Upgrade
-##Filtered Fluid Export Upgrade
-##Reactor Tracking Upgrade
-##Cobblegen Upgrade
-##Crafting Upgrade
-##Quantum Overclocker Upgrade
-##Efficient Sawblade Upgrade
-##Durable Sawblade Upgrade
+## Basic Fluid Import Upgrade
+## Fluid Import Upgrade
+## Basic Fluid Export Upgrade
+## Fluid Export Upgrade
+## Basic Filtered Fluid Import Upgrade
+## Filtered Fluid Import Upgrade
+## Basic Filtered Fluid Export Upgrade
+## Filtered Fluid Export Upgrade
+## Reactor Tracking Upgrade
+## Cobblegen Upgrade
+## Crafting Upgrade
+## Quantum Overclocker Upgrade
+## Efficient Sawblade Upgrade
+## Durable Sawblade Upgrade
 
-##Creative Upgrade
+## Creative Upgrade
 The Creative Upgrade is basicly the upgrade that sets the machine to a godlike mode.     
 Where the Machine processes Items instantly, using almost no Energy and also beeing auto charged.
 
