@@ -189,9 +189,43 @@ The maximum Stacksize of this upgrade will be also set to 1 so stacking no longe
 - Filtered Slots: 9
 
 ## Basic Fluid Import Upgrade
+The Basic Fluid Import Upgrade is the upgrade to move fluids around.       
+It accesses a connecting machine to extract Fluids from there to insert it into the machine you have inserted into.
+To define the side where it draws from you have to click on the side where to draw from while sneaking.      
+Since this upgrade is very basic it transfers only a small amount.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 10mB
+
 ## Fluid Import Upgrade
+The Fluid Import Upgrade is the Upgraded Version of the Basic Fluid Import Upgraded.    
+It provides a bigger transfer rate while using Electricty to transfer it.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 1000mB
+- Energy Usage: 1EU for every 100mB with a minimum of 1EU
+
 ## Basic Fluid Export Upgrade
+The Basic Fluid Export Upgrade is the upgrade to move fluids around.       
+It accesses a connecting machine to insert Fluids from the machine you have inserted into.
+To define the side where it pushes to you have to click on the side where to draw from while sneaking.      
+Since this upgrade is very basic it transfers only a small amount.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 10mB
+
 ## Fluid Export Upgrade
+The Fluid Export Upgrade is the Upgraded Version of the Basic Fluid Export Upgraded.    
+It provides a bigger transfer rate while using Electricty to transfer it.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 1000mB
+- Energy Usage: 1EU for every 100mB with a minimum of 1EU
+
 ## Basic Filtered Fluid Import Upgrade
 ## Filtered Fluid Import Upgrade
 ## Basic Filtered Fluid Export Upgrade
