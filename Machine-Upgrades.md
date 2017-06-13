@@ -45,7 +45,9 @@ A Basic Import Upgrade imports every Time a machine is finishing a Operation or 
 - Item transfer rate: 1 Item
 
 ## Import Upgrade
-The Import Upgrade is a more advanced version of the Basic Import Upgrade. It automatically takes in full stacks of items from the selected machine side, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.
+The Import Upgrade is a more advanced version of the Basic Import Upgrade. It automatically takes in full stacks of items from the selected machine side, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.     
+Unlike its basic version it will only import instantly if there is more then 3 Items consumed in the recipe.
+If that parameter is not given it will be waiting 20 Ticks (worldTime) until it tries to import
 
 - Maximum stack size: 64 
 - Maximum effective Stack Size in Machine: 9
@@ -64,7 +66,9 @@ A Basic Export Upgrade Exports every time a Machine is finishing a Operation or 
 
 ## Export Upgrade
 The Export Upgrade is a more Advanced Version of a Basic Export Upgrade.
-The Export Upgrade is a more advanced version of the Basic Export Upgrade. It attempts to export up to full stacks of produced items, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.
+The Export Upgrade is a more advanced version of the Basic Export Upgrade. It attempts to export up to full stacks of produced items, however it consumes EU to operate. EU is consumed from the inserted machine's buffer.     
+Unlike its basic version it will only export instantly if there is more then 2 Items in the output or if the stacksize of 1 Item is bigger then 3
+If these parameters are not given it will be waiting 20 Ticks (worldTime) until it tries to export
 
 - Maximum stack size: 64
 - Maximum effective Stack Size in Machine: 9
@@ -89,7 +93,7 @@ It disables all noise of a Machine including one from other upgrades.
 The Experience Collector Upgrade collects experience as if player extracted items from machine. Upgrade loses some fraction of experience and only works for machines that can give it.
 
 - Maximum stack size: 1
-- Experience storage: 250 (~13 Levels)
+- Experience storage: 5000 (~21 Levels)
 - Experience loss: 50%
 
 ## Efficiency Upgrade
@@ -144,9 +148,14 @@ On top of that there is a Invert Button which allows you to make it a blacklist.
 ##Filtered Import Upgrade
 The Filtered Import Upgrade is a upgraded version of a Import Upgrade.     
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
-On top of that there is a Invert Button which allows you to make it a blacklist.
+On top of that there is a Invert Button which allows you to make it a blacklist.    
+It will also copy the same behavior from the none Filtered Import Upgrade.     
+Also this upgrade can be upgraded to have a Exact Mode.    
+When doing this the Import Upgrade loses the Ability to invert but it will import only items    
+if their stacksize is bigger or equal to what you have set it to.     
+The maximum Stacksize of this upgrade will be also set to 1 so stacking no longer works.
 
-- Maximum stack size: 64
+- Maximum stack size: 64 (upgraded: 1)
 - Maximum effective Stack Size in Machine: 9
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
@@ -166,12 +175,33 @@ On top of that there is a Invert Button which allows you to make it a blacklist.
 The Filtered Export Upgrade is a upgraded version of a Export Upgrade.     
 The addition it is getting is a Inventory which allow you to decide which items are allowed and which not.     
 On top of that there is a Invert Button which allows you to make it a blacklist.
+It also follows the same Export Rules as the Export Upgrade.
+Also this upgrade can be upgraded to have a Exact Mode.    
+When doing this the Export Upgrade loses the Ability to invert but it will Exports only items    
+if their stacksize is bigger or equal to what you have set it to.     
+It will also lose the ability to export instantly when a process was being finished.
+The maximum Stacksize of this upgrade will be also set to 1 so stacking no longer works.
 
 - Maximum stack size: 64
 - Maximum effective Stack Size in Machine: 9
 - Item transfer rate: Up to 64 Items
 - Energy Usage: 1 EU for 3 Items (Minimum 1 EU)
 - Filtered Slots: 9
+
+##Basic Fluid Import Upgrade
+##Fluid Import Upgrade
+##Basic Fluid Export Upgrade
+##Fluid Export Upgrade
+##Basic Filtered Fluid Import Upgrade
+##Filtered Fluid Import Upgrade
+##Basic Filtered Fluid Export Upgrade
+##Filtered Fluid Export Upgrade
+##Reactor Tracking Upgrade
+##Cobblegen Upgrade
+##Crafting Upgrade
+##Quantum Overclocker Upgrade
+##Efficient Sawblade Upgrade
+##Durable Sawblade Upgrade
 
 ##Creative Upgrade
 The Creative Upgrade is basicly the upgrade that sets the machine to a godlike mode.     
