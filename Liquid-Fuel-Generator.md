@@ -6,13 +6,15 @@ You can also click with a fluid container like a WoodGas Cell on to the Liquid F
  - Internal Energy Buffer: 10000 EU  
  - Known fuels:
 
-| Fuel        | EU/t      | Burn Time (t) | Production    |
-| ----------- | --------: | ------------: | ------------: |
-| Wood Gas    | 10 EU/t   | 250 t         | 2,500 EU      |
-| Biomass     | 8 EU/t    | 1,000 t       | 8,000 EU      |
-| Ethanol     | 32 EU/t   | 4,000 t       | 128,000 EU    |
-| Seed Oil    | 6 EU/t    | 1,000 t       | 6,000 EU      |
-| Fruit Juice | 6 EU/t    | 1,000 t       | 6,000 EU      |
-| Honey       | 4 EU/t    | 1,000 t       | 4,000 EU      |
-| Honey       | 4 EU/t    | 1,000 t       | 4,000 EU      |
-| Honey       | 4 EU/t    | 1,000 t       | 4,000 EU      |
+| Fuel            | EU/t      | Burn Time (t) | Production    |
+| --------------- | --------: | ------------: | ------------: |
+| Wood Gas        | 10 EU/t   | 250 t         | 2,500 EU      |
+| Biomass         | 8 EU/t    | 1,000 t       | 8,000 EU      |
+| Ethanol         | 32 EU/t   | 4,000 t       | 128,000 EU    |
+| Seed Oil        | 6 EU/t    | 1,000 t       | 6,000 EU      |
+| Fruit Juice     | 6 EU/t    | 1,000 t       | 6,000 EU      |
+| Honey           | 4 EU/t    | 1,000 t       | 4,000 EU      |
+| Canola          | 10 EU/t   | 500 t         | 5,000 EU      |
+| Canoal Oil      | 15 EU/t   | 1,000 t       | 15,000 EU     |
+| Crystalized Oil | 25 EU/t   | 1,000 t       | 25,000 EU     |
+| Empowered Oil   | 30 EU/t   | 2,000 t       | 60,000 EU     |
