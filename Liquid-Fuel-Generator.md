@@ -14,3 +14,5 @@ You can also click with a fluid container like a WoodGas Cell on to the Liquid F
 | Seed Oil    | 6 EU/t    | 1,000 t       | 6,000 EU      |
 | Fruit Juice | 6 EU/t    | 1,000 t       | 6,000 EU      |
 | Honey       | 4 EU/t    | 1,000 t       | 4,000 EU      |
+| Honey       | 4 EU/t    | 1,000 t       | 4,000 EU      |
+| Honey       | 4 EU/t    | 1,000 t       | 4,000 EU      |
