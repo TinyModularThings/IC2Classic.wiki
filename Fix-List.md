@@ -15,7 +15,7 @@ This list just mentions changes that needs to be done and which things are missi
 [[Teleporter]]
 - Needs Rewrite
 
-[[Machine Upgrades]] & [[Inventory Upgrades]]
+[[Inventory Upgrades]]
 - Improve the text a bit
 
 CheckList for Spelling/Language:    
