@@ -18,7 +18,7 @@ A Full list of the Crop Farmlands:
 - Farmland:
   - +2 Humidity
 - Dirt:
-  - -1 Nutrients, (if Coarse Dirt -4 Nutrients)
+  - +1 Nutrients, (if Coarse Dirt -4 Nutrients)
 - Sponge:
   - -2 Nutrients
   - +4 Humidity (if wet)
