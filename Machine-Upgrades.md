@@ -95,6 +95,7 @@ The Experience Collector Upgrade collects experience as if player extracted item
 - Maximum stack size: 1
 - Experience storage: 5000 (~21 Levels)
 - Experience loss: 50%
+- Power consumption: +5 EU
 
 ## Efficiency Upgrade
 The Efficiency Upgrade reduces the power consumption of machines. Unlike other Upgrades, a single Efficiency Upgrade has minimal effect, so they must be stacked to have meaningful effects.
@@ -269,11 +270,55 @@ But other then that the upgrade is basically the same.
 - Filtered Slots: 9
 
 ## Reactor Tracking Upgrade
+The Reactor Track Upgrade is a basic Upgrade which allow you to track components with their durability.
+This Upgrade is very basic and only allows you to replace components that are almost broken or disapeared.
+To Track a reactor you set what you want to track, if it should be exporting Items that it tracks or if it should import items.     
+Once that is done click on the Nuclear Reactor and then it will remember what to track on the reactor.     
+Define a side and put it into a Machine/MachineBuffer that is connected to the Reactor (Chambers are fine too).    
+It will automaticly try to add/remove components and check it frequently.    
+This is the only way to detect if items need to replaced and where to place them.      
+(Speigers Note: Its not the best upgrade and you can't do Complex reactors with it. I am aware of that. Sadly its the only way to track the durability of Components)
+
+- Maximum stack size: 1
+- Check Delay: 10 Ticks
+
 ## Cobblegen Upgrade
+The Cobblegen Upgrade is a Upgrade that automatically Inserts 1 Piece of Cobblestone into the input slot of a machine.     
+That happens every second. The more the Upgrade stacks the more Cobblestone you get per second.
+
+- Maximum stack size: 64
+
 ## Crafting Upgrade
+
+
 ## Quantum Overclocker Upgrade
+The Quantum Overclocker Upgrade is your Advanced Overclocker Upgrade.    
+It provides more speed and has a reduced energycost increase which makes it the best Overclocker you will ever find.
+Sadly it will come with a hefty price.      
+
+- Maximum stack size: 64
+- Power consumption: +30% EU
+- Processing speed: +60%
+
 ## Efficient Sawblade Upgrade
+The Efficient Sawblade Upgrade is a Sawmill Upgrade.     
+This means it can be only used in a Sawmill, but it will increase output, speed and energycost by a tiny bit.
+
+- Maximum stack size: 1
+- Power consumption: +1 EU
+- Processing speed: +2 Progress Extra/t
+- Extra Output: +4 Items
+- Durability: 1000
+
 ## Durable Sawblade Upgrade
+The Durable Sawblade Upgrade is a Sawmill Upgrade.     
+This means it can be only used in a Sawmill, but it will increase output, speed and energycost by a tiny bit.
+
+- Maximum stack size: 1
+- Power consumption: +2 EU
+- Processing speed: +4 Progress Extra/t
+- Extra Output: +2 Items
+- Durability: 10000
 
 ## Creative Upgrade
 The Creative Upgrade is basicly the upgrade that sets the machine to a godlike mode.     
