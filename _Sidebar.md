@@ -155,8 +155,8 @@
 [[UU-Matter]]      
 
 ### Personal Blocks
-[[Personal Storage]]
-[[Trade O Mats]]
+[[Personal Storage]]      
+[[Trade O Mats]]      
 
 ### [[Config]]
 [[Keybindings]]
