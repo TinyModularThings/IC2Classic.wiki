@@ -227,9 +227,47 @@ It provides a bigger transfer rate while using Electricty to transfer it.
 - Energy Usage: 1EU for every 100mB with a minimum of 1EU
 
 ## Basic Filtered Fluid Import Upgrade
+The Basic Filtered Fluid Import Upgrade is the Filtered Version of the Basic Fluid Import Upgrade.    
+It allows you to set the filters on what fluids you want to import.      
+But other then that the upgrade is basically the same.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 10mB
+- Filtered Slots: 9
+
 ## Filtered Fluid Import Upgrade
+The Filtered Fluid Import Upgrade is the Filtered Version of the Fluid Import Upgrade.    
+It allows you to set the filters on what fluids you want to import.      
+But other then that the upgrade is basically the same.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 1000mB
+- Energy Usage: 1EU for every 100mB with a minimum of 1EU
+- Filtered Slots: 9
+
 ## Basic Filtered Fluid Export Upgrade
+The Basic Filtered Fluid Export Upgrade is the Filtered Version of the Basic Fluid Export Upgrade.    
+It allows you to set the filters on what fluids you want to export.      
+But other then that the upgrade is basically the same.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 10mB
+- Filtered Slots: 9
+
 ## Filtered Fluid Export Upgrade
+The Filtered Fluid Export Upgrade is the Filtered Version of the Fluid Export Upgrade.    
+It allows you to set the filters on what fluids you want to export.      
+But other then that the upgrade is basically the same.     
+
+- Maximum stack size: 64
+- Maximum effective Stack Size in Machine: 9
+- Fluid Transferlimit/t: 1000mB
+- Energy Usage: 1EU for every 100mB with a minimum of 1EU
+- Filtered Slots: 9
+
 ## Reactor Tracking Upgrade
 ## Cobblegen Upgrade
 ## Crafting Upgrade
