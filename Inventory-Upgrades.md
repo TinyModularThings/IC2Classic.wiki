@@ -72,33 +72,62 @@ Once done you click the save button to Apply the Changes and put the Upgrade via
 - Upgrade Type: Slot Modifier
 
 ## Slot Side Upgrade
-The Slot Side Upgrade is advanced Version of the Slot Type Upgrade.     
-The only difference is instead of defining Access via Slot type you can define Slots themselves which side it can be accessed from.     
-Everything else is the same as the Slot Type Upgrade.
+The Slot Side Upgrade is the Upgrade to add Visiblity to Slots for each side.     
+It is adding the Visiblity per slot.    
+This Upgrade needs to be bound to machine which can be done by SneakClicking on to it.     
+Once bound it will apply the effects only to that type of Machine,     
+on top of that it will load the Visiblity for each slot into the Upgrade.    
+To modify the Visiblity additions you RightClick the Upgrade.    
+It will open a Gui which contains the lists of Slots with buttons underneath them representing the sides.    
+To enable/disable the Slot Visiblity addition for the respective side you click on the button representing it.    
+Once done you click the save button to apply the changes and put the Upgrade via Machine Tool into the Machine to apply the additions.    
+
+Side info: This Upgrade only adds visiblity. If you disable it for a side it will basically only not add the slot to the visiblity. But the current visiblity for that side will remain the same.
 
 - Upgrade Type: Slot Modifier
 
 ## Redstone Deconductor Upgrade
-The Redstone Deconductor Upgrade is a upgrade that allows you to turn a Machine into a Glass Block.     
-It will not turn it literaly into a Glass Block but it gets the redstone behavior of a Glass Block.     
-That basicly allows that the machine gets powered by a redstone signal but the signal will not travel through it.    
+The Redstone Deconductor Upgrade is a way to Strong Redstone signals from your Machines.    
+By putting this Upgrade into the Machine, it will no longer allow to provide a Redstone Signal from outside sources.
+It will still read redstone signal from them but no longer act as a wire.   
+To give a Comparing info. Glass Blocks also not let redstone Signals through.    
 
 - Upgrade Type: Machine Modifier
 
 ## Slot Diversity Upgrade
-The Slot Diversity Upgrade is a Upgrade which allowes no longer Items to be placed in 2 Differend Slots.    
-This means you can only insert 1 Slot 1 Item. This counts only for InWorld Interaction like Hoppers or Upgrades.     
-This also can be affected by Slot Access Upgrade since this effects only slots that can be seen from that side.    
-Which allows to make differend combos.     
-If more then 1 Slot of 1 Item/Block is found it blocks the insertion of these items.
+The Slot Diversity Upgrade is a way to force that Items can be only inserted into one slot.     
+When you install this Upgrade via Machine tool into a Machine it will prevent that Items take more then 1 Slot.
+That includes Metadata & NBTData.    
+If there is more then 1 Slot being filled it will automatically cause that no Items of that type will be accepted anymore.     
+Until the Item takes 1 or less slots.   
 
 - Upgrade Type: Slot Modiifer
 
 
 ## Stack Diversity Upgrade
-The Stack Diversity Upgrade is a Upgrade Extension to the Slot Diversity Upgrade.     
-That means it requires that Upgrade to work.
-What it does it changes the 1 Item per slot and not more to 1 Stack per Item in the seen Inventory Slots.     
-Which means you can have 2 Slots filled with the same item but it will not block the insertion until you have more then 1 Full Stack in the Inventory.
+The Stack Diversity Upgrade is a Expansion for the Slot Diversity Upgrade.    
+What it does it changes the rule from 1 Slot is being allowed for each item to 1 full Stack is being allowed in the inventory that can be seen from that side.     
+Allowing you to have a different destribution of slots then the Slot Diversity alone.
+
+- Upgrade Type: Slot Modiifer
+
+## Item Limiter Upgrade
+The Item Limiter Upgrade is a Expansion for the Slot Diversity Upgrade.     
+It changes the Behavior from 1 Slot for each Item to a set amount of that item in the inventory that can be seen in from that side.     
+The set amount is what is can be modified by RightClicking the Upgrade.   
+When you sneak it will invert the Modifictaion, and when you press the [[Alt Key | Keybindings]] it will 10x the modification.
+
+- Upgrade Type: Slot Modiifer
+
+## Stack Limiter Upgrade
+The Stack Limiter Upgrade is a Expansion for the Slot Diversity Upgrade.     
+It changes the Behavior from 1 Slot for each Item to a set amount of that item in the inventory that can be seen in from that side.    
+The set amount of that item can be modified by RightClicking the Upgrade with the [[SideInventory Key | Keybindings]] being pressed.     
+That will open a gui with Slots and buttons underneath them.    
+You put a Item in that you want to modify the Stacksize limit, and press the buttons to modify the stacksize.   
+By pressing the ShiftKey while pressing these buttons you 10x the change.    
+Once you are done you close the Gui and insert the Upgrade into the machine via Machine Tool.    
+
+Side Info: This Upgrade works together with the Item Limiter Upgrade. So for these Items it will override the maximum stacksize.    
 
 - Upgrade Type: Slot Modiifer
