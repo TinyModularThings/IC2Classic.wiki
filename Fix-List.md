@@ -6,9 +6,6 @@ This list just mentions changes that needs to be done and which things are missi
 [[Construction Foam (CF)]]:
 - Needs complete rewrite...
 
-[[Crop Matron]]:
-- Needs to be updated to latest changes and general text
-
 [[Electric Enchanter]]
 - Needs Rewrite.
 
@@ -26,3 +23,4 @@ CheckList for Spelling/Language:
 * [[Obscurator]]
 * [[Portable Teleporter]]
 * [[Luminators]]
+* [[Crop Matron]]
