@@ -1,29 +1,5 @@
-//Explosives
-industrialTNT
-nuke
-dynamite
-stickyDynamite
-
-//Machines
-cropmatron (Being worked on)
-
-//HVMachines
-teleporter
-electricEnchanter
+//LuV Machines
 teleporterHub
-
-//Personal Blocks
-tradeOMat
-fluidOMat
-energyOMat
-personalSafe
-personalTank
-personalEnergyStorage
-personalEnergyStorageBatBox
-personalEnergyStorageMFE
-personalEnergyStorageMFSU
-iridiumStone
-
 
 //Mugs
 mugBooze
@@ -55,27 +31,8 @@ quantumHelmet
 quantumJetplate  
 quantumNuclearJetplate   
 
-staticBoots   
 nightVisionGoggles   
 electricJetpack  
 nuclearJetpack  
 compactedElectricJetpack   
 compactedNuclearJetpack     
-
-
-//TFPB
-tfbpMushroom
-tfbpCultivation
-tfbpChilling
-tfbpIrrigation
-tfbpDesertification
-tfbpFlatificator
-
-//TFPBBiome
-tfbpBiomeCultivation
-tfbpBiomeDesertification
-tfbpBiomeForestification
-tfbpBiomeIrrigation
-tfbpBiomeMushroom
-tfbpBiomeUndergrowth
-tfbpBiomeChilling
