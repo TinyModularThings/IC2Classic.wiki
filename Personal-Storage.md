@@ -5,6 +5,7 @@ In addition to normal interface, Personal Storage blocks have 4 (3 for Energy St
  - Void Everything, which, when properly pressed, deletes everything inside of the Storage;
  - Allow Injection from World, which allows any transfer method to inject items/fluids/power into the block;
  - Allow Extraction to World, which allows any transfer method to extract items/fluids from the block.
+ - Allow Team interaction, which allows any person who is in the same team as you to interact with the personal block
 
 ## Item Storage  
 
