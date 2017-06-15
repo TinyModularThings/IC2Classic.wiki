@@ -43,6 +43,7 @@
 [[Extractor]]  
 [[Canning Machine]]  
 [[Recycler]]  
+[[Sawmill]]    
 [[Miner]]     
 [[Magnetizer]]  
 [[Crop Analyzer]]  
