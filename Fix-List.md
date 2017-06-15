@@ -6,9 +6,6 @@ This list just mentions changes that needs to be done and which things are missi
 [[Construction Foam (CF)]]:
 - Needs complete rewrite...
 
-[[Teleporter]]
-- Needs Rewrite
-
 CheckList for Spelling/Language:    
 * [[Plasmafier]]
 * [[Electric CF Sprayer]]
@@ -22,3 +19,4 @@ CheckList for Spelling/Language:
 * [[Inventory Upgrades]]
 * [[Static Boots]]
 * [[Electric Enchanter]]
+* [[Teleporter]]
