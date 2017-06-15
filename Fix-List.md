@@ -12,9 +12,6 @@ This list just mentions changes that needs to be done and which things are missi
 [[Teleporter]]
 - Needs Rewrite
 
-[[Inventory Upgrades]]
-- Improve the text a bit
-
 CheckList for Spelling/Language:    
 * [[Plasmafier]]
 * [[Electric CF Sprayer]]
@@ -24,3 +21,6 @@ CheckList for Spelling/Language:
 * [[Portable Teleporter]]
 * [[Luminators]]
 * [[Crop Matron]]
+* [[Machine Upgrades]]
+* [[Inventory Upgrades]]
+* [[Static Boots]]
