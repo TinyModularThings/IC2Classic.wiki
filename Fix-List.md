@@ -19,10 +19,10 @@ This list just mentions changes that needs to be done and which things are missi
 - Improve the text a bit
 
 CheckList for Spelling/Language:    
-* [[CF Sprayer]]
 * [[Plasmafier]]
 * [[Electric CF Sprayer]]
 * [[CF Backpack]]
 * [[Nano Saber]]
 * [[Obscurator]]
 * [[Portable Teleporter]]
+* [[Luminators]]
