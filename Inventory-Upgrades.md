@@ -13,7 +13,7 @@ Also something to Keep in mind: Almost every Machine that is rotateable will rot
 So if you want to modify the left of your Machine you can do that and as soon you Rotate the Machine it will still be on the Left. That can be dissabled with a Rotation Dissable Upgrade.
 
 ## Automation Upgrade
-the Automation Upgrade is the most basic Inventory Upgrade.      
+The Automation Upgrade is the most basic Inventory Upgrade.      
 It changes that all Inventory slots can be accessed via any side.     
 When you rigthclick with the Upgrade then it inverts the Effect.      
 That means every slot can no longer be accessed.
@@ -21,45 +21,53 @@ That means every slot can no longer be accessed.
 - Upgrade Type: Slot Modifier
 
 ## Machine Access Upgrade
-The Machine Access Upgrade allows you to Modify the Access Rule to a Machine.     
-(Example: You can say: North = Export Only, Bottom = Import Only, South = Closed, East = In/Out)     
-First thing you have to do is: Sneak Click on a Machine that will import the Machine Data from that Machine and load it into the Upgrade.     
-Then you can RightClick on a BlockSide and it will modify the Access Rule based on the Side is looking at.     
-If the Upgrade is not initialized it will not allow you to add any Modification to it.     
-Also it will remember which Machine Type you laded from (Macerator for example) and if you try to add it to a Electric Furnace it will prevent adding data to it to prevent any Issues.
+The Machine Access Upgrade allows you to Modify the World Access on the Machine.    
+In other words you can decide which side allows Item Inserection/Extraction.     
+This Upgrade needs to be bound to a machine by shiftClicking onto a Machine with it.    
+Once bound to a Machine it will only apply Effects to that type of machine.    
+On top of that it will get the Default and the Master Rules of that Machine applied to the Upgrade,
+and when you click on a Block side it will cycle through the Possible Configurations for that Side.    
+Those are: Import/Export, Import, Export, None.    
+The Master Rules define what rules you can choose from and those can not be overriden.    
+That means if a masterRule is set to import you can't switch to Export or Import/Export.    
+It still allows you to set it to None or Import but these are your limitations.    
+Once you set your Rules you put this Upgrade via Machine Tool into the machines and the machine will apply them.     
 
 - Upgrade Type: Machine Modifier
 
 ## Rotation Dissable Upgrade
-The Rotation Dissable Upgrade is very Basic.      
-You put it into a Machine that supports Rotation and it will no longer Rotate Side Access.
+The Rotation Dissable Upgrade is the Upgrade to Disable Inventory Rotation.      
+When you define a Slot for the West Side (Left of the machine) it will always be on the left side when you look from the Front.    
+This Upgrade will basically force that the Slot stays on the West and not Rotate with it.
 
 - Upgrade Type: Machine Modifier
 
 ## Slot Type Upgrade
-The Slot Type Upgrade is a bit more advanced then the other Inventory Upgrades.     
-It allows you to set a group of Slots Based of their Type to each direction only.    
-Like the Machine Access Upgrade do you need to Sneak Click to a Machine to initialize the Upgrade.     
-But instead of Rightclicking onto BlockSides you will just need to right Click the Upgrade and it will open a gui for you.      
-This gui contains a list of Names & 6 Buttons for each Name.       
-These buttons allow you to say which Slot Type is accessable to which side.       
-It can be any combination as you wish. But that will effect all slots of that type.     
-Pressing the + & - Button allow you to scrol through the list if there is to many Entries to show at once.   
-When you made Changes you have to Press the Save Button else the Changes will not be saved to the Upgrade.   
-And when you install the Upgrade to a machine it counts for the same rules as Machine Access Upgrade,     
-if it is a differend Machine Type then the Upgrade knows then it will be not activated in the Machine.
+The Slot Type Upgrade is the Upgrade to define Slot Groups to Sides which can be seen from the world.     
+This Upgrade needs to be bound to a machine by shiftClicking onto a Machine with it.    
+Once bound to a Machine it will only apply Effects to that type of machine,    
+on top of that it will receive all Slot Groups (Types) from the Machine.    
+To Modify the Slot Groups you RightClick the Upgrade.    
+It will open a Gui with all Slot Groups and a list of Buttons underneath them defining the sides they should be accessed from.    
+By toggleing them you enable/disable the Visiblity of that Slot Group from that side.
+Once done you click the save button to Apply the Changes and put the Upgrade via Machine Tool into the machine to apply the Effects to it.    
+SideNote: This Upgrade will add and remove Slot Visiblity based on how you set it.
 
 - Upgrade Type: Slot Modifier
 
 ## Slot Access Upgrade
-The Slot Access Upgrade is basicly a combo of a Slot Side & Machine Access Upgrade.     
-What this allows you to do is that you can define with this Upgrade the Access rule to each slot for each side.     
-You can say: Slot 0 is you can only insert from the Top and all other sides can be only exported.     
-This can be usefull in the case if you want to make differend things happen on a differend side.
-One thing you have to keep in mind: Slot Access Rules are hardcoded.      
-So you can not say to a slot that can be only inserted to extracting only.    
-And another difference is: The Gui has 6 buttons for each slot and when you click them its modifying the AccessRule with it.     
-Also you have to save changes by clicking the Save button.
+The Slot Access Upgrade is the Upgrade that allows you to define which Insertion/Extraction rules Apply.      
+These can be defined per Inventory Slot and Side.     
+These Rules are: Import/Export, Import, Export, None.    
+This Upgrade needs to be bound to machine which can be done by SneakClicking on to it.     
+Once bound it will apply the effects only to that type of Machine,     
+on top of that it will receive all the default and master rules for each slot.    
+Like the Machine Access Upgrade you can not modify the MasterRules but you can move inside their range.    
+If the master Rules says: Import then you can't say Export or Export/Import you are limited to Import or None.    
+To Modify the Rules you Rightclick the Upgrade.    
+It will open a Gui with all the Slots with buttons underneath them providing the Respective Sides and their Current Rules.     
+Clicking on to these Buttons will Cycle through the possible Access Rules.     
+Once done you click the save button to Apply the Changes and put the Upgrade via Machine Tool into the machine to apply the Effects to it.    
 
 - Upgrade Type: Slot Modifier
 
