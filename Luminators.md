@@ -22,5 +22,6 @@ but there is a couple downside by using that methode.
 You lose those abilities:
 - The Cable can no longer be foamed
 - The Cable can no longer be anchored.
+
 But you can have luminators tight on your Cables and do not lose a block space.    
 The Multipart Luminator uses 0.25EU/t per luminator on the cable.
