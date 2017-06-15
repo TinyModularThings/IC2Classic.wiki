@@ -4,10 +4,6 @@ nuke
 dynamite
 stickyDynamite
 
-//Luminator
-luminator
-luminatorMultipart
-
 //Machines
 cropmatron (Being worked on)
 
@@ -39,11 +35,6 @@ blackTea
 tea
 iceTea
 
-//Crops
-cropAnalyzer
-terraWart
-hydrationCell
-
 //scrap
 scrapBox
 
@@ -51,14 +42,8 @@ scrapBox
 filledTinCan
 barrel
 
-//Electric Tools
-precisionWrench
-obscurator
-nanoSaber
-miningLaser 
-
 //Tools
-machineTool
+miningLaser 
 
 //Utility Armor
 jetpack   
