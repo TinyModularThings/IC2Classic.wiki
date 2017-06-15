@@ -125,7 +125,9 @@
 [[Composite Armor]]   
 [[Hazmat Suit]]  
 [[CF Backpack]]  
-[[Solar Helmets]]   
+[[Solar Helmets]]  
+[[Static Boots]]    
+[[NightVision Goggles]]      
 [[Jetpacks]]  
 [[Nano Suit]]  
 [[Quantum Suit]]   
@@ -140,7 +142,10 @@
 ### Components
 
 ### [[Crops]]
-[[Overgrowth Fertilizer]]      
+[[Overgrowth Fertilizer]]     
+[[Cropnalyzer]]     
+[[Terrawart]]     
+
 
 ### Other Blocks and Items
 [[Advanced Comparator]]  
