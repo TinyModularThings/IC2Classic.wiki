@@ -1,8 +1,5 @@
 This list just mentions changes that needs to be done and which things are missing or are wrong.
 
-[[Explosives]]:
-- Needs complete rewrite...
-
 CheckList for Spelling/Language:    
 * [[Plasmafier]]
 * [[Electric CF Sprayer]]
@@ -18,3 +15,4 @@ CheckList for Spelling/Language:
 * [[Electric Enchanter]]
 * [[Teleporter]]
 * [[Construction Foam (CF)]]
+* [[Explosives]]
