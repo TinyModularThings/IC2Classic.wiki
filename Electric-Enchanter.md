@@ -1,12 +1,11 @@
-## NOTE Needs a rewrite for normal People.
+The Electric Enchanter is your Device to Enchant Electric Tools, but it also has the ability to enchant/anvil Normal Tools and Book.     
+The Ability to Repair Items is not included to this.
+While Enchanting/Anviling it will use 500EU/t
 
-The Electric Enchanter is a Enchanter made specifically to enchant Electric Tools. It is the only way to enchant electric tools, besides anvils.
 ### Recipe
 It Has the Recipe as Follows :
 
 ![Recipe](http://i.imgur.com/l3KA7OP.png)
-
-It has a Internal Storage of 1 Million EU. And uses to enchant/anvil items 500 EU/t
 
 ### Modes
 - Enchanting Mode (Enchantment Table)
@@ -15,38 +14,22 @@ It has a Internal Storage of 1 Million EU. And uses to enchant/anvil items 500 E
 You can see which mode is being the current based of the item that is displayed at the top right corner in the gui.
 
 ## Enchanter Mode:
-The Enchanter mode allows you to Enchant items that aren't enchanted yet.
-It will check around itself to find books or other enchantment power provider (other mods are supported)
-to generate the enchantment power being provided.
-Then you need Lapis Lazuli and books and something that you want to enchant and XP of course. (Books or tools or Electric Tools)
-The Enchantment level that is being used is decided by the bookshelf power and the amount of lapis is being injected : 
-- 1 Lapis Lazuli = lvl 10 enchantment.
-- 2 Lapis Lazuli = lvl 20 enchantment.
-- 3 Lapis Lazuli = lvl 30 enchantment.
-
-The 3 Top slots are used for Books or Enchanted books these define how many Enchantments you want to get max.
-If you put in 3 Books then you can get max 3 Enchantments. If there is enough enchantments provided then that is ensured that you get 3 Enchantments.
-If you put in Enchanted books then you can get up to 6 Enchantments being Injected into your tool. That is random on the other hand since the book enchantments and 
-the electric Enchanter Enchantments can be the same and they get merged. But it will combine the enchantments if there is duplicates.
+This mode allows you to Enchant Items which aren't enchanted yet.    
+Like the normal Enchanter it will check for Books around it to define the Enchanting Level,     
+but the Electric Enchanter doesn't care if the Block between the books and it are Empty or not.    
+To Enchant items you will need Books and Lapis and with lapis you can define how many levels it will use to enchant items.     
+To define the Enchanting level the Electric Enchanter will the lowest of these two values. (BookShelves & Lapis)    
+Each Lapis is in the Enchanter is 10 Levels worth up to level of 30.   
+The amount of books in the top 3 Slots will define how many enchantments are being used. 
+Each None Empty Book slot counts for 1 Enchantment.     
+When using Enchanted Books it will apply those enchantments too, allowing you to get possibly more enchantments then those 3 slots could provide.    
 
 ## Anvil Mode:
-Unlike the Enchanter mode which can only take Unenchanted items the Anvil mode can take Enchanted or Not Enchanted Tools/books and combine them.
-This mode works almost Equal to the Enchant mode but you don't require lapis and the repair Cost is calculated differently.
+The Anvil Mode allows you to Re-Enchant Items or apply Enchantments to Items that you specifficly want without applying Extra ones.   
+While that is a safer way to apply enchantments to your items it has one downside.     
+It costs usually more XP and also applies to your Repair counter which the anvil itself uses to to repair Items.   
+It makes the next repair/Enchantment Applying more Expensive.     
+This mode needs no lapis to Enchant things.   
 
-The Repair Cost (which is the cost to apply stuff to tools or repair them) is calculated like this:
-
-`(C + R + B) x 10`
-
-Where :
-- Enchantment count (C)
-- Stored Repair cost in the tool (R) 
-- XP Required from the items you want to add into your tool/book. (B)
-And the result value gets multiplied by 10.
-
-
-The XP Info (XP Needed / XP Stored) tells you how much XP you need (that is not counted in lvls its counted in XP Points.) and how much you have stored.
-The Electric Enchanter can store up to 10000 XP which is about 20-30 lvls worth of XP.
-To Inject XP or drain XP you press the + or - button next to them.
-
-When you start the progress you should not take out any items since that will invalidate the process and will reset the machine.
-To start the Process you press the Start button when it show up.
+When you are about to start the Enchant the XP Cost will be displayed.    
+The cost in this is not Calculated in XP Levels, it is calculated in XP, meaning that you are able to save a ton of Experience by doing this.   
