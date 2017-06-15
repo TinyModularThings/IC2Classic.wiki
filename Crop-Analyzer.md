@@ -15,7 +15,7 @@ Each of them require a differend amount of EU:
 In total 1000 EU.      
 A Special case for this machine: To make it operate faster EnergyCost increase Upgrades are required.    
 Because Energy Usage = Progress it does.     
-So putting in [Efficiency Upgrades](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#efficency-upgrade) or [Slowness Upgrades] (https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#slowness-upgrade) will actually decrease the speed of the Machine
+So putting in [Efficiency Upgrades](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#efficency-upgrade) or [Slowness Upgrades](https://github.com/TinyModularThings/IC2Classic/wiki/Machine-Upgrades#slowness-upgrade) will actually decrease the speed of the Machine
 
 ### Power Data
 
