@@ -6,3 +6,4 @@ CheckList for Spelling/Language:
 - [[Teleporter]]
 - [[Teleporter Hub]]
 - [[Quantum Suit]]
+- [[Shields]]
