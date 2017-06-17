@@ -8,6 +8,11 @@ IC2Classic is also a assistance mod. That means it helps you with your minecraft
 However you can make it your main focus there is enough content to get lost in this mod, but again all is optional.   
 You go as far as you want.
 
+## [[Video Tutorials]]
+If you dont want to read all this then just click on Video Tutorials, 
+which will send you over to a page where you find tutorials which will cover things for you.
+Just click on the category you want to watch and it will link you to the appropiate youtube video
+
 ## Known Issues:     
 - Steves Carts: Crashes because of IC2Exp focused intigration support. The patch would take a long time since the dev is more a quantity over quality guy. Basically go into the mod search for the plugins/intigration/modcompat folder and delete the IC2 folder. Thats completly save and fixes the crash.
 - Chocoheads IC2 Mods:    
