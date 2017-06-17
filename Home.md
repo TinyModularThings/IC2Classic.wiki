@@ -14,7 +14,7 @@ You go as far as you want.
   Usually if a IC2 addon is made by chocohead then basically ditch it because it will be crashing to 99% of the times.    
   Reason being that these are made based of IC2Exp core code which classic doesn't have. Luckly most of the mods he makes are intigrated into classic so you dont need them.
 - Railcraft:    
-  Railcraft has a tiny issue with IC2 Versions right now when you disable the railcraft:magic modul. This can be fixed in 2 ways. 
+  Railcraft has a tiny issue with IC2 Versions right now when you disable the railcraft:magic modul (It crashes). This can be fixed in 2 ways. 
   - Way 1: Enable the Magic modul.
   - Way 2: Disable in the config: disabling ic2 -> macerator -> ores (set it to false) in classic it has no effect it will just remove macerator recipes for the Poor ores which can be smelted anyway. You get just less nuggets.
 
