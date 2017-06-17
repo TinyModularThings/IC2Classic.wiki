@@ -9,8 +9,8 @@ However you can make it your main focus there is enough content to get lost in t
 You go as far as you want.
 
 ## [[Video Tutorials]]
-If you dont want to read all this then just click on Video Tutorials, 
-which will send you over to a page where you find tutorials which will cover things for you.
+If you dont want to read all this then just click on Video Tutorials,   
+which will send you over to a page where you find tutorials which will cover things for you.     
 Just click on the category you want to watch and it will link you to the appropiate youtube video
 
 ## Known Issues:     
