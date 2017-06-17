@@ -10,6 +10,6 @@ So keep the area around the mill and have a nice time in power production
 
 ### Power Data 
 Max Passive Production: 16 EU/t       
-Max with Weather Production: 28.8EU/t
+Max with Weather Production: 28.8EU/t      
 Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
 Max Energy Storage: 32 EU
