@@ -39,4 +39,6 @@ Need to teleport a "Whole 133k Drawer over?" That's done instantly.
 
 Only one thing is left: Teleportations can not cross types. That means you can't Teleport Players to an Item Teleporter or Teleport an Item to something that can't accept Items.     
 
-To Activate the teleporter, give it a Redstone Pulse. Once The teleporter tries to Teleport something it will block any Teleportation until the Redstone signal is gone for at least 1 Second. This is for Preventing Death Traps.   
+To Activate the teleporter, give it a Redstone Pulse. Once The teleporter tries to Teleport something it will block any Teleportation until the Redstone signal is gone for at least 1 Second. This is for Preventing Death Traps. 
+
+Right Clicking with a EU-Reader on to a Teleporter will tell you the Cost of the Teleportation of each type and some more detailed info.  
