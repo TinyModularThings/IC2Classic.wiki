@@ -8,3 +8,4 @@ CheckList for Spelling/Language:
 - [[Quantum Suit]]
 - [[Shields]]
 - [[Terrawart]]
+- [[Cropnalyzer]]
