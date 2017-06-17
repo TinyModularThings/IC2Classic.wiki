@@ -17,4 +17,10 @@ The Quantumsuit Bodyjetplate, crafted from a Quantumsuit Bodyarmor, Compacted Je
 The Nuclear Quantumsuit Bodyjetplate, crafted from Quantumsuit Bodyarmor, Compacted Nuclear Jetpack, Lapotron Crystal, and two Advanced Circuits, has the same ability as the Bodyarmor, with the added abilities of the [[Compacted Nuclear Jetpack | Jetpacks]], which can be viewed in detail at its respective page. Basically, the Nuclear Quantumsuit BodyJetplate allows users to fly using their Quantumsuit, and can not be charged using conventional means, such as an MFSU or PESU; instead, the Nuclear Quantumsuit Bodyjetplate is charged from the small reactor in the jetplate, resulting in a better and faster quantumsuit chestpiece.
 
 **Quantumsuit Leggings**  
-The Quantumsuit Leggings is crafted from two Machine Blocks, a Lapotron Crystal, Nanosuit Leggings, and two glowstone dust. Quantumsuit Leggings provide the user with an exceptional speed boost when running, and will run very, very, very fast with them on. The Quantumsuit Leggings have an EU Storage of 1,000,000.
+The Quantumsuit Leggings is crafted from two Machine Blocks, a Lapotron Crystal, Nanosuit Leggings, and two glowstone dust. Quantumsuit Leggings provide the user with an exceptional speed boost when running, and will run very, very, very fast with them on. Extra to that when pressing the [[Boost Key | Keybindings]] while Elytra Flying you get a Insane amount of Speed. The Quantumsuit Leggings have an EU Storage of 1,000,000.
+
+**Quantum Boots**    
+The Quantum Boots is crafted from 1 Nano Boots, 2 Iridium Plates, 2 Rubber Boots, 1 Lapotron Crystal.    
+Quantum Boots provide the user with extreme jump boost, allowing you to jump very high.    
+This Requires you to press the [[Boost Key | Keybingings]] to activate while jumping.    
+The Quantum Boots have an EU Storage of 1,000,000.
