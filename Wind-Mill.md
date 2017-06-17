@@ -1,10 +1,15 @@
-What better way to make the wind work for you than your very own Wind Mill! Our patented design for capturing energy from the atmosphere is another method for gathering **FREE POWER**!
+The **Wind Mill** is your power prodution option for the athmosphere.      
+It works as simple as placing down in a clear area with almost no blocks and hope for good wind.    
+Weather takes effect in Power Production.     
+Rain increases the production by 20%, 
+Thunderstroms increase it by 80%.    
+These Effects do not stack.     
+On the other hand height has no effect on the power Production.    
 
-Installation is easy. The higher the elevation, the better the output! Make sure you have plenty of space above and around the machine. Eliminate any air flow obstructions for best efficiency. It's just that easy! Bear in mind that since the wind can fluctuate, so can your EU output. Look forward to those stormy nights, The wood in the crafting process can shear off leaving you just generator!
-
-**1.7.10 Note:** In 1.7.10 the Windmill produces about 25% of what it does in 1.10.2
+So keep the area around the mill and have a nice time in power production
 
 ### Power Data 
 Max Passive Production: 16 EU/t       
+Max with Weather Production: 28.8EU/t
 Water Search Area: 9x7x9, Down only 2 Blocks all others are 4       
 Max Energy Storage: 32 EU
