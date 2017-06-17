@@ -1,7 +1,7 @@
 When reading text on top of text is too much for you, we have a video Series for you where the mod is covered.
 
 Here we have the video playlist:
-[Playlist (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
+## [Playlist](https://www.youtube.com/playlist?list=PLqDcvVfNOtHq64lQflkxviUSGK-4o6Zpa)
 
 ## [Basics](https://www.youtube.com/watch?v=g9CTTE6lV1M)
 Which covers the start of the mod. A basic coverage of what is in the mod as well as early game machines and pre-power features.
