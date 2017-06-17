@@ -4,8 +4,9 @@ negating everything that comes from the Front.
 Just make sure that you are watching your back.    
 
 So here are all shields listed:    
+ 
 | Type             | Durability |
-| ---------------: | --------.: |
+| ---------------: | ---------: |
 | Bronze           | 1000       |
 | Advanced Alloy   | 3000       |
 | Nano             | Infinite   |
