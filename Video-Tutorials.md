@@ -3,10 +3,10 @@ When reading text on top of text is too much for you, we have a video Series for
 Here we have the video playlist:
 [Playlist (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
 
-## [Basics (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
+## [Basics](https://www.youtube.com/watch?v=g9CTTE6lV1M)
 Which covers the start of the mod. A basic coverage of what is in the mod as well as early game machines and pre-power features.
 
-## [Crops & Brewing (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
+## [Crops & Brewing](https://www.youtube.com/watch?v=usRCANoO89s)
 Which provides a crash-course + the addition of a link to a more detailed Crop breeding tutorial.
 Also a crash-course on Brewing beers.
 
