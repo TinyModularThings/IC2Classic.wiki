@@ -5,3 +5,4 @@ CheckList for Spelling/Language:
 - [[Wind Mill]]
 - [[Teleporter]]
 - [[Teleporter Hub]]
+- [[Quantum Suit]]
