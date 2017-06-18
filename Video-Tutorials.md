@@ -10,7 +10,7 @@ Which covers the start of the mod. A basic coverage of what is in the mod as wel
 Which provides a crash-course + the addition of a link to a more detailed Crop breeding tutorial.
 Also a crash-course on Brewing beers.
 
-## [Power Gen (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
+## [Power Gen](https://www.youtube.com/watch?v=eBqS3VC4kUQ)
 Which is going through all the Power Production possibilities and allowing you to see what you can use for generating power.
 
 ## [Power Storage (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
