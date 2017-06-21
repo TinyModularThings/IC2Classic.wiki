@@ -16,7 +16,10 @@ Which is going through all the Power Production possibilities and allowing you t
 ## [Power Storage (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
 Which covers the Power Storage options, cables, transformers, and chargepads.
 
-## [Machines (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
+## Machines    
+[Base Machines] (https://youtu.be/WoCCvUHdR2Y)     
+[Basic/Adv Machines](https://youtu.be/H3sLN1GH_58)    
+[End Game Machines](https://youtu.be/54u__CnaODM)    
 This will cover machines and there will be a lot to show since IC2Classic has a lot of machines.
 
 ## [Tools & Upgrades (In production)](https://github.com/TinyModularThings/IC2Classic/wiki/Video-Tutorials)
