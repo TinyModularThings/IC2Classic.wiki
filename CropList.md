@@ -234,7 +234,7 @@ This page covers you with all the crops and their stats, levels, infos and more.
   - Colorful: 1
   - Weed: 0
 - Special Requirements:
-  - Requires at lvl 3 a Gold Ore or Iron Block under the soil
+  - Requires at lvl 3 a Iron Ore or Iron Block under the soil
 
 
 ### Aurelia
