@@ -14,8 +14,8 @@ The Lapotronic Upgrade Kit is the upgrade-kit that upgrades the Crystalizor Char
 
 - Required Block to click: Crystalizor ChargePad
 
-### Lapotronic Upgrade Kit
-The Lapotronic Upgrade Kit is the upgrade-kit that upgrades the Lapotronic ChargePad to the Fission ChargePad.
+### Fission Upgrade Kit
+The Fission Upgrade Kit is the upgrade-kit that upgrades the Lapotronic ChargePad to the Fission ChargePad.
 
 - Required Block to click: Lapotronic ChargePad
 
