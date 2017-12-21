@@ -2,7 +2,7 @@
 
 ### [[Getting Started]]
 [[Ores]]  
-[[Ingots & Blocks]]  
+[Ingots & Blocks](https://github.com/TinyModularThings/IC2Classic/wiki/Ingots-&-Blocks)  
 [[Rubber]]
 
 ### [[EU Generation]]
