@@ -14,7 +14,7 @@ Cables do not store packets, they simply move them. Cables also do not split ind
 
 EU traveling through a cable or machine can be measured with an [[EU-Reader]]. The measurement is taken as a 'total EU traversing per tick'; all packets are added together. If the mod WAILA is installed, it allows the user to see how much EU is stored inside a machine, but only if the player has an EU-Reader in their hotbar.
 
-EU can also be stored in [[RE-Batteries]] and the like, and can be used to power certain tools and armor pieces. These tools and armors are unbreakable, but are useless without energy.
+EU can also be stored in [RE-Batteries](https://github.com/TinyModularThings/IC2Classic/wiki/Batteries#re-battery) and the like, and can be used to power certain tools and armor pieces. These tools and armors are unbreakable, but are useless without energy.
 
 ### Stack Crafting
 
