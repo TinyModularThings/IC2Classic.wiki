@@ -5,11 +5,11 @@ Just make sure that you are watching your back.
 
 So here are all shields listed:    
  
-| Type             | Durability |
-| ---------------: | ---------: |
-| Bronze           | 1000       |
-| Advanced Alloy   | 3000       |
-| Nano             | Infinite   |
+| Type             | Durability           |
+| ---------------: | -------------------: |
+| Bronze           | 1000                 |
+| Advanced Alloy   | 3000                 |
+| Nano             | Infinite (uses EU)   |
 
 The Special thing about the Nano Shield is that it is Unbreakable.    
 But to use it for yourself you have to have it charged else it will be unusable for you.   
