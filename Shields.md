@@ -12,4 +12,4 @@ So here are all shields listed:
 | Nano             | Infinite (uses EU)   |
 
 The Special thing about the Nano Shield is that it is Unbreakable.    
-But to use it for yourself you have to have it charged else it will be unusable for you.   
+The catch is that it requires EU to be useable.   
