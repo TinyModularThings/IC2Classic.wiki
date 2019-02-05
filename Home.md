@@ -17,7 +17,7 @@ which will send you over to a page where you find tutorials which will cover thi
 Just click on the category you want to watch and it will link you to the appropiate youtube video
 
 ## Known Issues:     
-- Steves Carts: Crashes because of IC2Exp focused intigration support. The patch would take a long time since the dev is more a quantity over quality guy. Basically go into the mod search for the plugins/intigration/modcompat folder and delete the IC2 folder. Thats completly save and fixes the crash.
+- Steves Carts (1.10.2 Only): Crashes because of IC2Exp focused intigration support. The patch would take a long time since the dev is more a quantity over quality guy. Basically go into the mod search for the plugins/intigration/modcompat folder and delete the IC2 folder. Thats completly save and fixes the crash.
 - Chocoheads IC2 Mods:    
   Usually if a IC2 addon is made by chocohead then basically ditch it because it will be crashing to 99% of the times.    
   Reason being that these are made based of IC2Exp core code which classic doesn't have. Luckly most of the mods he makes are intigrated into classic so you dont need them.
