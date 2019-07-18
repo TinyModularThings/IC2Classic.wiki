@@ -83,7 +83,7 @@ Here is my example Scrip that I have used to test the system. (It uses dirt to m
 ```
 
 Now lets describe all the parameters that exist, in ofcourse another example script.
-```json
+```
 {
 	"crops": //Array that will have all the crops stored. Has to be an array.
 	[
