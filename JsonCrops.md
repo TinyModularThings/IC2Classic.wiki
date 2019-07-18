@@ -2,6 +2,9 @@ IC2C in 1.12.2 adds now Json based crops.
 That means you can write a json file in the config folder to make your own IC2C crop.
 This system is resource based so you can use your own resource packs with that.
 
+How to install a custom crop: 
+in the IC2Config Folder you just create a file called: customCrops.json and put the data into there. 1 File thats all.
+
 Here is my example Scrip that I have used to test the system. (It uses dirt to make diamonds ofc)
 
 ```json
