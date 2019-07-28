@@ -11,6 +11,9 @@ You go as far as you want.
 ## [[How to add custom Recipes]]
 If you want to add recipes to IC2C via a text file, there it is explained, its done via json and very simple, with some examples provided.
 
+## [[Texture System]]
+If you want to replace single textures in ic2c this is how it is done.
+
 ## [[Video Tutorials]]
 If you dont want to read all this then just click on Video Tutorials,   
 which will send you over to a page where you find tutorials which will cover things for you.     
