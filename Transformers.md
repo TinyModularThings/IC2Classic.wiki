@@ -7,7 +7,7 @@ Sides with single circle are for smaller voltage and one with multiple - for hig
 | --------------- | ------------: | -------------: | ---------------:
 | LV-transformer  | 32 EU         | 128 EU         | 256 EU
 | MV-transformer  | 128 EU        | 512 EU         | 1,024 EU
-| HV-transformer  | 512 EU        | 2,048 EU       | 4,048 EU
+| HV-transformer  | 512 EU        | 2,048 EU       | 4,096 EU
 | EV-transformer  | 2,048 EU      | 8,096 EU       | 16,384 EU
 | IV-transformer  | 8,096 EU      | 32,768 EU      | 65,536 EU
 
