@@ -1,9 +1,9 @@
-### 1.19.2
-[[1.19.x ResourcePacks]]
+## 1.19.2
+[[1.19.x ResourcePacks]]    
+[[1.19.x DataPacks]]
 
+## 1.12
 ### [[Base Concepts]]
-
-
 ### [[Getting Started]]
 [[Ores]]  
 [Ingots & Blocks](https://github.com/TinyModularThings/IC2Classic/wiki/Ingots-&-Blocks)  
@@ -35,12 +35,12 @@
 [[Luminators]]
 
 ### [[Machines]]
-**No-Voltage Machines**  
+#### No-Voltage Machines
 [[Stone Macerator]]  
 [[Iron Furnace]]  
 [[Wood Gasificator]]   
 [[Industrial Worktable]]     
-**Low-Voltage Machines**         
+#### Low-Voltage Machines       
 [[Macerator]]  
 [[Electric Furnace]]  
 [[Compressor]]  
@@ -60,7 +60,7 @@
 [[Crop Library]]  
 [[Machine Buffer]]  
 [[Machine Tank]]  
-**Medium-Voltage Machines**  
+#### Medium-Voltage Machines
 [[Rotary Macerator]]  
 [[Induction Furnace]]  
 [[Singularity Compressor]]  
@@ -74,15 +74,15 @@
 [[Tesla Coil]]  
 [[Overclocked Pump]]  
 [[Ranged Pump]]  
-**High-Voltage Machines**  
+#### High-Voltage Machines
 [[Electric Enchanter]]  
 [[Mass Fabricator]]  
 [[Teleporter]]  
 [[Terraformer]]  
 [[Uranium Enricher]]  
-**Extreme-Voltage Machines**  
+#### Extreme-Voltage Machines
 [[Plasmafier]]  
-**Ludicrous-Voltage Machines**  
+#### Ludicrous-Voltage Machines 
 [[Teleporter Hub]]  
 
 ### Nuclear Reactors
@@ -93,7 +93,7 @@
 [[Reactor Components]]     
 
 ### Tools and Armor
-**Tools**  
+#### Tools
 [[Treetap]]  
 [[Bronze Tools]]    
 [[Wrench]]  
@@ -124,7 +124,7 @@
 [[Obscurator]]  
 [[Portable Teleporter]]    
 [[Debug Item (Admin)]]  
-**Armor**  
+#### Armor 
 [[Bronze Armor]]   
 [[Composite Armor]]   
 [[Hazmat Suit]]  
