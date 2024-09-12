@@ -124,6 +124,7 @@
 [[Obscurator]]  
 [[Portable Teleporter]]    
 [[Debug Item (Admin)]]  
+
 #### Armor 
 [[Bronze Armor]]   
 [[Composite Armor]]   
@@ -143,14 +144,11 @@
 [[Chargepad Modules]]      
 [[Upgrade Kits]]
 
-### Components
-
 ### [[Crops]]
 [[JsonCrops]]      
 [[Overgrowth Fertilizer]]     
 [[Cropnalyzer]]     
 [[Terrawart]]     
-
 
 ### Other Blocks and Items
 [[Advanced Comparator]]  
