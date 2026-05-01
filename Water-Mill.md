@@ -2,7 +2,7 @@ The Water Mill is a power generation solution that, once crafted and properly in
 
 Submerge your Water Mill in water. Make sure all sides in a three cubic meter area are flooded around the mill for maximum output. Hook up your cables to machines or a Batbox, and now you're generating power. Free and easy!
 
-If you want your Water Mills to work harder, you can pipe water in or use buckets. Using this method burns up water like it was fuel. Nothing wrong with that! Water is abundant.
+If you want your Water Mills to work harder, you can pipe in water buckets. Using this method burns up water like it was fuel. Nothing wrong with that! Water is abundant.
 
 If you're looking for more power, check your JEI (Just Enough Items) interface for directions on manufacture. Each tier gets exponentially expensive and needs more water, but you get what you pay for... all for **FREE POWER**!
 
