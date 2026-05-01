@@ -8,3 +8,8 @@ You can also click with a fluid container like a Lava Bucket on to the Geotherma
 Max Production: 20 EU/t (LV)    
 1,000mB (Lava): 20,000 EU    
 Energy Storage: 20 EU    
+
+### Known issues
+
+- Geothermal generators are known to uncommonly/rarely get stuck if there is a energy loss between it and the energy receiver.
+  This can really only happen if there is a slow drain and it flips to odd EU numbers in its energy buffer.
