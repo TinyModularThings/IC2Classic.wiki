@@ -14,10 +14,10 @@ When a Sprite is getting loaded you need to define a location/identifier for it 
 
 So this is how the identifier is being generated:
 
-"assets/modID/replacements/spriteSheetID/spriteSheetIDx5y5.png"
+"assets/modID/textures/replacements/spriteSheetID/spriteSheetIDx5y5.png"
 
 breakdown of this is very simple:
-in the folder "assets/modID/replacements" you put a folder of the sprite sheet you want to replace with its id.
+in the folder "assets/modID/textures/replacements" you put a folder of the sprite sheet you want to replace with its id.
 Then you create a file that just is named the name of the id of the sprite sheet and the position in the sheet itself.
 x5y5 mean that it is at horizontal position 5 and vertical position 5. (Starting at 0)
 
